@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 126" width="1000" height="504"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.glass{fill:#dbeaf6;stroke:#2b6a99;stroke-width:.25}
+.aa{fill:#c7e6c9;stroke:#2d7a3a;stroke-width:.2}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.pcbx{fill:none;stroke:#2e5e2b;stroke-width:.25;stroke-dasharray:1.5 .8}
+.fpc{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.fpcl{fill:none;stroke:#c27c00;stroke-width:.35}
+.nap{fill:#f08a4b;stroke:#8a3b0a;stroke-width:.2}
+.napl{fill:none;stroke:#d4581b;stroke-width:.4}
+.ring{fill:#c9b98f;stroke:#5b4a1d;stroke-width:.25}
+.mask{fill:#2c2c2c;fill-opacity:.88;stroke:#000;stroke-width:.25}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.zone{fill:#fff3c4;fill-opacity:.6;stroke:#a08400;stroke-width:.15;stroke-dasharray:1 .5}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.win{fill:none;stroke:#7b1fa2;stroke-width:.45;stroke-dasharray:2 .8}
+.silk{fill:none;stroke:#fff;stroke-width:.35}
+.fpcx{fill:#f1b94a;fill-opacity:.55;stroke:#9a6200;stroke-width:.2;stroke-dasharray:1 .5}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.glass2{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.15}
+.bare{fill:#fff;stroke:none}
+.glassl{stroke:#2b6a99;stroke-width:.15;fill:none}
+.tape{fill:#7d55c7;stroke:none}
+.case{fill:#cfd8dc;stroke:#607d8b;stroke-width:.2}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+.ct{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.ctf{fill:none;stroke:#1565c0;stroke-width:.32}
+.blk{fill:#3d4247;stroke:#111;stroke-width:.2}
+.mcu{fill:#555b61;stroke:#111;stroke-width:.2}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333" transform="scale(1)"/></marker><pattern id="hat" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#8a3b0a" stroke-width=".25"/></pattern></defs><rect x="1" y="1" width="248" height="124" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 5 — Coupes (z : profondeur depuis la face avant du verre = face avant d'origine)</text>
+<text x="18.00" y="21.00" class="tv">Coupe A-A (x = 32), 1,5 : 1</text>
+<rect x="14.250" y="28.500" width="3.450" height="4.500" class="case" />
+<rect x="14.250" y="87.750" width="3.450" height="13.200" class="case" />
+<rect x="14.250" y="101.250" width="12.750" height="2.700" class="case" />
+<rect x="14.250" y="25.500" width="12.750" height="4.200" class="case" />
+<rect x="18.000" y="30.000" width="4.050" height="70.950" class="ghost" />
+<rect x="22.050" y="45.000" width="2.400" height="52.500" class="ghost" />
+<rect x="18.000" y="30.915" width="2.460" height="64.230" class="glass" />
+<rect x="20.460" y="30.915" width="0.087" height="64.230" class="tape" />
+<rect x="20.547" y="30.150" width="1.500" height="65.595" class="pcb" />
+<rect x="18.000" y="33.915" width="0.525" height="52.920" class="aa" />
+<rect x="22.047" y="79.774" width="1.500" height="5.700" class="cmp" />
+<path d="M19.320,94.245 L19.320,96.345 A0.900,0.900 0 0 0 20.220,97.245 L21.222,97.245 A0.900,0.900 0 0 0 22.122,96.345 L22.122,80.974" class="fpcl"/>
+<line x1="13.650" y1="29.700" x2="10.250" y2="29.700" class="dl"/>
+<line x1="13.650" y1="33.000" x2="10.250" y2="33.000" class="dl"/>
+<line x1="11.250" y1="26.700" x2="11.250" y2="29.700" class="dl" marker-end="url(#ar)"/><line x1="11.250" y1="36.000" x2="11.250" y2="33.000" class="dl" marker-end="url(#ar)"/>
+<text x="10.550" y="26.200" class="t" text-anchor="end">2</text>
+<line x1="17.100" y1="33.000" x2="10.250" y2="33.000" class="dl"/>
+<line x1="17.400" y1="33.915" x2="10.250" y2="33.915" class="dl"/>
+<line x1="11.250" y1="30.000" x2="11.250" y2="33.000" class="dl" marker-end="url(#ar)"/><line x1="11.250" y1="36.915" x2="11.250" y2="33.915" class="dl" marker-end="url(#ar)"/>
+<text x="10.550" y="29.500" class="t" text-anchor="end">0,61</text>
+<line x1="17.400" y1="86.835" x2="10.250" y2="86.835" class="dl"/>
+<line x1="17.100" y1="87.750" x2="10.250" y2="87.750" class="dl"/>
+<line x1="11.250" y1="83.835" x2="11.250" y2="86.835" class="dl" marker-end="url(#ar)"/><line x1="11.250" y1="90.750" x2="11.250" y2="87.750" class="dl" marker-end="url(#ar)"/>
+<text x="10.550" y="83.335" class="t" text-anchor="end">0,61</text>
+<line x1="18.000" y1="101.400" x2="18.000" y2="110.200" class="dl"/>
+<line x1="22.047" y1="101.400" x2="22.047" y2="110.200" class="dl"/>
+<line x1="18.000" y1="109.200" x2="22.047" y2="109.200" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="20.023" y="108.500" class="t" text-anchor="middle">2,7</text>
+<text x="29.250" y="39.000" class="ts" text-anchor="start">verre</text>
+<text x="29.250" y="42.600" class="ts" text-anchor="start">PCB 1,0</text>
+<text x="29.250" y="46.200" class="ts hyp" text-anchor="start">volume d'origine</text>
+<text x="24.447" y="83.524" class="ts" text-anchor="start">J2</text>
+<text x="14.250" y="115.200" class="ts" text-anchor="start">coque : fenêtre, bords du logement</text>
+<text x="64" y="21" class="tv">Détail A-A : FPC, 4 : 1</text>
+<clipPath id="ca"><rect x="53.60" y="30.00" width="38.40" height="30.80"/></clipPath><g clip-path="url(#ca)">
+<rect x="54.000" y="22.000" width="9.200" height="35.200" class="case" />
+<rect x="54.000" y="58.000" width="38.000" height="7.200" class="case" />
+<rect x="64.000" y="22.000" width="10.800" height="35.200" class="ghost" />
+<rect x="74.800" y="22.000" width="6.400" height="26.000" class="ghost" />
+<rect x="64.000" y="22.000" width="6.560" height="19.720" class="glass" />
+<rect x="70.560" y="22.000" width="0.232" height="19.720" class="tape" />
+<rect x="70.792" y="22.000" width="4.000" height="21.320" class="pcb" />
+<rect x="63.800" y="33.720" width="3.520" height="8.200" class="bare" />
+<line x1="67.320" y1="33.720" x2="67.320" y2="41.720" class="glassl"/>
+<path d="M67.520,36.120 L67.520,44.920 A2.400,2.400 0 0 0 69.920,47.320 L72.592,47.320 A2.400,2.400 0 0 0 74.992,44.920 L74.992,22.000" class="fpcl"/>
+</g>
+<line x1="66.920" y1="41.720" x2="58.200" y2="41.720" class="dl"/>
+<line x1="66.920" y1="44.920" x2="58.200" y2="44.920" class="dl"/>
+<line x1="59.200" y1="38.720" x2="59.200" y2="41.720" class="dl" marker-end="url(#ar)"/><line x1="59.200" y1="47.920" x2="59.200" y2="44.920" class="dl" marker-end="url(#ar)"/>
+<text x="58.500" y="38.220" class="ts" text-anchor="end">0,8</text>
+<line x1="75.392" y1="41.720" x2="83.792" y2="41.720" class="dl"/>
+<line x1="75.392" y1="43.320" x2="83.792" y2="43.320" class="dl"/>
+<line x1="82.792" y1="38.720" x2="82.792" y2="41.720" class="dl" marker-end="url(#ar)"/><line x1="82.792" y1="46.320" x2="82.792" y2="43.320" class="dl" marker-end="url(#ar)"/>
+<text x="82.092" y="38.220" class="ts" text-anchor="end">0,4</text>
+<line x1="64.000" y1="29.400" x2="64.000" y2="26.600" class="dl"/>
+<line x1="67.520" y1="29.400" x2="67.520" y2="26.600" class="dl"/>
+<line x1="61.000" y1="27.600" x2="64.000" y2="27.600" class="dl" marker-end="url(#ar)"/><line x1="70.520" y1="27.600" x2="67.520" y2="27.600" class="dl" marker-end="url(#ar)"/>
+<text x="71.020" y="28.300" class="ts">0,88</text>
+<text x="69.120" y="65.200" class="ts" text-anchor="start">plis R 0,6 (spec ≥ 0,45)</text>
+<text x="75.992" y="36.400" class="ts" text-anchor="start">FPC sur le dos du PCB → J2</text>
+<text x="118" y="21" class="tv">Coupe B-B (x = 46, axe nappe), 2,5 : 1</text>
+<clipPath id="cb"><rect x="111.50" y="30.00" width="27.50" height="88.00"/></clipPath><g clip-path="url(#cb)">
+<rect x="111.750" y="93.750" width="5.750" height="22.000" class="case" />
+<rect x="111.750" y="116.250" width="28.750" height="4.500" class="case" />
+<rect x="118.000" y="25.000" width="6.750" height="90.750" class="ghost" />
+<rect x="124.750" y="25.000" width="4.000" height="85.000" class="ghost" />
+<rect x="118.000" y="25.000" width="4.100" height="81.075" class="glass" />
+<rect x="122.100" y="25.000" width="0.145" height="81.075" class="tape" />
+<rect x="122.245" y="25.000" width="2.500" height="90.500" class="pcb" />
+<rect x="124.745" y="36.000" width="4.750" height="16.500" class="cmp" />
+<path d="M125.995,39.750 L125.995,95.000 A2.500,2.500 0 0 0 128.495,97.500 L148.495,97.500" class="napl"/>
+</g>
+<text x="130.245" y="44.250" class="t" text-anchor="start">J1</text>
+<text x="131.495" y="96.250" class="ts" text-anchor="start">→ carte mère</text>
+<line x1="130.095" y1="52.500" x2="144.245" y2="52.500" class="dl"/>
+<line x1="126.595" y1="97.500" x2="144.245" y2="97.500" class="dl"/>
+<line x1="143.245" y1="52.500" x2="143.245" y2="97.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="142.545" y="75.000" class="ts" text-anchor="middle" transform="rotate(-90 142.545 75.000)">18</text>
+<line x1="124.745" y1="35.400" x2="124.745" y2="33.000" class="dl"/>
+<line x1="129.495" y1="35.400" x2="129.495" y2="33.000" class="dl"/>
+<line x1="124.745" y1="34.000" x2="129.495" y2="34.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="127.120" y="33.300" class="ts" text-anchor="middle">1,9</text>
+<line x1="124.745" y1="29.400" x2="124.745" y2="27.500" class="dl"/>
+<line x1="128.750" y1="29.400" x2="128.750" y2="27.500" class="dl"/>
+<line x1="124.745" y1="28.500" x2="128.750" y2="28.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="126.748" y="27.800" class="ts" text-anchor="middle">1,6</text>
+<text x="186" y="26" class="tv">Empilage (z en mm)</text>
+<text x="186" y="31" class="ts">verre Sharp</text><text x="222" y="31" class="ts">0</text><text x="234" y="31" class="ts">1,64</text>
+<text x="186" y="34" class="ts">adhésif transfert</text><text x="222" y="34" class="ts">1,64</text><text x="234" y="34" class="ts">1,7</text>
+<text x="186" y="37" class="ts">PCB adaptateur</text><text x="222" y="37" class="ts">1,7</text><text x="234" y="37" class="ts">2,7</text>
+<text x="186" y="40" class="ts">connecteurs, pompe</text><text x="222" y="40" class="ts">2,7</text><text x="234" y="40" class="ts">≤ 4,3</text>
+<text x="186" y="43" class="ts">— origine : verre</text><text x="222" y="43" class="ts">0</text><text x="234" y="43" class="ts">2,7</text>
+<text x="186" y="46" class="ts">— origine : PCB</text><text x="222" y="46" class="ts">2,7</text><text x="234" y="46" class="ts">4,3</text>
+<text x="186" y="52.00" class="ts">Le verre est exactement à la place</text>
+<text x="186" y="54.60" class="ts">de la face avant d'origine ; le dos</text>
+<text x="186" y="57.20" class="ts">du PCB (2,7) tombe sur la face</text>
+<text x="186" y="59.80" class="ts">avant du PCB d'origine (2,7).</text>
+<text x="186" y="62.40" class="ts"></text>
+<text x="186" y="65.00" class="ts">FPC : sort à 0,88 sous la face avant</text>
+<text x="186" y="67.60" class="ts">(sur le verre arrière), plié vers</text>
+<text x="186" y="70.20" class="ts">l'arrière à 0,8 du verre, traverse</text>
+<text x="186" y="72.80" class="ts">l'encoche du PCB et remonte sur</text>
+<text x="186" y="75.40" class="ts">son dos. Il dépasse le dos du PCB</text>
+<text x="186" y="78.00" class="ts">de 0,1 seulement sous y = 45.</text>
+<rect x="186" y="94.0" width="4" height="2.4" class="glass"/><text x="191.5" y="96.0" class="ts">verre</text>
+<rect x="186" y="97.4" width="4" height="2.4" class="tape"/><text x="191.5" y="99.4" class="ts">adhésif</text>
+<rect x="186" y="100.8" width="4" height="2.4" class="pcb"/><text x="191.5" y="102.8" class="ts">PCB adaptateur</text>
+<rect x="186" y="104.2" width="4" height="2.4" class="ghost"/><text x="191.5" y="106.2" class="ts">volume d'origine</text>
+<rect x="186" y="107.6" width="4" height="2.4" class="case"/><text x="191.5" y="109.6" class="ts">coque</text>
+<rect x="186" y="111.0" width="4" height="2.4" class="aa"/><text x="191.5" y="113.0" class="ts">zone active</text></svg>

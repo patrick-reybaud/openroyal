@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 700" width="1180" height="700" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="40" font-size="24" font-weight="bold" fill="#111">Cordon PC : prise multifonction Royal evo / ROYALpro ↔ adaptateur USB-série 3,3 V</text>
+<text x="30" y="66" font-size="14" fill="#555">Trois fils. Liaison série TTL non inversée, 19 200 puis 115 200 bauds. Non essayé sur cette radio.</text>
+<text x="250" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#111">Prise sous la radio, vue de l'extérieur</text>
+<text x="250" y="138" font-size="13" text-anchor="middle" fill="#555">= fiche mâle vue du côté des soudures</text>
+<circle cx="250" cy="330" r="150" fill="#f4f4f4" stroke="#222" stroke-width="4"/>
+<rect x="230" y="454" width="40" height="30" fill="#ffffff" stroke="#222" stroke-width="3"/>
+<text x="250" y="506" font-size="13" text-anchor="middle" fill="#555">détrompeur</text>
+<circle cx="180.7" cy="399.3" r="15" fill="#9a9a9a" stroke="#222" stroke-width="2"/>
+<text x="204.7" y="381.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#111">6</text>
+<circle cx="152.0" cy="330.0" r="15" fill="#9a9a9a" stroke="#222" stroke-width="2"/>
+<text x="186.0" y="336.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#111">1</text>
+<circle cx="180.7" cy="260.7" r="15" fill="#1a7f37" stroke="#222" stroke-width="2"/>
+<text x="204.7" y="290.7" font-size="18" font-weight="bold" text-anchor="middle" fill="#111">4</text>
+<circle cx="250.0" cy="232.0" r="15" fill="#9a9a9a" stroke="#222" stroke-width="2"/>
+<text x="250.0" y="272.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#111">2</text>
+<circle cx="319.3" cy="260.7" r="15" fill="#9a9a9a" stroke="#222" stroke-width="2"/>
+<text x="295.3" y="290.7" font-size="18" font-weight="bold" text-anchor="middle" fill="#111">5</text>
+<circle cx="348.0" cy="330.0" r="15" fill="#111111" stroke="#222" stroke-width="2"/>
+<text x="314.0" y="336.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#111">3</text>
+<circle cx="319.3" cy="399.3" r="15" fill="#c2410c" stroke="#222" stroke-width="2"/>
+<text x="295.3" y="381.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#111">7</text>
+<circle cx="250" cy="330" r="9" fill="#ffffff" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="250" y="360" font-size="11" text-anchor="middle" fill="#777">centre : libre</text>
+<rect x="830" y="150" width="300" height="320" rx="10" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="980.0" y="184" font-size="17" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Adaptateur USB-série</text>
+<text x="980.0" y="206" font-size="13" text-anchor="middle" fill="#1d4ed8">niveaux 3,3 V (CP2102, FT232…)</text>
+<circle cx="830" cy="250" r="7" fill="#1a7f37"/>
+<text x="848" y="256" font-size="17" font-weight="bold" fill="#1a7f37">RXD</text>
+<circle cx="830" cy="330" r="7" fill="#111111"/>
+<text x="848" y="336" font-size="17" font-weight="bold" fill="#111111">GND</text>
+<circle cx="830" cy="410" r="7" fill="#c2410c"/>
+<text x="848" y="416" font-size="17" font-weight="bold" fill="#c2410c">TXD</text>
+<text x="940" y="256" font-size="13" fill="#333">entrée de l'adaptateur</text>
+<text x="940" y="416" font-size="13" fill="#333">sortie de l'adaptateur</text>
+<text x="848" y="452" font-size="13" fill="#b91c1c">5 V et 3,3 V : ne pas brancher</text>
+<text x="980.0" y="494" font-size="13" text-anchor="middle" fill="#555">vers le PC par USB</text>
+<polyline points="180.7,260.7 180.7,162 500,162 500,250 830,250" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linejoin="round"/>
+<text x="816" y="238" font-size="13" text-anchor="end" fill="#1a7f37">broche 4 : la radio émet</text>
+<polyline points="348.0,330.0 470,330.0 470,330 830,330" fill="none" stroke="#111111" stroke-width="4" stroke-linejoin="round"/>
+<text x="816" y="318" font-size="13" text-anchor="end" fill="#111111">broche 3 : masse</text>
+<polyline points="319.3,399.3 530,399.3 530,410 830,410" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round"/>
+<rect x="640" y="399" width="70" height="22" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="675" y="415" font-size="13" font-weight="bold" text-anchor="middle" fill="#c2410c">1 kΩ</text>
+<text x="816" y="398" font-size="13" text-anchor="end" fill="#c2410c">broche 7 : la radio reçoit</text>
+<text x="30" y="540" font-size="15" font-weight="bold" fill="#111">Les sept broches</text>
+<text x="30" y="566" font-size="13.5" fill="#b91c1c"><tspan font-weight="bold">1</tspan>  + accu direct (charge), sous tension radio éteinte  <tspan font-weight="bold">ne pas brancher</tspan></text>
+<text x="30" y="590" font-size="13.5" fill="#b91c1c"><tspan font-weight="bold">2</tspan>  + accu, radio en marche  <tspan font-weight="bold">ne pas brancher</tspan></text>
+<text x="30" y="614" font-size="13.5" fill="#111111"><tspan font-weight="bold">3</tspan>  masse  <tspan font-weight="bold">→ GND</tspan></text>
+<text x="30" y="638" font-size="13.5" fill="#1a7f37"><tspan font-weight="bold">4</tspan>  signal à double sens : émission série, PPM, entrée écolage  <tspan font-weight="bold">→ RXD</tspan></text>
+<text x="610" y="566" font-size="13.5" fill="#777777"><tspan font-weight="bold">5</tspan>  coupe le module HF si reliée à la masse  <tspan font-weight="bold">libre</tspan></text>
+<text x="610" y="590" font-size="13.5" fill="#777777"><tspan font-weight="bold">6</tspan>  non utilisée  <tspan font-weight="bold">libre</tspan></text>
+<text x="610" y="614" font-size="13.5" fill="#c2410c"><tspan font-weight="bold">7</tspan>  réception série ; à l'état haut à la mise en marche = PC présent  <tspan font-weight="bold">← TXD par 1 kΩ</tspan></text>
+</svg>

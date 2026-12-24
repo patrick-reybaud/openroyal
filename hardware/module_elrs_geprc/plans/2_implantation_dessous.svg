@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 112" width="1000" height="448"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.sock{fill:#4a4f55;stroke:#111;stroke-width:.2}
+.hdr{fill:#3d4247;stroke:#111;stroke-width:.2}
+.pin{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.mod{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.25}
+.modx{fill:#b9d4ea;fill-opacity:.35;stroke:#2b6a99;stroke-width:.25;stroke-dasharray:1.5 .8}
+.ufl{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.coax{fill:none;stroke:#c27c00;stroke-width:.9;stroke-linecap:round}
+.tie{fill:none;stroke:#7d55c7;stroke-width:.45}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.bare{fill:#fff;stroke:none}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+.pwr{fill:#f7d4b8;stroke:#8a3b0a;stroke-width:.2}
+.ena{fill:#fff0b0;stroke:#8a7000;stroke-width:.2}
+.ser{fill:#cfe0f7;stroke:#1565c0;stroke-width:.2}
+.jmp{fill:#fff;stroke:#6b5200;stroke-width:.25}
+.jpad{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.jopen{fill:#fff;stroke:#6b5200;stroke-width:.2}
+.dot{fill:#111;stroke:none}
+.wsig{fill:none;stroke:#1565c0;stroke-width:.4}
+.wpwr{fill:none;stroke:#c0262d;stroke-width:.55}
+.wgnd{fill:none;stroke:#1b6e2a;stroke-width:.55}
+.nsig{fill:#1565c0}.npwr{fill:#c0262d}.ngnd{fill:#1b6e2a}
+.bx{fill:#fff;stroke:#333;stroke-width:.22}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.tx{font-size:1.2px}
+.cut{fill:none;stroke:#000;stroke-width:.2}
+.modp{fill:none;stroke:#2b6a99;stroke-width:.2;stroke-dasharray:1.5 .8}
+.b{font-weight:bold}.mut{fill:#5b6670}.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333"/></marker><marker id="arS" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#1565c0"/></marker><marker id="arP" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#c0262d"/></marker><marker id="arG" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#1b6e2a"/></marker></defs><rect x="1" y="1" width="248" height="110" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 2 — Implantation, vue de dessous : tout est monté sur cette face</text>
+<text x="12.00" y="19.00" class="tv">Vue de dessous, carte retournée : J1 passe à droite, le bord bas reste en bas</text>
+<rect x="12.000" y="26.000" width="154.800" height="56.400" rx="2.400" class="pcb"/>
+<circle cx="98.280" cy="73.040" r="3.840" class="hole"/>
+<circle cx="80.520" cy="73.040" r="3.840" class="hole"/>
+<rect x="30.024" y="33.440" width="26.400" height="40.800" class="modx" />
+<text x="43.224" y="50.480" class="ts b" text-anchor="middle">GEPRC Nano ELRS</text>
+<text x="43.224" y="53.360" class="ts b" text-anchor="middle">2.4G PA100</text>
+<text x="43.224" y="57.200" class="ts" text-anchor="middle">sur barrette (J3),</text>
+<text x="43.224" y="59.840" class="ts" text-anchor="middle">face UFL visible</text>
+<path d="M52.824,69.200 C61.016,69.200 69.208,66.800 77.400,66.800" class="coax" style="stroke-width:2.71"/>
+<path d="M77.400,66.800 C84.028,66.800 89.400,72.172 89.400,78.800" class="coax" style="stroke-width:2.71"/>
+<line x1="89.400" y1="78.800" x2="89.400" y2="86.240" class="coax" style="stroke-width:2.71"/>
+<line x1="98.280" y1="73.040" x2="80.520" y2="73.040" class="tie" />
+<circle cx="52.824" cy="69.200" r="3.120" class="ufl"/>
+<text x="52.824" y="65.000" class="ts" text-anchor="middle">UFL</text>
+<text x="75.480" y="73.640" class="ts" text-anchor="end">collier</text>
+<text x="103.320" y="73.640" class="ts" text-anchor="start">2 × Ø 3,2</text>
+<text x="91.800" y="86.000" class="ts" text-anchor="start">câble d'antenne, vers le bas</text>
+<text x="89.400" y="24.320" class="ts mut" text-anchor="middle">bord haut</text>
+<rect x="105.012" y="42.020" width="8.376" height="4.920" class="pwr" />
+<text x="109.200" y="45.080" class="ts" text-anchor="middle">C1</text>
+<rect x="105.540" y="38.060" width="7.320" height="3.720" class="pwr" />
+<text x="109.200" y="40.520" class="ts" text-anchor="middle">C2</text>
+<rect x="100.740" y="57.020" width="7.320" height="3.720" class="pwr" />
+<text x="104.400" y="59.480" class="ts" text-anchor="middle">C3</text>
+<rect x="82.740" y="47.732" width="4.920" height="8.376" class="pwr" />
+<text x="85.200" y="52.520" class="ts" text-anchor="middle">C4</text>
+<rect x="77.220" y="47.732" width="4.920" height="8.376" class="pwr" />
+<text x="79.680" y="52.520" class="ts" text-anchor="middle">C5</text>
+<rect x="18.924" y="31.412" width="4.920" height="8.376" class="pwr" />
+<text x="21.384" y="36.200" class="ts" text-anchor="middle">C6</text>
+<rect x="24.564" y="31.940" width="3.720" height="7.320" class="pwr" />
+<text x="26.424" y="36.200" class="ts" text-anchor="middle">C7</text>
+<rect x="126.012" y="47.324" width="11.496" height="5.736" class="pwr" />
+<text x="131.760" y="50.792" class="ts" text-anchor="middle">D1</text>
+<circle cx="126.972" cy="50.192" r="0.480" class="dot"/>
+<rect x="70.980" y="59.132" width="8.280" height="4.776" class="pwr" />
+<text x="75.120" y="62.120" class="ts" text-anchor="middle">D2</text>
+<circle cx="71.940" cy="61.520" r="0.480" class="dot"/>
+<rect x="139.620" y="47.372" width="11.160" height="5.640" class="pwr" />
+<text x="145.200" y="50.792" class="ts" text-anchor="middle">F1</text>
+<rect x="152.952" y="34.952" width="6.096" height="36.576" class="cmp" />
+<circle cx="156.000" cy="38.000" r="1.080" class="pin"/>
+<circle cx="156.000" cy="44.096" r="1.080" class="pin"/>
+<circle cx="156.000" cy="50.192" r="1.080" class="pin"/>
+<circle cx="156.000" cy="56.288" r="1.080" class="pin"/>
+<circle cx="156.000" cy="62.384" r="1.080" class="pin"/>
+<circle cx="156.000" cy="68.480" r="1.080" class="pin"/>
+<rect x="13.752" y="45.752" width="6.096" height="18.288" class="cmp" />
+<circle cx="16.800" cy="48.800" r="1.080" class="pin"/>
+<circle cx="16.800" cy="54.896" r="1.080" class="pin"/>
+<circle cx="16.800" cy="60.992" r="1.080" class="pin"/>
+<rect x="31.032" y="32.552" width="24.384" height="6.096" class="cmp" />
+<circle cx="34.080" cy="35.600" r="1.080" class="pin"/>
+<circle cx="40.176" cy="35.600" r="1.080" class="pin"/>
+<circle cx="46.272" cy="35.600" r="1.080" class="pin"/>
+<circle cx="52.368" cy="35.600" r="1.080" class="pin"/>
+<rect x="60.336" y="32.552" width="6.096" height="18.288" class="ghost" />
+<circle cx="63.384" cy="47.792" r="1.080" class="pin"/>
+<circle cx="63.384" cy="41.696" r="1.080" class="pin"/>
+<circle cx="63.384" cy="35.600" r="1.080" class="pin"/>
+<line x1="66.432" y1="32.552" x2="60.336" y2="50.840" class="hid" />
+<line x1="66.432" y1="50.840" x2="60.336" y2="32.552" class="hid" />
+<rect x="130.092" y="53.972" width="6.216" height="11.256" class="jmp" />
+<rect x="131.400" y="61.400" width="3.600" height="2.520" class="jpad" />
+<rect x="131.400" y="58.400" width="3.600" height="2.400" class="jpad" />
+<rect x="131.400" y="55.280" width="3.600" height="2.520" class="jpad" />
+<rect x="131.400" y="58.400" width="3.600" height="5.520" class="jpad" />
+<text x="126.720" y="65.000" class="ts b" text-anchor="middle">JP1</text>
+<rect x="142.092" y="65.372" width="8.136" height="6.216" class="jmp" />
+<rect x="146.520" y="66.680" width="2.400" height="3.600" class="jpad" />
+<rect x="143.400" y="66.680" width="2.400" height="3.600" class="jpad" />
+<text x="146.160" y="73.880" class="ts b" text-anchor="middle">JP3</text>
+<rect x="89.172" y="46.412" width="11.256" height="11.016" class="pwr" />
+<text x="94.800" y="52.520" class="ts" text-anchor="middle">L1</text>
+<rect x="142.500" y="36.140" width="7.320" height="3.720" class="ser" />
+<text x="146.160" y="38.600" class="ts" text-anchor="middle">R1</text>
+<rect x="68.844" y="33.740" width="7.320" height="3.720" class="ser" />
+<text x="72.504" y="36.200" class="ts" text-anchor="middle">R2</text>
+<rect x="143.520" y="42.236" width="7.320" height="3.720" class="ena" />
+<text x="147.180" y="44.696" class="ts" text-anchor="middle">R3</text>
+<rect x="115.020" y="55.940" width="3.720" height="7.320" class="ena" />
+<text x="116.880" y="60.200" class="ts" text-anchor="middle">R4</text>
+<rect x="121.860" y="53.660" width="7.320" height="3.720" class="ena" />
+<text x="125.520" y="56.120" class="ts" text-anchor="middle">R5</text>
+<rect x="80.580" y="59.660" width="7.320" height="3.720" class="pwr" />
+<text x="84.240" y="62.120" class="ts" text-anchor="middle">R6</text>
+<rect x="104.172" y="48.212" width="10.056" height="8.376" class="pwr" />
+<text x="109.200" y="53.000" class="ts" text-anchor="middle">U1</text>
+<circle cx="113.268" cy="54.680" r="0.480" class="dot"/>
+<text x="168.720" y="38.600" class="ts" text-anchor="start">1 TXD</text>
+<text x="168.720" y="44.696" class="ts" text-anchor="start">2 EN</text>
+<text x="168.720" y="50.792" class="ts" text-anchor="start">3 BAT</text>
+<text x="168.720" y="56.888" class="ts" text-anchor="start">4 GND</text>
+<text x="168.720" y="62.984" class="ts" text-anchor="start">5 RXD</text>
+<text x="168.720" y="69.080" class="ts" text-anchor="start">6 ANT</text>
+<text x="156.000" y="33.200" class="t b" text-anchor="middle">J1</text>
+<text x="16.800" y="44.000" class="t b" text-anchor="middle">J2</text>
+<text x="10.080" y="55.496" class="ts" text-anchor="end">masse</text>
+<text x="34.080" y="40.880" class="ts" text-anchor="middle">G</text>
+<text x="40.176" y="40.880" class="ts" text-anchor="middle">5V</text>
+<text x="46.272" y="40.880" class="ts" text-anchor="middle">T</text>
+<text x="52.368" y="40.880" class="ts" text-anchor="middle">R</text>
+<text x="43.224" y="31.400" class="ts b" text-anchor="middle">J3</text>
+<text x="59.184" y="48.392" class="ts" text-anchor="end">G</text>
+<text x="59.184" y="42.296" class="ts" text-anchor="end">R</text>
+<text x="59.184" y="36.200" class="ts" text-anchor="end">T</text>
+<text x="63.384" y="53.312" class="ts b" text-anchor="middle">J4</text>
+<text x="138.240" y="64.400" class="ts" text-anchor="middle">EN</text>
+<text x="139.440" y="56.840" class="ts" text-anchor="middle">ON</text>
+<text x="180.00" y="22.00" class="ts">Carte retournée, composants vers soi :</text>
+<text x="180.00" y="24.55" class="ts">c'est la face que JLCPCB équipe.</text>
+<text x="180.00" y="27.10" class="ts"></text>
+<text x="180.00" y="29.65" class="ts">Montés par JLCPCB : 18 composants CMS.</text>
+<text x="180.00" y="32.20" class="ts">À souder à la main, par le dessus :</text>
+<text x="180.00" y="34.75" class="ts">J1 (support 1 × 6), J2 (support 1 × 3),</text>
+<text x="180.00" y="37.30" class="ts">J3 (barrette 1 × 4 du module).</text>
+<text x="180.00" y="39.85" class="ts">J4 (barré) : non monté, prises de mesure</text>
+<text x="180.00" y="42.40" class="ts">T, R et masse du module.</text>
+<text x="180.00" y="44.95" class="ts"></text>
+<text x="180.00" y="47.50" class="ts">Ponts de soudure, état d'origine en doré :</text>
+<text x="180.00" y="50.05" class="ts">JP1 côté EN : le 5 V suit la broche 2.</text>
+<text x="182.50" y="52.60" class="ts">Côté ON : 5 V permanent (essais).</text>
+<text x="180.00" y="55.15" class="ts">JP3 ouvert : broche 6 en l'air.</text>
+<text x="180.00" y="57.70" class="ts"></text>
+<text x="180.00" y="60.25" class="ts">Point noir : broche 1 de U1, cathode de</text>
+<text x="180.00" y="62.80" class="ts">D1 et de D2.</text>
+<text x="180.00" y="65.35" class="ts"></text>
+<text x="180.00" y="67.90" class="ts">Aucun composant sous le module ni sur le</text>
+<text x="180.00" y="70.45" class="ts">trajet du câble : il part de la prise UFL,</text>
+<text x="180.00" y="73.00" class="ts">longe le bas de la carte sous la LED D2,</text>
+<text x="180.00" y="75.55" class="ts">puis tourne (rayon 5) pour passer sous le</text>
+<text x="180.00" y="78.10" class="ts">collier et sortir par le bas.</text>
+<rect x="180" y="84.0" width="4" height="2.4" class="pwr"/><text x="185.5" y="86.0" class="ts">alimentation 5 V : fusible, diode, abaisseur, LED</text>
+<rect x="180" y="87.4" width="4" height="2.4" class="ena"/><text x="185.5" y="89.4" class="ts">validation du 5 V par la broche 2</text>
+<rect x="180" y="90.8" width="4" height="2.4" class="ser"/><text x="185.5" y="92.8" class="ts">liaisons série : résistances de 470 Ω</text>
+<rect x="180" y="94.2" width="4" height="2.4" class="jmp"/><text x="185.5" y="96.2" class="ts">ponts de soudure</text>
+<rect x="180" y="97.6" width="4" height="2.4" class="cmp"/><text x="185.5" y="99.6" class="ts">connecteurs (soudés à la main)</text>
+<rect x="180" y="101.0" width="4" height="2.4" class="modx"/><text x="185.5" y="103.0" class="ts">emprise du module GEPRC</text>
+<rect x="180" y="104.4" width="4" height="2.4" class="ufl"/><text x="185.5" y="106.4" class="ts">prise UFL et câble d'antenne</text></svg>

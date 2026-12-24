@@ -1,0 +1,54 @@
+/*
+ * OpenRoyal - édition de liens du chargeur (MSP430F2618). Passé par le préprocesseur C : les adresses viennent de
+ * ../src/flashmap.h.
+ */
+#include "../src/flashmap.h"
+
+OUTPUT_ARCH(msp430)
+ENTRY(_start)
+
+MEMORY {
+  RAM (w)     : ORIGIN = MAP_BOOT_REQUEST + 4, LENGTH = MAP_RAM_END - MAP_BOOT_REQUEST - 4
+  BOOT (rx)   : ORIGIN = MAP_BOOT_START, LENGTH = 0xFFBE - MAP_BOOT_START
+  VECTORS (r) : ORIGIN = 0xFFC0, LENGTH = 0x40
+}
+
+SECTIONS
+{
+  .text :
+  {
+    KEEP (*(.text.start))
+    KEEP (*(.text.relay))
+    . = ALIGN(2);
+    *(.text .text.* .lowtext .lower.text .lower.text.* .either.text .either.text.*)
+    . = ALIGN(2);
+    *(.rodata .rodata.* .lower.rodata .lower.rodata.* .either.rodata .either.rodata.* .const .const:*)
+    . = ALIGN(2);
+  } > BOOT
+
+  .vectors : { KEEP (*(.vectors)) } > VECTORS
+
+  /* Aucune variable n'est initialisée au démarrage : ni copie, ni mise à zéro */
+  .noinit (NOLOAD) :
+  {
+    . = ALIGN(2);
+    *(.noinit .noinit.* .bss .bss.* .lower.bss .lower.bss.* .either.bss .either.bss.* COMMON)
+  } > RAM
+
+  .data : { *(.data .data.* .lower.data .lower.data.* .either.data .either.data.*) } > RAM AT> BOOT
+  ASSERT (SIZEOF(.data) == 0, "le chargeur ne doit pas avoir de variable initialisee")
+
+  .MSP430.attributes 0 : { KEEP (*(.MSP430.attributes)) KEEP (*(.gnu.attributes)) KEEP (*(__TI_build_attributes)) }
+  .comment        0 : { *(.comment) }
+  .debug_aranges  0 : { *(.debug_aranges) }
+  .debug_info     0 : { *(.debug_info .gnu.linkonce.wi.*) }
+  .debug_abbrev   0 : { *(.debug_abbrev) }
+  .debug_line     0 : { *(.debug_line .debug_line.* .debug_line_end) }
+  .debug_frame    0 : { *(.debug_frame) }
+  .debug_str      0 : { *(.debug_str) }
+  .debug_loc      0 : { *(.debug_loc) }
+  .debug_ranges   0 : { *(.debug_ranges) }
+  /DISCARD/ : { *(.note.GNU-stack) }
+}
+
+INCLUDE msp430f2618_symbols.ld

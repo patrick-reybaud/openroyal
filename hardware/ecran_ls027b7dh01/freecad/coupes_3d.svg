@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="753" height="641" viewBox="0 0 753 641" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40.0" y="26" font-size="16" font-weight="bold">Coupe A-A</text>
+<text x="40.0" y="44" font-size="9.5">x = 32.0 : axe du FPC et de J2</text>
+<text x="40.0" y="56" font-size="9.5">échelle 9 : 1, tirée du modèle 3D</text>
+<polygon points="49.00,479.00 49.00,594.20 62.50,594.20 62.50,479.00 49.00,479.00" fill="#8a9098" stroke="#202020" stroke-width="0.35"/>
+<polygon points="49.00,96.50 49.00,150.50 62.50,150.50 62.50,96.50 49.00,96.50" fill="#8a9098" stroke="#202020" stroke-width="0.35"/>
+<polygon points="62.50,558.20 62.50,569.00 101.20,569.00 101.20,558.20 62.50,558.20" fill="#8a9098" stroke="#202020" stroke-width="0.35"/>
+<polygon points="62.50,121.70 62.50,132.50 101.20,132.50 101.20,121.70 62.50,121.70" fill="#8a9098" stroke="#202020" stroke-width="0.35"/>
+<polygon points="62.50,140.69 62.50,505.37 64.57,505.37 64.57,140.69 62.50,140.69" fill="#3a4048" stroke="#202020" stroke-width="0.35"/>
+<polygon points="64.57,140.69 64.57,505.37 70.87,505.37 70.87,140.69 64.57,140.69" fill="#9cc3e4" stroke="#202020" stroke-width="0.35"/>
+<polygon points="70.87,137.99 70.87,523.37 76.27,523.37 76.27,137.99 70.87,137.99" fill="#6fa3cf" stroke="#202020" stroke-width="0.35"/>
+<polygon points="76.27,137.99 76.27,523.37 77.26,523.37 77.26,137.99 76.27,137.99" fill="#c8c8c0" stroke="#202020" stroke-width="0.35"/>
+<polygon points="70.87,512.57 69.97,512.57 69.97,530.57 70.13,531.94 70.61,533.24 71.38,534.38 72.40,535.32 73.61,535.98 74.94,536.35 75.82,536.42 81.83,536.42 83.20,536.26 84.50,535.78 85.64,535.01 86.58,533.99 87.25,532.78 87.61,531.45 87.68,530.57 87.68,487.85 90.83,474.35 90.83,438.35 89.93,438.35 89.93,474.35 86.78,487.85 86.78,530.57 86.62,531.83 86.14,533.00 85.38,534.02 84.39,534.81 83.22,535.32 81.97,535.52 81.83,535.52 75.82,535.52 74.56,535.36 73.39,534.88 72.37,534.12 71.58,533.12 71.07,531.96 70.87,530.71 70.87,530.57 70.87,512.57" fill="#f09a20" stroke="#202020" stroke-width="0.35"/>
+<polygon points="90.83,438.35 90.83,474.35 92.63,474.35 92.63,438.35 90.83,438.35" fill="#b06a10" stroke="#202020" stroke-width="0.35"/>
+<polygon points="77.26,137.99 77.26,523.37 77.78,523.37 77.78,137.99 77.26,137.99" fill="#efe6a8" stroke="#202020" stroke-width="0.35"/>
+<polygon points="78.19,526.97 86.38,526.97 86.38,231.79 86.38,133.40 78.19,133.40 78.19,526.97" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="87.14,431.15 87.14,441.50 89.84,441.50 89.84,431.15 87.14,431.15" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="89.84,431.15 89.84,436.10 93.44,436.10 93.44,431.15 89.84,431.15" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="93.44,431.15 93.44,441.50 96.14,441.50 96.14,431.15 93.44,431.15" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="91.19,380.45 90.79,380.45 87.55,380.45 87.55,387.65 90.79,387.65 91.19,387.65 91.19,380.45" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="87.14,441.50 87.14,465.35 89.84,465.35 89.84,441.50 87.14,441.50" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="93.44,441.50 93.44,465.35 96.14,465.35 96.14,441.50 93.44,441.50" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="86.69,479.42 86.69,476.75 86.46,476.75 86.38,476.75 86.38,479.42 86.69,479.42" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<line x1="62.5" y1="78" x2="62.5" y2="580.7" stroke="#c03030" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="65.5" y="76" font-size="8.5" fill="#c03030">z 0 face avant</text>
+<line x1="77.3" y1="87" x2="77.3" y2="580.7" stroke="#c03030" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="80.3" y="85" font-size="8.5" fill="#c03030">z 1.64 dos du verre</text>
+<line x1="86.8" y1="96" x2="86.8" y2="580.7" stroke="#c03030" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="89.8" y="94" font-size="8.5" fill="#c03030">z 2.70 dos du PCB</text>
+<line x1="101.2" y1="105" x2="101.2" y2="580.7" stroke="#c03030" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="104.2" y="103" font-size="8.5" fill="#c03030">z 4.30 dos d'origine</text>
+<text x="40.0" y="596.7" font-size="8.5">avant (fenêtre) à gauche, arrière à droite, y vers le bas</text>
+<text x="396.5" y="26" font-size="16" font-weight="bold">Coupe B-B</text>
+<text x="396.5" y="44" font-size="9.5">x = 46.0 : axe de la nappe et de J1</text>
+<text x="396.5" y="56" font-size="9.5">échelle 9 : 1, tirée du modèle 3D</text>
+<polygon points="405.50,479.00 405.50,594.20 419.00,594.20 419.00,479.00 405.50,479.00" fill="#8a9098" stroke="#202020" stroke-width="0.35"/>
+<polygon points="405.50,96.50 405.50,150.50 419.00,150.50 419.00,96.50 405.50,96.50" fill="#8a9098" stroke="#202020" stroke-width="0.35"/>
+<polygon points="419.00,558.20 419.00,569.00 457.70,569.00 457.70,558.20 419.00,558.20" fill="#8a9098" stroke="#202020" stroke-width="0.35"/>
+<polygon points="419.00,121.70 419.00,132.50 457.70,132.50 457.70,121.70 419.00,121.70" fill="#8a9098" stroke="#202020" stroke-width="0.35"/>
+<polygon points="419.00,140.69 419.00,505.37 421.07,505.37 421.07,140.69 419.00,140.69" fill="#3a4048" stroke="#202020" stroke-width="0.35"/>
+<polygon points="421.07,140.69 421.07,505.37 427.37,505.37 427.37,140.69 421.07,140.69" fill="#9cc3e4" stroke="#202020" stroke-width="0.35"/>
+<polygon points="427.37,137.99 427.37,523.37 432.77,523.37 432.77,137.99 427.37,137.99" fill="#6fa3cf" stroke="#202020" stroke-width="0.35"/>
+<polygon points="432.77,137.99 432.77,523.37 433.76,523.37 433.76,137.99 432.77,137.99" fill="#c8c8c0" stroke="#202020" stroke-width="0.35"/>
+<polygon points="433.76,137.99 433.76,523.37 434.28,523.37 434.28,137.99 433.76,137.99" fill="#efe6a8" stroke="#202020" stroke-width="0.35"/>
+<polygon points="452.73,492.05 451.07,491.89 449.47,491.40 448.00,490.62 446.70,489.56 445.64,488.28 444.85,486.81 444.35,485.21 444.18,483.50 444.18,344.00 449.76,330.50 449.76,299.00 448.86,299.00 448.86,330.50 443.28,344.00 443.28,483.50 443.45,485.25 443.93,486.94 444.72,488.51 445.78,489.90 447.09,491.08 448.59,491.99 450.23,492.61 452.73,492.95 542.73,492.95 542.73,492.05 452.73,492.05" fill="#d0602a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="434.69,557.30 442.88,557.30 442.88,239.37 442.88,133.40 434.69,133.40 434.69,557.30" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="444.05,238.70 444.05,245.90 447.29,245.90 447.29,238.70 444.05,238.70" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.64,263.13 443.79,263.40 443.96,263.45 446.48,263.45 446.75,263.30 446.79,263.13 446.79,261.96 446.64,261.70 446.48,261.65 446.79,261.65 446.79,256.25 446.48,256.25 446.75,256.10 446.79,255.94 446.79,254.76 446.64,254.50 446.48,254.45 443.96,254.45 443.69,254.60 443.64,254.77 443.64,255.93 443.79,256.20 443.96,256.25 443.96,261.65 443.69,261.80 443.64,261.96 443.64,263.13" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.64,281.50 443.64,293.29 460.74,293.29 460.74,281.50 443.64,281.50" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.64,275.19 443.64,281.50 444.99,281.50 445.44,281.50 445.44,275.19 443.64,275.19" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.64,307.69 443.64,317.59 448.59,317.59 448.59,307.69 443.64,307.69" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="452.64,307.69 452.64,325.60 460.74,325.60 460.74,307.69 452.64,307.69" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="448.59,295.09 448.59,315.79 449.22,315.79 449.22,295.09 448.59,295.09" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.64,293.29 443.64,307.69 448.59,307.69 448.59,293.29 443.64,293.29" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="452.64,293.29 452.64,307.69 460.74,307.69 460.74,293.29 452.64,293.29" fill="#e6dfcc" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.19,230.60 443.19,228.82 442.88,228.82 442.88,230.60 443.19,230.60" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.19,280.60 443.19,262.64 442.96,262.64 442.88,262.64 442.88,280.60 443.19,280.60" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.19,235.10 443.19,233.32 442.88,233.32 442.88,235.10 443.19,235.10" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="442.88,255.26 443.19,255.26 443.19,250.50 442.88,250.50 442.88,255.26" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.24,265.97 443.24,261.11 442.97,261.11 442.88,261.11 442.88,265.97 443.24,265.97" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.24,284.19 443.24,275.19 442.88,275.19 442.88,284.19 443.24,284.19" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.24,256.79 443.24,251.93 442.88,251.93 442.88,256.79 443.24,256.79" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<polygon points="443.24,246.18 443.24,238.42 442.97,238.42 442.88,238.42 442.88,246.18 443.24,246.18" fill="#3d8a4a" stroke="#202020" stroke-width="0.35"/>
+<line x1="419.0" y1="78" x2="419.0" y2="580.7" stroke="#c03030" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="422.0" y="76" font-size="8.5" fill="#c03030">z 0 face avant</text>
+<line x1="433.8" y1="87" x2="433.8" y2="580.7" stroke="#c03030" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="436.8" y="85" font-size="8.5" fill="#c03030">z 1.64 dos du verre</text>
+<line x1="443.3" y1="96" x2="443.3" y2="580.7" stroke="#c03030" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="446.3" y="94" font-size="8.5" fill="#c03030">z 2.70 dos du PCB</text>
+<line x1="457.7" y1="105" x2="457.7" y2="580.7" stroke="#c03030" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="460.7" y="103" font-size="8.5" fill="#c03030">z 4.30 dos d'origine</text>
+<text x="396.5" y="596.7" font-size="8.5">avant (fenêtre) à gauche, arrière à droite, y vers le bas</text>
+<rect x="40" y="599" width="12" height="9" fill="#8a9098" stroke="#202020" stroke-width="0.4"/><text x="56" y="607" font-size="9">coque (hypothèse)</text>
+<rect x="175" y="599" width="12" height="9" fill="#3a4048" stroke="#202020" stroke-width="0.4"/><text x="191" y="607" font-size="9">polariseur</text>
+<rect x="309" y="599" width="12" height="9" fill="#9cc3e4" stroke="#202020" stroke-width="0.4"/><text x="325" y="607" font-size="9">verre avant</text>
+<rect x="444" y="599" width="12" height="9" fill="#6fa3cf" stroke="#202020" stroke-width="0.4"/><text x="460" y="607" font-size="9">verre arrière</text>
+<rect x="578" y="599" width="12" height="9" fill="#efe6a8" stroke="#202020" stroke-width="0.4"/><text x="594" y="607" font-size="9">adhésif</text>
+<rect x="40" y="615" width="12" height="9" fill="#3d8a4a" stroke="#202020" stroke-width="0.4"/><text x="56" y="623" font-size="9">PCB et composants</text>
+<rect x="175" y="615" width="12" height="9" fill="#e6dfcc" stroke="#202020" stroke-width="0.4"/><text x="191" y="623" font-size="9">J1, J2</text>
+<rect x="309" y="615" width="12" height="9" fill="#f09a20" stroke="#202020" stroke-width="0.4"/><text x="325" y="623" font-size="9">FPC</text>
+<rect x="444" y="615" width="12" height="9" fill="#d0602a" stroke="#202020" stroke-width="0.4"/><text x="460" y="623" font-size="9">nappe</text>
+</svg>

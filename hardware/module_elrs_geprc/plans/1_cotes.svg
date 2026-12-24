@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 92" width="1000" height="368"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.sock{fill:#4a4f55;stroke:#111;stroke-width:.2}
+.hdr{fill:#3d4247;stroke:#111;stroke-width:.2}
+.pin{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.mod{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.25}
+.modx{fill:#b9d4ea;fill-opacity:.35;stroke:#2b6a99;stroke-width:.25;stroke-dasharray:1.5 .8}
+.ufl{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.coax{fill:none;stroke:#c27c00;stroke-width:.9;stroke-linecap:round}
+.tie{fill:none;stroke:#7d55c7;stroke-width:.45}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.bare{fill:#fff;stroke:none}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+.pwr{fill:#f7d4b8;stroke:#8a3b0a;stroke-width:.2}
+.ena{fill:#fff0b0;stroke:#8a7000;stroke-width:.2}
+.ser{fill:#cfe0f7;stroke:#1565c0;stroke-width:.2}
+.jmp{fill:#fff;stroke:#6b5200;stroke-width:.25}
+.jpad{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.jopen{fill:#fff;stroke:#6b5200;stroke-width:.2}
+.dot{fill:#111;stroke:none}
+.wsig{fill:none;stroke:#1565c0;stroke-width:.4}
+.wpwr{fill:none;stroke:#c0262d;stroke-width:.55}
+.wgnd{fill:none;stroke:#1b6e2a;stroke-width:.55}
+.nsig{fill:#1565c0}.npwr{fill:#c0262d}.ngnd{fill:#1b6e2a}
+.bx{fill:#fff;stroke:#333;stroke-width:.22}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.tx{font-size:1.2px}
+.cut{fill:none;stroke:#000;stroke-width:.2}
+.modp{fill:none;stroke:#2b6a99;stroke-width:.2;stroke-dasharray:1.5 .8}
+.b{font-weight:bold}.mut{fill:#5b6670}.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333"/></marker><marker id="arS" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#1565c0"/></marker><marker id="arP" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#c0262d"/></marker><marker id="arG" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#1b6e2a"/></marker></defs><rect x="1" y="1" width="248" height="90" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 1 — Contour d'origine 64,5 × 40,5, relevé le 06/12/2026, et carte rabotée 64,5 × 23,5</text>
+<text x="30.00" y="22.00" class="tv">Vue de dessus : contour du module d'origine (tirets) et carte rabotée</text>
+<rect x="30.000" y="34.000" width="64.500" height="40.500" rx="1.000" class="ghost"/>
+<rect x="30.000" y="43.000" width="64.500" height="23.500" rx="1.000" class="pcb"/>
+<rect x="33.230" y="46.730" width="2.540" height="15.240" class="cmp" />
+<circle cx="34.500" cy="48.000" r="0.500" class="pin"/>
+<circle cx="34.500" cy="50.540" r="0.500" class="pin"/>
+<circle cx="34.500" cy="53.080" r="0.500" class="pin"/>
+<circle cx="34.500" cy="55.620" r="0.500" class="pin"/>
+<circle cx="34.500" cy="58.160" r="0.500" class="pin"/>
+<circle cx="34.500" cy="60.700" r="0.500" class="pin"/>
+<rect x="91.230" y="51.230" width="2.540" height="7.620" class="cmp" />
+<circle cx="92.500" cy="52.500" r="0.500" class="pin"/>
+<circle cx="92.500" cy="55.040" r="0.500" class="pin"/>
+<circle cx="92.500" cy="57.580" r="0.500" class="pin"/>
+<text x="28.800" y="48.600" class="ts" text-anchor="end">1 TXD</text>
+<text x="28.800" y="51.140" class="ts" text-anchor="end">2 EN</text>
+<text x="28.800" y="53.680" class="ts" text-anchor="end">3 BAT</text>
+<text x="28.800" y="56.220" class="ts" text-anchor="end">4 GND</text>
+<text x="28.800" y="58.760" class="ts" text-anchor="end">5 RXD</text>
+<text x="28.800" y="61.300" class="ts" text-anchor="end">6 ANT</text>
+<text x="36.600" y="55.050" class="t b" text-anchor="start">J1</text>
+<text x="90.400" y="55.740" class="t b" text-anchor="end">J2</text>
+<text x="66.250" y="39.100" class="ts mut" text-anchor="middle">retiré : 9</text>
+<text x="66.250" y="72.500" class="ts mut" text-anchor="middle">retiré : 8</text>
+<text x="64.250" y="47.400" class="ts" text-anchor="middle">carte rabotée : dessus nu,</text>
+<text x="64.250" y="49.800" class="ts" text-anchor="middle">connecteurs, module et composants dessous</text>
+<line x1="30.000" y1="33.400" x2="30.000" y2="28.000" class="dl"/>
+<line x1="94.500" y1="33.400" x2="94.500" y2="28.000" class="dl"/>
+<line x1="30.000" y1="29.000" x2="94.500" y2="29.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="62.250" y="28.300" class="t" text-anchor="middle">64,5</text>
+<line x1="29.400" y1="34.000" x2="14.000" y2="34.000" class="dl"/>
+<line x1="29.400" y1="74.500" x2="14.000" y2="74.500" class="dl"/>
+<line x1="15.000" y1="34.000" x2="15.000" y2="74.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="14.300" y="54.250" class="t" text-anchor="middle" transform="rotate(-90 14.300 54.250)">40,5</text>
+<line x1="29.400" y1="34.000" x2="21.000" y2="34.000" class="dl"/>
+<line x1="29.400" y1="43.000" x2="21.000" y2="43.000" class="dl"/>
+<line x1="22.000" y1="34.000" x2="22.000" y2="43.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="21.300" y="38.500" class="t" text-anchor="middle" transform="rotate(-90 21.300 38.500)">9</text>
+<line x1="29.400" y1="43.000" x2="21.000" y2="43.000" class="dl"/>
+<line x1="29.400" y1="66.500" x2="21.000" y2="66.500" class="dl"/>
+<line x1="22.000" y1="43.000" x2="22.000" y2="66.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="21.300" y="54.750" class="t" text-anchor="middle" transform="rotate(-90 21.300 54.750)">23,5</text>
+<line x1="29.400" y1="66.500" x2="21.000" y2="66.500" class="dl"/>
+<line x1="29.400" y1="74.500" x2="21.000" y2="74.500" class="dl"/>
+<line x1="22.000" y1="66.500" x2="22.000" y2="74.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="21.300" y="70.500" class="t" text-anchor="middle" transform="rotate(-90 21.300 70.500)">8</text>
+<line x1="30.000" y1="38.900" x2="30.000" y2="38.500" class="dl"/>
+<line x1="34.500" y1="47.400" x2="34.500" y2="38.500" class="dl"/>
+<line x1="30.000" y1="39.500" x2="34.500" y2="39.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="32.250" y="38.800" class="t" text-anchor="middle">4,5</text>
+<line x1="41.400" y1="34.000" x2="41.000" y2="34.000" class="dl"/>
+<line x1="35.100" y1="48.000" x2="43.000" y2="48.000" class="dl"/>
+<line x1="42.000" y1="34.000" x2="42.000" y2="48.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="41.300" y="41.000" class="t" text-anchor="middle" transform="rotate(-90 41.300 41.000)">14</text>
+<line x1="35.100" y1="48.000" x2="43.000" y2="48.000" class="dl"/>
+<line x1="35.100" y1="60.700" x2="43.000" y2="60.700" class="dl"/>
+<line x1="42.000" y1="48.000" x2="42.000" y2="60.700" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="41.300" y="54.350" class="t" text-anchor="middle" transform="rotate(-90 41.300 54.350)">5 × 2,54</text>
+<line x1="34.500" y1="61.300" x2="34.500" y2="70.700" class="dl"/>
+<line x1="92.500" y1="58.180" x2="92.500" y2="70.700" class="dl"/>
+<line x1="34.500" y1="69.700" x2="92.500" y2="69.700" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="63.500" y="69.000" class="t" text-anchor="middle">58 (entraxe)</text>
+<line x1="95.100" y1="34.000" x2="100.500" y2="34.000" class="dl"/>
+<line x1="93.100" y1="52.500" x2="100.500" y2="52.500" class="dl"/>
+<line x1="99.500" y1="34.000" x2="99.500" y2="52.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="98.800" y="43.250" class="t" text-anchor="middle" transform="rotate(-90 98.800 43.250)">18,5</text>
+<line x1="93.100" y1="52.500" x2="100.500" y2="52.500" class="dl"/>
+<line x1="93.100" y1="57.580" x2="100.500" y2="57.580" class="dl"/>
+<line x1="99.500" y1="52.500" x2="99.500" y2="57.580" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="98.800" y="55.040" class="t" text-anchor="middle" transform="rotate(-90 98.800 55.040)"></text>
+<text x="100.700" y="55.740" class="t hyp" text-anchor="start">2 × 2,54</text>
+<line x1="92.500" y1="58.180" x2="92.500" y2="64.500" class="dl"/>
+<line x1="94.500" y1="62.900" x2="94.500" y2="62.500" class="dl"/>
+<line x1="89.500" y1="63.500" x2="92.500" y2="63.500" class="dl" marker-end="url(#ar)"/><line x1="97.500" y1="63.500" x2="94.500" y2="63.500" class="dl" marker-end="url(#ar)"/>
+<text x="98.000" y="64.200" class="t">2</text>
+<text x="30.000" y="79.000" class="ts" text-anchor="start">Coins arrondis à R 1 (choix). Carte de 1,6 d'épaisseur.</text>
+<text x="124.00" y="22.00" class="tv">Carte rabotée : module, prise UFL et collier (par transparence)</text>
+<rect x="124.000" y="43.000" width="64.500" height="23.500" rx="1.000" class="pcb"/>
+<rect x="127.230" y="46.730" width="2.540" height="15.240" class="ghost" />
+<rect x="185.230" y="51.230" width="2.540" height="7.620" class="ghost" />
+<rect x="165.820" y="45.730" width="2.540" height="7.620" class="ghost" />
+<rect x="169.990" y="46.100" width="11.000" height="17.000" class="mod" />
+<circle cx="179.300" cy="47.000" r="0.500" class="pin"/>
+<text x="179.300" y="49.300" class="ts" text-anchor="middle">G</text>
+<circle cx="176.760" cy="47.000" r="0.500" class="pin"/>
+<text x="176.760" y="49.300" class="ts" text-anchor="middle">5V</text>
+<circle cx="174.220" cy="47.000" r="0.500" class="pin"/>
+<text x="174.220" y="49.300" class="ts" text-anchor="middle">T</text>
+<circle cx="171.680" cy="47.000" r="0.500" class="pin"/>
+<text x="171.680" y="49.300" class="ts" text-anchor="middle">R</text>
+<text x="175.490" y="53.600" class="ts" text-anchor="middle">GEPRC Nano</text>
+<text x="175.490" y="55.800" class="ts" text-anchor="middle">17 × 11</text>
+<circle cx="152.550" cy="62.600" r="1.600" class="hole"/>
+<circle cx="159.950" cy="62.600" r="1.600" class="hole"/>
+<path d="M171.490,61.000 C168.077,61.000 164.663,60.000 161.250,60.000" class="coax" />
+<path d="M161.250,60.000 C158.488,60.000 156.250,62.239 156.250,65.000" class="coax" />
+<line x1="156.250" y1="65.000" x2="156.250" y2="69.000" class="coax" />
+<line x1="152.550" y1="62.600" x2="159.950" y2="62.600" class="tie" />
+<circle cx="171.490" cy="61.000" r="1.300" class="ufl"/>
+<text x="173.390" y="60.400" class="ts" text-anchor="start">UFL</text>
+<text x="168.800" y="59.100" class="ts" text-anchor="end">câble d'antenne</text>
+<text x="150.350" y="63.200" class="ts" text-anchor="end">2 × Ø 3,2</text>
+<text x="150.350" y="65.500" class="ts" text-anchor="end">axe à 3,9 du bord bas</text>
+<line x1="124.000" y1="42.400" x2="124.000" y2="39.000" class="dl"/>
+<line x1="179.300" y1="46.400" x2="179.300" y2="39.000" class="dl"/>
+<line x1="124.000" y1="40.000" x2="179.300" y2="40.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="151.650" y="39.300" class="t" text-anchor="middle">55,3</text>
+<line x1="189.100" y1="43.000" x2="193.500" y2="43.000" class="dl"/>
+<line x1="179.900" y1="47.000" x2="193.500" y2="47.000" class="dl"/>
+<line x1="192.500" y1="43.000" x2="192.500" y2="47.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="191.800" y="45.000" class="t" text-anchor="middle" transform="rotate(-90 191.800 45.000)">4</text>
+<line x1="189.100" y1="43.000" x2="198.500" y2="43.000" class="dl"/>
+<line x1="172.090" y1="61.000" x2="198.500" y2="61.000" class="dl"/>
+<line x1="197.500" y1="43.000" x2="197.500" y2="61.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="196.800" y="52.000" class="t hyp" text-anchor="middle" transform="rotate(-90 196.800 52.000)">18</text>
+<line x1="124.000" y1="67.100" x2="124.000" y2="70.700" class="dl"/>
+<line x1="171.490" y1="61.600" x2="171.490" y2="70.700" class="dl"/>
+<line x1="124.000" y1="69.700" x2="171.490" y2="69.700" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="147.745" y="69.000" class="t hyp" text-anchor="middle">47,49</text>
+<line x1="124.000" y1="67.100" x2="124.000" y2="75.000" class="dl"/>
+<line x1="152.550" y1="63.200" x2="152.550" y2="75.000" class="dl"/>
+<line x1="124.000" y1="74.000" x2="152.550" y2="74.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="138.275" y="73.300" class="t" text-anchor="middle">28,55</text>
+<line x1="152.550" y1="63.200" x2="152.550" y2="75.000" class="dl"/>
+<line x1="159.950" y1="63.200" x2="159.950" y2="75.000" class="dl"/>
+<line x1="152.550" y1="74.000" x2="159.950" y2="74.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="156.250" y="73.300" class="t" text-anchor="middle">7,4</text>
+<line x1="159.950" y1="63.200" x2="159.950" y2="75.000" class="dl"/>
+<line x1="188.500" y1="67.100" x2="188.500" y2="75.000" class="dl"/>
+<line x1="159.950" y1="74.000" x2="188.500" y2="74.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="174.225" y="73.300" class="t" text-anchor="middle">28,55</text>
+<text x="203.00" y="24.00" class="ts">À gauche, en noir : cotes relevées</text>
+<text x="203.00" y="26.55" class="ts">sur la radio le 06/12/2026.</text>
+<text x="203.00" y="29.10" class="ts hyp">Pas du 3 points non relevé :</text>
+<text x="203.00" y="31.65" class="ts hyp">supposé de 2,54.</text>
+<text x="203.00" y="34.20" class="ts"></text>
+<text x="203.00" y="36.75" class="ts">Le contour d'origine est plus grand</text>
+<text x="203.00" y="39.30" class="ts">que nécessaire : la carte en garde</text>
+<text x="203.00" y="41.85" class="ts">la largeur et la place des deux</text>
+<text x="203.00" y="44.40" class="ts">connecteurs, rabotée de 9 en haut</text>
+<text x="203.00" y="46.95" class="ts">et de 8 en bas.</text>
+<text x="203.00" y="49.50" class="ts"></text>
+<text x="203.00" y="52.05" class="ts">À droite : pastille G du module à</text>
+<text x="203.00" y="54.60" class="ts">55,3 / 4. Prise UFL en bas à gauche</text>
+<text x="203.00" y="57.15" class="ts">du module, côté R (vu sur le module).</text>
+<text x="203.00" y="59.70" class="ts hyp">Sa place exacte est lue sur photo :</text>
+<text x="203.00" y="62.25" class="ts hyp">1,5 du grand côté, 2,1 du bout.</text>
+<text x="203.00" y="64.80" class="ts"></text>
+<text x="203.00" y="67.35" class="ts">Collier : 2 trous Ø 3,2, entraxe 7,4,</text>
+<text x="203.00" y="69.90" class="ts">centrés sur la largeur.</text>
+<rect x="203" y="73.0" width="4" height="2.4" class="pcb"/><text x="208.5" y="75.0" class="ts">carte FR4 1,6</text>
+<rect x="203" y="76.4" width="4" height="2.4" class="cmp"/><text x="208.5" y="78.4" class="ts">supports de la baie</text>
+<rect x="203" y="79.8" width="4" height="2.4" class="mod"/><text x="208.5" y="81.8" class="ts">module GEPRC (dessous)</text>
+<rect x="203" y="83.2" width="4" height="2.4" class="ufl"/><text x="208.5" y="85.2" class="ts">prise UFL, câble</text>
+<rect x="203" y="86.6" width="4" height="2.4" class="ghost"/><text x="208.5" y="88.6" class="ts">contour d'origine, rappels</text></svg>

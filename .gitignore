@@ -1,0 +1,41 @@
+# Ce dépôt est PUBLIC. N'y entrent que les travaux du projet : rien de Multiplex, rien de personnel.
+# Avant de retirer une ligne ci-dessous, lire « Ce qui n'est pas publié » dans README.md.
+
+# Multiplex : notices, logiciel PC, firmwares officiels, désassemblage et extractions. Usage personnel.
+/reference/
+/firmware/royalpro_official/
+/analysis/roypro7_356.asm
+/analysis/ui_356/
+
+# Radio de travail : dumps de sa flash (dont le firmware d'origine), réglages, modèles, journaux
+/sauvegardes/
+
+# Compilateur GCC MSP430 de TI (477 Mo) : se télécharge sur ti.com, voir scripts/README.md
+/toolchain/
+
+# Fichiers compilés et images archivées
+/firmware/openroyal/build/
+/firmware/archive/
+/probe/backup/*.bin
+/probe/backup/*_avant_*
+/hardware/module_elrs_geprc/build/
+/hardware/module_elrs_geprc/archive/
+
+# Modèles 3D de fabricants (Hirose, Molex) et assemblages qui les contiennent : non redistribuables
+*.3dshapes/
+/hardware/ecran_ls027b7dh01/freecad/ls027_ensemble.step
+/hardware/ecran_ls027b7dh01/freecad/ls027_ensemble.FCStd
+/hardware/ecran_ls027b7dh01/freecad/pcb_adaptateur.step
+
+# KiCad, Python, macOS
+*-backups/
+*.kicad_prl
+fp-info-cache
+__pycache__/
+*.pyc
+.DS_Store
+
+# Description du firmware d'origine tirée de son désassemblage, et outil qui en extrait polices et textes
+/analysis/FIRMWARE_NOTES.md
+/analysis/UI_NOTES.md
+/tools/extract_ui.py

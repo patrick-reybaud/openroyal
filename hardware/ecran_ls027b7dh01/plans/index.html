@@ -1,0 +1,925 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Implantation LS027B7DH01</title>
+<style>
+:root{--bg:#eef0f2;--fg:#1d2329;--mut:#5b6670;--card:#fff;--line:#d4d9de;--hyp:#c0262d;--ok:#1b6e2a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#16191c;--fg:#e4e7ea;--mut:#9aa4ad;--card:#21262b;--line:#353c43;--hyp:#ff7b74;--ok:#6fd38a}}
+:root[data-theme=dark]{--bg:#16191c;--fg:#e4e7ea;--mut:#9aa4ad;--card:#21262b;--line:#353c43;--hyp:#ff7b74;--ok:#6fd38a}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:22px;margin:0 0 4px} h2{font-size:17px;margin:32px 0 8px} p{color:var(--mut);margin:4px 0 12px}
+figure{margin:0 0 18px;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:auto}
+figure svg,figure img{display:block;width:100%;height:auto;min-width:720px} figcaption{padding:6px 10px;color:#5b6670;font-size:13px;border-top:1px solid #d4d9de}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:13px}
+td,th{border-bottom:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
+tr.hyp td:nth-child(3),tr.fig td:nth-child(3){color:var(--hyp);font-weight:600} tr.mes td:nth-child(3){color:var(--ok)}
+.tw{overflow-x:auto} ul{padding-left:18px} li{margin:0 0 6px} .hypt{color:var(--hyp);font-weight:600} li.warn b{color:var(--hyp)} li.ok b{color:var(--ok)}
+</style></head><body><main>
+<h1>Implantation du LCD Sharp LS027B7DH01 à la place de l'écran d'origine</h1>
+<p>Plans générés par <code>hardware/ecran_ls027b7dh01/gen_plans.py</code>. Cotes en mm. En rouge : hypothèses à confirmer (figure 8-1 Sharp non lue, relevés manquants).</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 124" width="1000" height="496"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.glass{fill:#dbeaf6;stroke:#2b6a99;stroke-width:.25}
+.aa{fill:#c7e6c9;stroke:#2d7a3a;stroke-width:.2}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.pcbx{fill:none;stroke:#2e5e2b;stroke-width:.25;stroke-dasharray:1.5 .8}
+.fpc{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.fpcl{fill:none;stroke:#c27c00;stroke-width:.35}
+.nap{fill:#f08a4b;stroke:#8a3b0a;stroke-width:.2}
+.napl{fill:none;stroke:#d4581b;stroke-width:.4}
+.ring{fill:#c9b98f;stroke:#5b4a1d;stroke-width:.25}
+.mask{fill:#2c2c2c;fill-opacity:.88;stroke:#000;stroke-width:.25}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.zone{fill:#fff3c4;fill-opacity:.6;stroke:#a08400;stroke-width:.15;stroke-dasharray:1 .5}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.win{fill:none;stroke:#7b1fa2;stroke-width:.45;stroke-dasharray:2 .8}
+.silk{fill:none;stroke:#fff;stroke-width:.35}
+.fpcx{fill:#f1b94a;fill-opacity:.55;stroke:#9a6200;stroke-width:.2;stroke-dasharray:1 .5}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.glass2{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.15}
+.bare{fill:#fff;stroke:none}
+.glassl{stroke:#2b6a99;stroke-width:.15;fill:none}
+.tape{fill:#7d55c7;stroke:none}
+.case{fill:#cfd8dc;stroke:#607d8b;stroke-width:.2}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+.ct{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.ctf{fill:none;stroke:#1565c0;stroke-width:.32}
+.blk{fill:#3d4247;stroke:#111;stroke-width:.2}
+.mcu{fill:#555b61;stroke:#111;stroke-width:.2}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333" transform="scale(1)"/></marker><pattern id="hat" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#8a3b0a" stroke-width=".25"/></pattern></defs><rect x="1" y="1" width="248" height="122" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 1 — Écran d'origine : verre 64 × 47,3 × 2,7, PCB collé 64 × 35 × 1,6, nappe 7 contacts pas 1,0</text>
+<text x="14.00" y="21.00" class="tv">Vue de face (côté utilisateur)</text>
+<rect x="14.000" y="30.000" width="64.000" height="47.300" class="glass" />
+<rect x="14.000" y="40.000" width="64.000" height="35.000" class="pcbx" />
+<rect x="18.000" y="32.000" width="56.000" height="36.500" class="win" />
+<text x="19.000" y="35.000" class="ts" text-anchor="start">fenêtre de la coque 56 × 36,5</text>
+<text x="19.000" y="37.400" class="ts hyp" text-anchor="start">(centrée en largeur : supposé)</text>
+<line x1="60.000" y1="38.000" x2="60.000" y2="79.300" class="ctr"/>
+<line x1="14.000" y1="29.400" x2="14.000" y2="26.500" class="dl"/>
+<line x1="78.000" y1="29.400" x2="78.000" y2="26.500" class="dl"/>
+<line x1="14.000" y1="27.500" x2="78.000" y2="27.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="46.000" y="26.800" class="t" text-anchor="middle">64</text>
+<line x1="13.400" y1="30.000" x2="10.000" y2="30.000" class="dl"/>
+<line x1="13.400" y1="77.300" x2="10.000" y2="77.300" class="dl"/>
+<line x1="11.000" y1="30.000" x2="11.000" y2="77.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="10.300" y="53.650" class="t" text-anchor="middle" transform="rotate(-90 10.300 53.650)">47,3</text>
+<line x1="18.600" y1="30.000" x2="82.000" y2="30.000" class="dl"/>
+<line x1="18.600" y1="32.000" x2="82.000" y2="32.000" class="dl"/>
+<line x1="81.000" y1="27.000" x2="81.000" y2="30.000" class="dl" marker-end="url(#ar)"/><line x1="81.000" y1="35.000" x2="81.000" y2="32.000" class="dl" marker-end="url(#ar)"/>
+<text x="80.300" y="26.500" class="t" text-anchor="end">2</text>
+<line x1="74.600" y1="32.000" x2="82.000" y2="32.000" class="dl"/>
+<line x1="74.600" y1="68.500" x2="82.000" y2="68.500" class="dl"/>
+<line x1="81.000" y1="32.000" x2="81.000" y2="68.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="80.300" y="50.250" class="t" text-anchor="middle" transform="rotate(-90 80.300 50.250)">36,5</text>
+<line x1="18.000" y1="69.100" x2="18.000" y2="87.300" class="dl"/>
+<line x1="74.000" y1="69.100" x2="74.000" y2="87.300" class="dl"/>
+<line x1="18.000" y1="86.300" x2="74.000" y2="86.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="46.000" y="85.600" class="t" text-anchor="middle">56</text>
+<line x1="14.000" y1="77.900" x2="14.000" y2="82.800" class="dl"/>
+<line x1="60.000" y1="77.900" x2="60.000" y2="82.800" class="dl"/>
+<line x1="14.000" y1="81.800" x2="60.000" y2="81.800" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="37.000" y="81.100" class="t" text-anchor="middle">46 (axe nappe)</text>
+<text x="106.00" y="21.00" class="tv">Vue de derrière</text>
+<rect x="106.000" y="30.000" width="64.000" height="47.300" class="glass" />
+<rect x="106.000" y="40.000" width="64.000" height="35.000" class="pcb" />
+<rect x="120.000" y="49.000" width="8.000" height="21.000" class="nap" />
+<rect x="120.000" y="49.000" width="8.000" height="3.000" class="" fill="url(#hat)"/>
+<line x1="127.000" y1="49.300" x2="127.000" y2="70.000" class="napl"/>
+<line x1="126.000" y1="49.300" x2="126.000" y2="70.000" class="napl"/>
+<line x1="125.000" y1="49.300" x2="125.000" y2="70.000" class="napl"/>
+<line x1="124.000" y1="49.300" x2="124.000" y2="70.000" class="napl"/>
+<line x1="123.000" y1="49.300" x2="123.000" y2="70.000" class="napl"/>
+<line x1="122.000" y1="49.300" x2="122.000" y2="70.000" class="napl"/>
+<line x1="121.000" y1="49.300" x2="121.000" y2="70.000" class="napl"/>
+<text x="129.000" y="51.200" class="ts hyp" text-anchor="start">soudure (longueur supposée)</text>
+<text x="129.000" y="70.700" class="ts" text-anchor="start">coude vers l'arrière → carte mère</text>
+<line x1="124.000" y1="38.000" x2="124.000" y2="79.300" class="ctr"/>
+<line x1="172.000" y1="70.000" x2="104.000" y2="70.000" class="ctr"/>
+<line x1="170.000" y1="77.900" x2="170.000" y2="88.300" class="dl"/>
+<line x1="124.000" y1="77.900" x2="124.000" y2="88.300" class="dl"/>
+<line x1="124.000" y1="87.300" x2="170.000" y2="87.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="147.000" y="86.600" class="t" text-anchor="middle">46 (axe, depuis le bord droit)</text>
+<line x1="128.000" y1="70.600" x2="128.000" y2="82.300" class="dl"/>
+<line x1="120.000" y1="70.600" x2="120.000" y2="82.300" class="dl"/>
+<line x1="120.000" y1="81.300" x2="128.000" y2="81.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="124.000" y="80.600" class="t" text-anchor="middle">8</text>
+<line x1="105.400" y1="30.000" x2="101.000" y2="30.000" class="dl"/>
+<line x1="105.400" y1="40.000" x2="101.000" y2="40.000" class="dl"/>
+<line x1="102.000" y1="30.000" x2="102.000" y2="40.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="101.300" y="35.000" class="t" text-anchor="middle" transform="rotate(-90 101.300 35.000)">10</text>
+<line x1="105.400" y1="40.000" x2="101.000" y2="40.000" class="dl"/>
+<line x1="105.400" y1="75.000" x2="101.000" y2="75.000" class="dl"/>
+<line x1="102.000" y1="40.000" x2="102.000" y2="75.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="101.300" y="57.500" class="t" text-anchor="middle" transform="rotate(-90 101.300 57.500)">35</text>
+<line x1="105.400" y1="75.000" x2="101.000" y2="75.000" class="dl"/>
+<line x1="105.400" y1="77.300" x2="101.000" y2="77.300" class="dl"/>
+<line x1="102.000" y1="72.000" x2="102.000" y2="75.000" class="dl" marker-end="url(#ar)"/><line x1="102.000" y1="80.300" x2="102.000" y2="77.300" class="dl" marker-end="url(#ar)"/>
+<text x="101.300" y="71.500" class="t" text-anchor="end">2,3</text>
+<line x1="170.600" y1="30.000" x2="175.000" y2="30.000" class="dl"/>
+<line x1="124.600" y1="70.000" x2="175.000" y2="70.000" class="dl"/>
+<line x1="174.000" y1="30.000" x2="174.000" y2="70.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="173.300" y="50.000" class="t" text-anchor="middle" transform="rotate(-90 173.300 50.000)">40 coude de la nappe</text>
+<line x1="128.600" y1="52.000" x2="133.000" y2="52.000" class="dl"/>
+<line x1="128.600" y1="70.000" x2="133.000" y2="70.000" class="dl"/>
+<line x1="132.000" y1="52.000" x2="132.000" y2="70.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="131.300" y="61.000" class="t" text-anchor="middle" transform="rotate(-90 131.300 61.000)">18</text>
+<text x="148.000" y="60.000" class="t" text-anchor="middle">PCB 64 × 35 × 1,6 collé</text>
+<text x="148.000" y="63.000" class="ts" text-anchor="middle">(décalé de 10 du haut)</text>
+<text x="196.00" y="21.00" class="tv">Coupe axe nappe, 1,5 : 1</text>
+<rect x="191.500" y="25.500" width="4.200" height="7.500" class="case" />
+<rect x="191.500" y="87.750" width="4.200" height="17.700" class="case" />
+<rect x="191.500" y="25.500" width="14.250" height="4.200" class="case" />
+<rect x="191.500" y="101.250" width="14.250" height="4.200" class="case" />
+<rect x="196.000" y="30.000" width="4.050" height="70.950" class="glass" />
+<rect x="200.050" y="45.000" width="2.400" height="52.500" class="pcb" />
+<rect x="202.450" y="58.500" width="0.375" height="4.500" class="nap" />
+<path d="M202.600,58.500 L202.600,88.500 A1.500,1.500 0 0 0 204.100,90.000 L211.600,90.000" class="napl"/>
+<text x="212.350" y="90.900" class="ts" text-anchor="start">vers carte mère</text>
+<line x1="196.000" y1="101.550" x2="196.000" y2="108.700" class="dl"/>
+<line x1="200.050" y1="101.550" x2="200.050" y2="108.700" class="dl"/>
+<line x1="196.000" y1="107.700" x2="200.050" y2="107.700" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="198.025" y="107.000" class="t" text-anchor="middle">2,7</text>
+<line x1="200.050" y1="44.400" x2="200.050" y2="39.500" class="dl"/>
+<line x1="202.450" y1="44.400" x2="202.450" y2="39.500" class="dl"/>
+<line x1="197.050" y1="40.500" x2="200.050" y2="40.500" class="dl" marker-end="url(#ar)"/><line x1="205.450" y1="40.500" x2="202.450" y2="40.500" class="dl" marker-end="url(#ar)"/>
+<text x="205.950" y="41.200" class="t">1,6</text>
+<line x1="195.400" y1="30.000" x2="187.500" y2="30.000" class="dl"/>
+<line x1="203.500" y1="90.000" x2="187.500" y2="90.000" class="dl"/>
+<line x1="188.500" y1="30.000" x2="188.500" y2="90.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="187.800" y="60.000" class="t" text-anchor="middle" transform="rotate(-90 187.800 60.000)">40</text>
+<text x="191.500" y="114.450" class="ts" text-anchor="start">coque : fenêtre et bords du logement</text>
+<text x="14" y="106.00" class="ts">Relevés : logement 64 × 47,3, écran 2,7 d'épaisseur ; PCB 64 × 35 × 1,6 à 10 du haut ; nappe 8 mm, 7 contacts pas 1,0, axe à 46 du bord droit vu de derrière,</text>
+<text x="14" y="108.40" class="ts">soudée en haut, à plat vers le bas, coudée vers l'arrière à 40 du haut ; fenêtre 56 × 36,5 dont le haut est à 2 du haut de l'écran. Les bords du logement dépassent l'écran.</text>
+<text x="14" y="110.80" class="ts hyp">À relever : position de la fenêtre en largeur ; profondeur des bords du logement ; ce qui maintient l'écran par l'arrière ; ordre des 7 signaux et tension.</text></svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 132" width="1000" height="528"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.glass{fill:#dbeaf6;stroke:#2b6a99;stroke-width:.25}
+.aa{fill:#c7e6c9;stroke:#2d7a3a;stroke-width:.2}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.pcbx{fill:none;stroke:#2e5e2b;stroke-width:.25;stroke-dasharray:1.5 .8}
+.fpc{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.fpcl{fill:none;stroke:#c27c00;stroke-width:.35}
+.nap{fill:#f08a4b;stroke:#8a3b0a;stroke-width:.2}
+.napl{fill:none;stroke:#d4581b;stroke-width:.4}
+.ring{fill:#c9b98f;stroke:#5b4a1d;stroke-width:.25}
+.mask{fill:#2c2c2c;fill-opacity:.88;stroke:#000;stroke-width:.25}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.zone{fill:#fff3c4;fill-opacity:.6;stroke:#a08400;stroke-width:.15;stroke-dasharray:1 .5}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.win{fill:none;stroke:#7b1fa2;stroke-width:.45;stroke-dasharray:2 .8}
+.silk{fill:none;stroke:#fff;stroke-width:.35}
+.fpcx{fill:#f1b94a;fill-opacity:.55;stroke:#9a6200;stroke-width:.2;stroke-dasharray:1 .5}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.glass2{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.15}
+.bare{fill:#fff;stroke:none}
+.glassl{stroke:#2b6a99;stroke-width:.15;fill:none}
+.tape{fill:#7d55c7;stroke:none}
+.case{fill:#cfd8dc;stroke:#607d8b;stroke-width:.2}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+.ct{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.ctf{fill:none;stroke:#1565c0;stroke-width:.32}
+.blk{fill:#3d4247;stroke:#111;stroke-width:.2}
+.mcu{fill:#555b61;stroke:#111;stroke-width:.2}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333" transform="scale(1)"/></marker><pattern id="hat" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#8a3b0a" stroke-width=".25"/></pattern></defs><rect x="1" y="1" width="248" height="130" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 2 — LS027B7DH01 calé sur la fenêtre (vue de face, cotes Sharp figure 8-1)</text>
+<text x="24" y="19" class="tv">Vue de face, 1,45 : 1</text>
+<rect x="24.000" y="34.000" width="92.800" height="68.585" class="hid" />
+<rect x="24.870" y="34.885" width="91.060" height="62.089" class="glass" />
+<rect x="27.770" y="37.785" width="85.260" height="51.156" class="aa" />
+<rect x="63.534" y="96.974" width="13.731" height="8.787" class="fpcx" />
+<rect x="29.800" y="36.900" width="81.200" height="52.925" class="win" />
+<line x1="70.400" y1="29.650" x2="70.400" y2="112.735" class="ctr"/>
+<line x1="19.650" y1="63.362" x2="121.150" y2="63.362" class="ctr"/>
+<text x="70.400" y="54.662" class="t" text-anchor="middle">zone active 400 × 240 pts, 58,8 × 35,28</text>
+<text x="70.400" y="59.013" class="t" text-anchor="middle">visibles dans la fenêtre : 380 × 240 pts</text>
+<text x="78.716" y="99.873" class="ts" text-anchor="start">FPC, zone de pliage (la queue est repliée derrière)</text>
+<line x1="29.800" y1="36.300" x2="29.800" y2="28.650" class="dl"/>
+<line x1="27.770" y1="37.184" x2="27.770" y2="28.650" class="dl"/>
+<line x1="24.770" y1="29.650" x2="27.770" y2="29.650" class="dl" marker-end="url(#ar)"/><line x1="32.800" y1="29.650" x2="29.800" y2="29.650" class="dl" marker-end="url(#ar)"/>
+<text x="33.300" y="30.350" class="t">1,4</text>
+<line x1="113.030" y1="37.184" x2="113.030" y2="28.650" class="dl"/>
+<line x1="111.000" y1="36.300" x2="111.000" y2="28.650" class="dl"/>
+<line x1="108.000" y1="29.650" x2="111.000" y2="29.650" class="dl" marker-end="url(#ar)"/><line x1="116.030" y1="29.650" x2="113.030" y2="29.650" class="dl" marker-end="url(#ar)"/>
+<text x="116.530" y="30.350" class="t">1,4</text>
+<line x1="29.800" y1="36.300" x2="29.800" y2="22.850" class="dl"/>
+<line x1="111.000" y1="36.300" x2="111.000" y2="22.850" class="dl"/>
+<line x1="29.800" y1="23.850" x2="111.000" y2="23.850" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="70.400" y="23.150" class="t" text-anchor="middle">56 fenêtre</text>
+<line x1="24.000" y1="103.185" x2="24.000" y2="112.285" class="dl"/>
+<line x1="24.870" y1="97.573" x2="24.870" y2="112.285" class="dl"/>
+<line x1="21.000" y1="111.285" x2="24.000" y2="111.285" class="dl" marker-end="url(#ar)"/><line x1="27.870" y1="111.285" x2="24.870" y2="111.285" class="dl" marker-end="url(#ar)"/>
+<text x="28.370" y="111.985" class="t">0,6</text>
+<line x1="24.870" y1="97.573" x2="24.870" y2="118.085" class="dl"/>
+<line x1="115.930" y1="97.573" x2="115.930" y2="118.085" class="dl"/>
+<line x1="24.870" y1="117.085" x2="115.930" y2="117.085" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="70.400" y="116.385" class="t" text-anchor="middle">62,8 verre</text>
+<line x1="24.000" y1="103.185" x2="24.000" y2="123.885" class="dl"/>
+<line x1="116.800" y1="103.185" x2="116.800" y2="123.885" class="dl"/>
+<line x1="24.000" y1="122.885" x2="116.800" y2="122.885" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="70.400" y="122.185" class="t" text-anchor="middle">64 logement</text>
+<line x1="24.870" y1="97.573" x2="24.870" y2="112.285" class="dl"/>
+<line x1="70.400" y1="97.573" x2="70.400" y2="112.285" class="dl"/>
+<line x1="24.870" y1="111.285" x2="70.400" y2="111.285" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="47.635" y="110.585" class="t" text-anchor="middle">31,4 axe FPC et zone active</text>
+<line x1="63.534" y1="106.361" x2="63.534" y2="108.501" class="dl"/>
+<line x1="77.266" y1="106.361" x2="77.266" y2="108.501" class="dl"/>
+<line x1="63.534" y1="107.501" x2="77.266" y2="107.501" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="70.400" y="106.800" class="t" text-anchor="middle">9,47</text>
+<line x1="24.270" y1="34.000" x2="17.200" y2="34.000" class="dl"/>
+<line x1="24.270" y1="34.885" x2="17.200" y2="34.885" class="dl"/>
+<line x1="18.200" y1="31.000" x2="18.200" y2="34.000" class="dl" marker-end="url(#ar)"/><line x1="18.200" y1="37.885" x2="18.200" y2="34.885" class="dl" marker-end="url(#ar)"/>
+<text x="17.500" y="30.500" class="t" text-anchor="end">0,61</text>
+<line x1="24.270" y1="34.885" x2="9.950" y2="34.885" class="dl"/>
+<line x1="27.170" y1="37.785" x2="9.950" y2="37.785" class="dl"/>
+<line x1="10.950" y1="31.885" x2="10.950" y2="34.885" class="dl" marker-end="url(#ar)"/><line x1="10.950" y1="40.785" x2="10.950" y2="37.785" class="dl" marker-end="url(#ar)"/>
+<text x="10.250" y="31.385" class="t" text-anchor="end">2</text>
+<line x1="29.200" y1="36.900" x2="17.200" y2="36.900" class="dl"/>
+<line x1="27.170" y1="37.785" x2="17.200" y2="37.785" class="dl"/>
+<line x1="18.200" y1="33.900" x2="18.200" y2="36.900" class="dl" marker-end="url(#ar)"/><line x1="18.200" y1="40.785" x2="18.200" y2="37.785" class="dl" marker-end="url(#ar)"/>
+<text x="17.500" y="33.400" class="t" text-anchor="end">0,61</text>
+<line x1="27.170" y1="37.785" x2="17.200" y2="37.785" class="dl"/>
+<line x1="27.170" y1="88.941" x2="17.200" y2="88.941" class="dl"/>
+<line x1="18.200" y1="37.785" x2="18.200" y2="88.941" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="17.500" y="63.362" class="t" text-anchor="middle" transform="rotate(-90 17.500 63.362)">35,28</text>
+<line x1="27.170" y1="88.941" x2="17.200" y2="88.941" class="dl"/>
+<line x1="29.200" y1="89.825" x2="17.200" y2="89.825" class="dl"/>
+<line x1="18.200" y1="85.941" x2="18.200" y2="88.941" class="dl" marker-end="url(#ar)"/><line x1="18.200" y1="92.825" x2="18.200" y2="89.825" class="dl" marker-end="url(#ar)"/>
+<text x="17.500" y="85.441" class="t" text-anchor="end">0,61</text>
+<line x1="116.530" y1="34.885" x2="123.600" y2="34.885" class="dl"/>
+<line x1="116.530" y1="96.974" x2="123.600" y2="96.974" class="dl"/>
+<line x1="122.600" y1="34.885" x2="122.600" y2="96.974" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="121.900" y="65.929" class="t" text-anchor="middle" transform="rotate(-90 121.900 65.929)">42,82 verre</text>
+<line x1="117.400" y1="34.000" x2="130.850" y2="34.000" class="dl"/>
+<line x1="111.600" y1="36.900" x2="130.850" y2="36.900" class="dl"/>
+<line x1="129.850" y1="31.000" x2="129.850" y2="34.000" class="dl" marker-end="url(#ar)"/><line x1="129.850" y1="39.900" x2="129.850" y2="36.900" class="dl" marker-end="url(#ar)"/>
+<text x="129.150" y="30.500" class="t" text-anchor="end">2</text>
+<line x1="116.530" y1="96.974" x2="130.850" y2="96.974" class="dl"/>
+<line x1="71.000" y1="105.761" x2="130.850" y2="105.761" class="dl"/>
+<line x1="129.850" y1="96.974" x2="129.850" y2="105.761" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="129.150" y="101.367" class="t" text-anchor="middle" transform="rotate(-90 129.150 101.367)">6,06 zone de pliage</text>
+<rect x="140" y="26.0" width="4" height="2.4" class="hid"/><text x="145.5" y="28.0" class="ts">logement de l'écran d'origine 64 × 47,3</text>
+<rect x="140" y="29.4" width="4" height="2.4" class="win"/><text x="145.5" y="31.4" class="ts">fenêtre de la coque 56 × 36,5</text>
+<rect x="140" y="32.8" width="4" height="2.4" class="glass"/><text x="145.5" y="34.8" class="ts">verre Sharp 62,8 × 42,82 × 1,64</text>
+<rect x="140" y="36.2" width="4" height="2.4" class="aa"/><text x="145.5" y="38.2" class="ts">zone active 58,8 × 35,28</text>
+<rect x="140" y="39.6" width="4" height="2.4" class="fpcx"/><text x="145.5" y="41.6" class="ts">FPC 10 c. pas 0,5</text>
+<text x="140" y="49.00" class="ts">Calage retenu :</text>
+<text x="140" y="51.55" class="ts">• verre centré en largeur (0,6 de jeu de chaque côté), son haut</text>
+<text x="140" y="54.10" class="ts">  à 0,61 sous le haut du logement ;</text>
+<text x="140" y="56.65" class="ts">• zone active dans la fenêtre : 0,61 en haut, 0,61 en bas.</text>
+<text x="140" y="59.20" class="ts">  Centrage exact pour un décalage de 0,61 (0,61 de chaque côté).</text>
+<text x="140" y="61.75" class="ts">• en largeur la zone active déborde la fenêtre de 1,4 de chaque côté :</text>
+<text x="140" y="64.30" class="ts">  9,5 colonnes cachées à gauche et à droite.</text>
+<text x="140" y="66.85" class="ts"></text>
+<text x="140" y="69.40" class="ts">Cotes Sharp (fig. 8-1) : zone active à 2,0 ± 0,15 du bord gauche</text>
+<text x="140" y="71.95" class="ts">et du haut du verre ; FPC centré sur 31,4 ± 0,15, 9,47 de large</text>
+<text x="140" y="74.50" class="ts">sur 6,06 (zone de pliage), puis queue de 5,5 à raidisseur PI.</text>
+<text x="140" y="77.05" class="ts">Tolérances verre ± 0,2 : la position vient du gabarit de collage.</text>
+<text x="140" y="79.60" class="ts"></text>
+<text x="140" y="82.15" class="ts hyp">Fenêtre supposée centrée en largeur : à confirmer.</text>
+<text x="140" y="84.70" class="ts hyp">Longueur du FPC 13,6 lue à l'échelle (non cotée) : à mesurer.</text>
+<text x="140" y="87.25" class="ts"></text>
+<text x="140" y="89.80" class="ts">Firmware : 380 colonnes utiles. 132 × 64 d'origine × 2 = 264 × 128 ;</text>
+<text x="140" y="92.35" class="ts">× 3 (396) ne tient plus en largeur.</text></svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 126" width="1000" height="504"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.glass{fill:#dbeaf6;stroke:#2b6a99;stroke-width:.25}
+.aa{fill:#c7e6c9;stroke:#2d7a3a;stroke-width:.2}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.pcbx{fill:none;stroke:#2e5e2b;stroke-width:.25;stroke-dasharray:1.5 .8}
+.fpc{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.fpcl{fill:none;stroke:#c27c00;stroke-width:.35}
+.nap{fill:#f08a4b;stroke:#8a3b0a;stroke-width:.2}
+.napl{fill:none;stroke:#d4581b;stroke-width:.4}
+.ring{fill:#c9b98f;stroke:#5b4a1d;stroke-width:.25}
+.mask{fill:#2c2c2c;fill-opacity:.88;stroke:#000;stroke-width:.25}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.zone{fill:#fff3c4;fill-opacity:.6;stroke:#a08400;stroke-width:.15;stroke-dasharray:1 .5}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.win{fill:none;stroke:#7b1fa2;stroke-width:.45;stroke-dasharray:2 .8}
+.silk{fill:none;stroke:#fff;stroke-width:.35}
+.fpcx{fill:#f1b94a;fill-opacity:.55;stroke:#9a6200;stroke-width:.2;stroke-dasharray:1 .5}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.glass2{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.15}
+.bare{fill:#fff;stroke:none}
+.glassl{stroke:#2b6a99;stroke-width:.15;fill:none}
+.tape{fill:#7d55c7;stroke:none}
+.case{fill:#cfd8dc;stroke:#607d8b;stroke-width:.2}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+.ct{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.ctf{fill:none;stroke:#1565c0;stroke-width:.32}
+.blk{fill:#3d4247;stroke:#111;stroke-width:.2}
+.mcu{fill:#555b61;stroke:#111;stroke-width:.2}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333" transform="scale(1)"/></marker><pattern id="hat" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#8a3b0a" stroke-width=".25"/></pattern></defs><rect x="1" y="1" width="248" height="124" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 3 — PCB adaptateur FR4 1 au contour du logement : il cale le verre et porte les connecteurs</text>
+<text x="14.00" y="21.00" class="tv">Face avant (côté verre)</text>
+<path fill-rule="evenodd" d="M40.765,77.200 L14.600,77.200 A0.500,0.500 0 0 1 14.100,76.700 L14.100,30.600 A0.500,0.500 0 0 1 14.600,30.100 L77.400,30.100 A0.500,0.500 0 0 1 77.900,30.600 L77.900,76.700 A0.500,0.500 0 0 1 77.400,77.200 L51.235,77.200 L51.235,74.330 L51.235,74.330 A0.500,0.500 0 0 0 50.735,73.830 L41.265,73.830 A0.500,0.500 0 0 0 40.765,74.330 L40.765,77.200 Z" class="pcb"/>
+<rect x="14.600" y="30.610" width="62.800" height="42.820" class="silk" />
+<rect x="16.600" y="32.610" width="58.800" height="35.280" class="hid" />
+<text x="46.000" y="38.610" class="ts" text-anchor="middle">verre collé ici (adhésif transfert 0,058)</text>
+<text x="46.000" y="41.010" class="ts" text-anchor="middle">repères de sérigraphie aux 4 coins</text>
+<text x="46.000" y="44.610" class="ts" text-anchor="middle">cuivre plein (masse), aucun composant</text>
+<line x1="14.000" y1="29.400" x2="14.000" y2="26.500" class="dl"/>
+<line x1="14.100" y1="29.500" x2="14.100" y2="26.500" class="dl"/>
+<line x1="11.000" y1="27.500" x2="14.000" y2="27.500" class="dl" marker-end="url(#ar)"/><line x1="17.100" y1="27.500" x2="14.100" y2="27.500" class="dl" marker-end="url(#ar)"/>
+<text x="17.600" y="28.200" class="t">0,1</text>
+<line x1="14.100" y1="29.500" x2="14.100" y2="26.500" class="dl"/>
+<line x1="77.900" y1="29.500" x2="77.900" y2="26.500" class="dl"/>
+<line x1="14.100" y1="27.500" x2="77.900" y2="27.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="46.000" y="26.800" class="t" text-anchor="middle">63,8</text>
+<line x1="13.500" y1="30.100" x2="10.000" y2="30.100" class="dl"/>
+<line x1="13.500" y1="77.200" x2="10.000" y2="77.200" class="dl"/>
+<line x1="11.000" y1="30.100" x2="11.000" y2="77.200" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="10.300" y="53.650" class="t" text-anchor="middle" transform="rotate(-90 10.300 53.650)">47,1</text>
+<line x1="14.100" y1="77.800" x2="14.100" y2="82.300" class="dl"/>
+<line x1="40.765" y1="77.800" x2="40.765" y2="82.300" class="dl"/>
+<line x1="14.100" y1="81.300" x2="40.765" y2="81.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="27.433" y="80.600" class="t" text-anchor="middle">26,66</text>
+<line x1="40.765" y1="77.800" x2="40.765" y2="82.300" class="dl"/>
+<line x1="51.235" y1="77.800" x2="51.235" y2="82.300" class="dl"/>
+<line x1="40.765" y1="81.300" x2="51.235" y2="81.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="46.000" y="80.600" class="t" text-anchor="middle">10,47</text>
+<text x="52.235" y="75.230" class="ts" text-anchor="start">fond à 0,4 sous le verre, ouverte vers le bas</text>
+<line x1="78.000" y1="30.100" x2="87.000" y2="30.100" class="dl"/>
+<line x1="78.000" y1="30.610" x2="87.000" y2="30.610" class="dl"/>
+<line x1="86.000" y1="27.100" x2="86.000" y2="30.100" class="dl" marker-end="url(#ar)"/><line x1="86.000" y1="33.610" x2="86.000" y2="30.610" class="dl" marker-end="url(#ar)"/>
+<text x="85.300" y="26.600" class="t" text-anchor="end">0,51</text>
+<text x="40.265" y="75.230" class="ts" text-anchor="end">encoche FPC</text>
+<text x="15.000" y="86.800" class="ts" text-anchor="start">angles R 0,5 ; jeu 0,1 par côté dans le logement 64 × 47,3</text>
+<text x="104.00" y="21.00" class="tv">Face arrière (composants)</text>
+<path fill-rule="evenodd" d="M141.235,77.200 L167.400,77.200 A0.500,0.500 0 0 0 167.900,76.700 L167.900,30.600 A0.500,0.500 0 0 0 167.400,30.100 L104.600,30.100 A0.500,0.500 0 0 0 104.100,30.600 L104.100,76.700 A0.500,0.500 0 0 0 104.600,77.200 L130.765,77.200 L130.765,74.330 L130.765,74.330 A0.500,0.500 0 0 1 131.265,73.830 L140.735,73.830 A0.500,0.500 0 0 1 141.235,74.330 L141.235,77.200 Z" class="pcb"/>
+<rect x="104.500" y="40.500" width="63.000" height="34.000" class="zone" />
+<text x="150.000" y="43.500" class="ts" text-anchor="middle">zone composants = volume du PCB d'origine</text>
+<text x="150.000" y="45.900" class="ts" text-anchor="middle">hauteur ≤ 1,6 (de z 2,7 à 4,3)</text>
+<text x="150.000" y="48.500" class="ts" text-anchor="middle">pompe de charge 5 V, C 0,1 / 0,1 / 1 µF,</text>
+<text x="150.000" y="50.900" class="ts" text-anchor="middle">ponts EXTMODE</text>
+<rect x="133.250" y="63.983" width="5.500" height="10.847" class="fpc" />
+<rect x="132.000" y="63.183" width="8.000" height="3.800" class="cmp" />
+<text x="136.000" y="65.783" class="t" text-anchor="middle">J2</text>
+<rect x="118.000" y="49.500" width="8.000" height="20.500" class="nap" />
+<rect x="114.700" y="45.400" width="14.600" height="6.600" class="cmp" />
+<text x="122.000" y="49.400" class="t" text-anchor="middle">J1</text>
+<line x1="128.000" y1="70.000" x2="116.000" y2="70.000" class="ctr"/>
+<line x1="122.000" y1="40.500" x2="122.000" y2="79.300" class="ctr"/>
+<line x1="136.000" y1="40.500" x2="136.000" y2="79.300" class="ctr"/>
+<line x1="168.000" y1="77.800" x2="168.000" y2="82.300" class="dl"/>
+<line x1="122.000" y1="77.900" x2="122.000" y2="82.300" class="dl"/>
+<line x1="122.000" y1="81.300" x2="168.000" y2="81.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="145.000" y="80.600" class="t" text-anchor="middle">46 (depuis le bord droit)</text>
+<line x1="168.000" y1="77.800" x2="168.000" y2="86.300" class="dl"/>
+<line x1="136.000" y1="77.900" x2="136.000" y2="86.300" class="dl"/>
+<line x1="136.000" y1="85.300" x2="168.000" y2="85.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="152.000" y="84.600" class="t" text-anchor="middle">32</text>
+<line x1="115.300" y1="30.000" x2="172.000" y2="30.000" class="dl"/>
+<line x1="115.300" y1="52.000" x2="172.000" y2="52.000" class="dl"/>
+<line x1="171.000" y1="30.000" x2="171.000" y2="52.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="170.300" y="41.000" class="t" text-anchor="middle" transform="rotate(-90 170.300 41.000)">22</text>
+<line x1="115.300" y1="52.000" x2="172.000" y2="52.000" class="dl"/>
+<line x1="115.300" y1="70.000" x2="172.000" y2="70.000" class="dl"/>
+<line x1="171.000" y1="52.000" x2="171.000" y2="70.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="170.300" y="61.000" class="t" text-anchor="middle" transform="rotate(-90 170.300 61.000)">18</text>
+<line x1="140.600" y1="30.000" x2="177.000" y2="30.000" class="dl"/>
+<line x1="140.600" y1="66.983" x2="177.000" y2="66.983" class="dl"/>
+<line x1="176.000" y1="30.000" x2="176.000" y2="66.983" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="175.300" y="48.491" class="t hyp" text-anchor="middle" transform="rotate(-90 175.300 48.491)">36,98</text>
+<line x1="103.400" y1="30.000" x2="100.000" y2="30.000" class="dl"/>
+<line x1="103.400" y1="40.500" x2="100.000" y2="40.500" class="dl"/>
+<line x1="101.000" y1="30.000" x2="101.000" y2="40.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="100.300" y="35.250" class="t" text-anchor="middle" transform="rotate(-90 100.300 35.250)">10,5</text>
+<text x="186" y="30.00" class="ts">J1 — vers la carte mère :</text>
+<text x="186" y="32.55" class="ts">Molex 200528-0070, FFC 7 c. pas 1,0,</text>
+<text x="186" y="35.10" class="ts">contacts dessous, verrou à l'avant,</text>
+<text x="186" y="37.65" class="ts">bouche vers le bas, 18 au-dessus</text>
+<text x="186" y="40.20" class="ts">du coude d'origine (y 40).</text>
+<text x="186" y="42.75" class="ts hyp">1,9 de haut : place à confirmer.</text>
+<text x="186" y="45.30" class="ts">Brochage et nappe : planche 6.</text>
+<text x="186" y="47.85" class="ts"></text>
+<text x="186" y="50.40" class="ts">J2 — FPC Sharp replié au dos à</text>
+<text x="186" y="52.95" class="ts">travers l'encoche : 10 c. pas 0,5 à</text>
+<text x="186" y="55.50" class="ts">double contact : Hirose FH34SRJ-</text>
+<text x="186" y="58.05" class="ts">10S-0.5SH(50), 1,0 de haut, FPC 0,3.</text>
+<text x="186" y="60.60" class="ts">Bouche à y = 36,98, d'après</text>
+<text x="186" y="63.15" class="ts">L = 13,6 et 3 engagés.</text>
+<text x="186" y="65.70" class="ts hyp">L lue à l'échelle : à mesurer</text>
+<text x="186" y="68.25" class="ts hyp">sur l'écran avant fabrication.</text>
+<text x="186" y="70.80" class="ts"></text>
+<text x="186" y="73.35" class="ts">Nappe neuve : FFC type A de 203</text>
+<text x="186" y="75.90" class="ts">pour 185,1 nécessaires :</text>
+<text x="186" y="78.45" class="ts">17,9 de mou à loger.</text>
+<rect x="186" y="84.0" width="4" height="2.4" class="pcb"/><text x="191.5" y="86.0" class="ts">PCB FR4 1</text>
+<rect x="186" y="87.4" width="4" height="2.4" class="silk"/><text x="191.5" y="89.4" class="ts">sérigraphie : place du verre</text>
+<rect x="186" y="90.8" width="4" height="2.4" class="fpc"/><text x="191.5" y="92.8" class="ts">FPC Sharp rabattu</text>
+<rect x="186" y="94.2" width="4" height="2.4" class="nap"/><text x="191.5" y="96.2" class="ts">nappe 7 c.</text>
+<rect x="186" y="97.6" width="4" height="2.4" class="cmp"/><text x="191.5" y="99.6" class="ts">connecteurs (type)</text></svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 124" width="1000" height="496"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.glass{fill:#dbeaf6;stroke:#2b6a99;stroke-width:.25}
+.aa{fill:#c7e6c9;stroke:#2d7a3a;stroke-width:.2}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.pcbx{fill:none;stroke:#2e5e2b;stroke-width:.25;stroke-dasharray:1.5 .8}
+.fpc{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.fpcl{fill:none;stroke:#c27c00;stroke-width:.35}
+.nap{fill:#f08a4b;stroke:#8a3b0a;stroke-width:.2}
+.napl{fill:none;stroke:#d4581b;stroke-width:.4}
+.ring{fill:#c9b98f;stroke:#5b4a1d;stroke-width:.25}
+.mask{fill:#2c2c2c;fill-opacity:.88;stroke:#000;stroke-width:.25}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.zone{fill:#fff3c4;fill-opacity:.6;stroke:#a08400;stroke-width:.15;stroke-dasharray:1 .5}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.win{fill:none;stroke:#7b1fa2;stroke-width:.45;stroke-dasharray:2 .8}
+.silk{fill:none;stroke:#fff;stroke-width:.35}
+.fpcx{fill:#f1b94a;fill-opacity:.55;stroke:#9a6200;stroke-width:.2;stroke-dasharray:1 .5}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.glass2{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.15}
+.bare{fill:#fff;stroke:none}
+.glassl{stroke:#2b6a99;stroke-width:.15;fill:none}
+.tape{fill:#7d55c7;stroke:none}
+.case{fill:#cfd8dc;stroke:#607d8b;stroke-width:.2}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+.ct{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.ctf{fill:none;stroke:#1565c0;stroke-width:.32}
+.blk{fill:#3d4247;stroke:#111;stroke-width:.2}
+.mcu{fill:#555b61;stroke:#111;stroke-width:.2}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333" transform="scale(1)"/></marker><pattern id="hat" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#8a3b0a" stroke-width=".25"/></pattern></defs><rect x="1" y="1" width="248" height="122" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 4 — Gabarit de collage FR4 1,6 (outillage, retiré après collage) et montage</text>
+<text x="16.00" y="37.00" class="tv">Gabarit posé sur la face avant du PCB</text>
+<path d="M53.235,93.200 L53.235,89.530 L78.500,89.530 L78.500,89.630 A0.500,0.500 0 0 0 79.500,89.630 L79.500,46.410 A0.500,0.500 0 0 0 78.500,46.410 L78.500,46.510 L17.500,46.510 L17.500,46.410 A0.500,0.500 0 0 0 16.500,46.410 L16.500,89.630 A0.500,0.500 0 0 0 17.500,89.630 L17.500,89.530 L42.765,89.530 L42.765,93.200 L16.600,93.200 A0.500,0.500 0 0 1 16.100,92.700 L16.100,41.600 A0.500,0.500 0 0 1 16.600,41.100 L79.400,41.100 A0.500,0.500 0 0 1 79.900,41.600 L79.900,92.700 A0.500,0.500 0 0 1 79.400,93.200 L53.235,93.200 Z" class="ring"/>
+<rect x="16.100" y="46.100" width="63.800" height="47.100" class="hid" />
+<rect x="16.600" y="46.610" width="62.800" height="42.820" class="hid" />
+<line x1="16.100" y1="40.500" x2="16.100" y2="37.600" class="dl"/>
+<line x1="16.500" y1="45.910" x2="16.500" y2="37.600" class="dl"/>
+<line x1="13.100" y1="38.600" x2="16.100" y2="38.600" class="dl" marker-end="url(#ar)"/><line x1="19.500" y1="38.600" x2="16.500" y2="38.600" class="dl" marker-end="url(#ar)"/>
+<text x="20.000" y="39.300" class="t">0,4</text>
+<line x1="16.500" y1="45.910" x2="16.500" y2="37.600" class="dl"/>
+<line x1="79.500" y1="45.910" x2="79.500" y2="37.600" class="dl"/>
+<line x1="16.500" y1="38.600" x2="79.500" y2="38.600" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="48.000" y="37.900" class="t" text-anchor="middle">63</text>
+<line x1="15.500" y1="41.100" x2="12.000" y2="41.100" class="dl"/>
+<line x1="15.500" y1="46.100" x2="12.000" y2="46.100" class="dl"/>
+<line x1="13.000" y1="41.100" x2="13.000" y2="46.100" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="12.300" y="43.600" class="t" text-anchor="middle" transform="rotate(-90 12.300 43.600)">5</text>
+<line x1="15.500" y1="46.100" x2="8.500" y2="46.100" class="dl"/>
+<line x1="15.900" y1="46.510" x2="8.500" y2="46.510" class="dl"/>
+<line x1="9.500" y1="43.100" x2="9.500" y2="46.100" class="dl" marker-end="url(#ar)"/><line x1="9.500" y1="49.510" x2="9.500" y2="46.510" class="dl" marker-end="url(#ar)"/>
+<text x="8.800" y="42.600" class="t" text-anchor="end">0,41</text>
+<line x1="15.900" y1="46.510" x2="12.000" y2="46.510" class="dl"/>
+<line x1="15.900" y1="89.530" x2="12.000" y2="89.530" class="dl"/>
+<line x1="13.000" y1="46.510" x2="13.000" y2="89.530" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="12.300" y="68.020" class="t" text-anchor="middle" transform="rotate(-90 12.300 68.020)">43,02</text>
+<line x1="42.765" y1="93.800" x2="42.765" y2="98.300" class="dl"/>
+<line x1="53.235" y1="93.800" x2="53.235" y2="98.300" class="dl"/>
+<line x1="42.765" y1="97.300" x2="53.235" y2="97.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="48.000" y="96.600" class="t" text-anchor="middle">10,47</text>
+<text x="48.000" y="67.650" class="ts" text-anchor="middle">ouverture = verre + 0,1 par côté</text>
+<text x="48.000" y="70.150" class="ts" text-anchor="middle">côtés et bas = ceux du PCB, 5 de plus en haut :</text>
+<text x="48.000" y="72.650" class="ts" text-anchor="middle">on aligne les bords gauche et bas contre une équerre</text>
+<text x="48.000" y="76.150" class="ts" text-anchor="middle">dégagements d'angle R 0,5 : les angles vifs</text>
+<text x="48.000" y="78.650" class="ts" text-anchor="middle">du verre ne portent pas</text>
+<text x="100" y="26.00" class="ts">Montage :</text>
+<text x="100" y="28.65" class="ts">1. PCB adaptateur câblé (J1, J2, pompe de charge). Nettoyer la face avant à l'IPA.</text>
+<text x="100" y="31.30" class="ts">2. Poser le gabarit sur la face avant du PCB, bords gauche et bas alignés contre une équerre.</text>
+<text x="100" y="33.95" class="ts">3. Poser l'adhésif transfert (0,058, type 3M 467MP) sur le PCB dans l'ouverture,</text>
+<text x="100" y="36.60" class="ts">   en laissant libre l'encoche du FPC.</text>
+<text x="100" y="39.25" class="ts">4. Glisser la queue du FPC dans l'encoche par le bas, vers l'arrière, sans le plier</text>
+<text x="100" y="41.90" class="ts">   à moins de 0,8 mm du verre ni vers le polariseur (spec Sharp 8-2).</text>
+<text x="100" y="44.55" class="ts">5. Descendre le verre dans l'ouverture, face d'affichage vers l'avant, puis presser</text>
+<text x="100" y="47.20" class="ts">   uniformément (pas en un point : la spec limite la contrainte sur le verre).</text>
+<text x="100" y="49.85" class="ts">6. Retirer le gabarit. Rabattre le FPC sur le dos du PCB et l'insérer dans J2 :</text>
+<text x="100" y="52.50" class="ts">   c'est l'unique pliage (Sharp : 3 au plus).</text>
+<text x="100" y="55.15" class="ts">7. Brancher la nappe 7 c. dans J1 et mettre l'ensemble dans le logement de la coque,</text>
+<text x="100" y="57.80" class="ts">   verre contre la fenêtre. Les bords du logement tiennent le PCB, qui tient le verre.</text>
+<text x="100" y="60.45" class="ts"></text>
+<text x="100" y="63.10" class="ts">Pourquoi un gabarit et pas une entretoise :</text>
+<text x="100" y="65.75" class="ts">le contour du PCB est celui du logement, c'est lui qui positionne l'ensemble dans</text>
+<text x="100" y="68.40" class="ts">la coque. Le gabarit ne sert qu'à poser le verre au bon endroit sur le PCB, puis il</text>
+<text x="100" y="71.05" class="ts">est réutilisable pour l'exemplaire suivant. La précision vient des contours fraisés</text>
+<text x="100" y="73.70" class="ts">(± 0,1 à ± 0,2 selon le fabricant), comme pour la sérigraphie de repérage.</text>
+<text x="100" y="76.35" class="ts"></text>
+<text x="100" y="79.00" class="ts hyp">À vérifier : ce qui maintient l'écran d'origine par l'arrière. Le dos du nouveau PCB</text>
+<text x="100" y="81.65" class="ts hyp">est à z = 2,7, contre 4,3 pour le PCB d'origine : si un appui arrière existait sur le</text>
+<text x="100" y="84.30" class="ts hyp">PCB d'origine, prévoir une cale (mousse 1,5 ou entretoises sur la zone composants).</text>
+<text x="100" y="86.95" class="ts hyp">Si la fenêtre laisse voir des bords du verre : film noir adhésif 0,05 (Sharp : pilotes</text>
+<text x="100" y="89.60" class="ts hyp">à protéger de la lumière). Zone active centrée : 0,61 de bordure inactive visible en haut</text>
+<text x="100" y="92.25" class="ts hyp">et 0,61 en bas.</text></svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 126" width="1000" height="504"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.glass{fill:#dbeaf6;stroke:#2b6a99;stroke-width:.25}
+.aa{fill:#c7e6c9;stroke:#2d7a3a;stroke-width:.2}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.pcbx{fill:none;stroke:#2e5e2b;stroke-width:.25;stroke-dasharray:1.5 .8}
+.fpc{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.fpcl{fill:none;stroke:#c27c00;stroke-width:.35}
+.nap{fill:#f08a4b;stroke:#8a3b0a;stroke-width:.2}
+.napl{fill:none;stroke:#d4581b;stroke-width:.4}
+.ring{fill:#c9b98f;stroke:#5b4a1d;stroke-width:.25}
+.mask{fill:#2c2c2c;fill-opacity:.88;stroke:#000;stroke-width:.25}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.zone{fill:#fff3c4;fill-opacity:.6;stroke:#a08400;stroke-width:.15;stroke-dasharray:1 .5}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.win{fill:none;stroke:#7b1fa2;stroke-width:.45;stroke-dasharray:2 .8}
+.silk{fill:none;stroke:#fff;stroke-width:.35}
+.fpcx{fill:#f1b94a;fill-opacity:.55;stroke:#9a6200;stroke-width:.2;stroke-dasharray:1 .5}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.glass2{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.15}
+.bare{fill:#fff;stroke:none}
+.glassl{stroke:#2b6a99;stroke-width:.15;fill:none}
+.tape{fill:#7d55c7;stroke:none}
+.case{fill:#cfd8dc;stroke:#607d8b;stroke-width:.2}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+.ct{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.ctf{fill:none;stroke:#1565c0;stroke-width:.32}
+.blk{fill:#3d4247;stroke:#111;stroke-width:.2}
+.mcu{fill:#555b61;stroke:#111;stroke-width:.2}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333" transform="scale(1)"/></marker><pattern id="hat" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#8a3b0a" stroke-width=".25"/></pattern></defs><rect x="1" y="1" width="248" height="124" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 5 — Coupes (z : profondeur depuis la face avant du verre = face avant d'origine)</text>
+<text x="18.00" y="21.00" class="tv">Coupe A-A (x = 32), 1,5 : 1</text>
+<rect x="14.250" y="28.500" width="3.450" height="4.500" class="case" />
+<rect x="14.250" y="87.750" width="3.450" height="13.200" class="case" />
+<rect x="14.250" y="101.250" width="12.750" height="2.700" class="case" />
+<rect x="14.250" y="25.500" width="12.750" height="4.200" class="case" />
+<rect x="18.000" y="30.000" width="4.050" height="70.950" class="ghost" />
+<rect x="22.050" y="45.000" width="2.400" height="52.500" class="ghost" />
+<rect x="18.000" y="30.915" width="2.460" height="64.230" class="glass" />
+<rect x="20.460" y="30.915" width="0.087" height="64.230" class="tape" />
+<rect x="20.547" y="30.150" width="1.500" height="65.595" class="pcb" />
+<rect x="18.000" y="33.915" width="0.525" height="52.920" class="aa" />
+<rect x="22.047" y="79.774" width="1.500" height="5.700" class="cmp" />
+<path d="M19.320,94.245 L19.320,96.345 A0.900,0.900 0 0 0 20.220,97.245 L21.222,97.245 A0.900,0.900 0 0 0 22.122,96.345 L22.122,80.974" class="fpcl"/>
+<line x1="13.650" y1="29.700" x2="10.250" y2="29.700" class="dl"/>
+<line x1="13.650" y1="33.000" x2="10.250" y2="33.000" class="dl"/>
+<line x1="11.250" y1="26.700" x2="11.250" y2="29.700" class="dl" marker-end="url(#ar)"/><line x1="11.250" y1="36.000" x2="11.250" y2="33.000" class="dl" marker-end="url(#ar)"/>
+<text x="10.550" y="26.200" class="t" text-anchor="end">2</text>
+<line x1="17.100" y1="33.000" x2="10.250" y2="33.000" class="dl"/>
+<line x1="17.400" y1="33.915" x2="10.250" y2="33.915" class="dl"/>
+<line x1="11.250" y1="30.000" x2="11.250" y2="33.000" class="dl" marker-end="url(#ar)"/><line x1="11.250" y1="36.915" x2="11.250" y2="33.915" class="dl" marker-end="url(#ar)"/>
+<text x="10.550" y="29.500" class="t" text-anchor="end">0,61</text>
+<line x1="17.400" y1="86.835" x2="10.250" y2="86.835" class="dl"/>
+<line x1="17.100" y1="87.750" x2="10.250" y2="87.750" class="dl"/>
+<line x1="11.250" y1="83.835" x2="11.250" y2="86.835" class="dl" marker-end="url(#ar)"/><line x1="11.250" y1="90.750" x2="11.250" y2="87.750" class="dl" marker-end="url(#ar)"/>
+<text x="10.550" y="83.335" class="t" text-anchor="end">0,61</text>
+<line x1="18.000" y1="101.400" x2="18.000" y2="110.200" class="dl"/>
+<line x1="22.047" y1="101.400" x2="22.047" y2="110.200" class="dl"/>
+<line x1="18.000" y1="109.200" x2="22.047" y2="109.200" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="20.023" y="108.500" class="t" text-anchor="middle">2,7</text>
+<text x="29.250" y="39.000" class="ts" text-anchor="start">verre</text>
+<text x="29.250" y="42.600" class="ts" text-anchor="start">PCB 1,0</text>
+<text x="29.250" y="46.200" class="ts hyp" text-anchor="start">volume d'origine</text>
+<text x="24.447" y="83.524" class="ts" text-anchor="start">J2</text>
+<text x="14.250" y="115.200" class="ts" text-anchor="start">coque : fenêtre, bords du logement</text>
+<text x="64" y="21" class="tv">Détail A-A : FPC, 4 : 1</text>
+<clipPath id="ca"><rect x="53.60" y="30.00" width="38.40" height="30.80"/></clipPath><g clip-path="url(#ca)">
+<rect x="54.000" y="22.000" width="9.200" height="35.200" class="case" />
+<rect x="54.000" y="58.000" width="38.000" height="7.200" class="case" />
+<rect x="64.000" y="22.000" width="10.800" height="35.200" class="ghost" />
+<rect x="74.800" y="22.000" width="6.400" height="26.000" class="ghost" />
+<rect x="64.000" y="22.000" width="6.560" height="19.720" class="glass" />
+<rect x="70.560" y="22.000" width="0.232" height="19.720" class="tape" />
+<rect x="70.792" y="22.000" width="4.000" height="21.320" class="pcb" />
+<rect x="63.800" y="33.720" width="3.520" height="8.200" class="bare" />
+<line x1="67.320" y1="33.720" x2="67.320" y2="41.720" class="glassl"/>
+<path d="M67.520,36.120 L67.520,44.920 A2.400,2.400 0 0 0 69.920,47.320 L72.592,47.320 A2.400,2.400 0 0 0 74.992,44.920 L74.992,22.000" class="fpcl"/>
+</g>
+<line x1="66.920" y1="41.720" x2="58.200" y2="41.720" class="dl"/>
+<line x1="66.920" y1="44.920" x2="58.200" y2="44.920" class="dl"/>
+<line x1="59.200" y1="38.720" x2="59.200" y2="41.720" class="dl" marker-end="url(#ar)"/><line x1="59.200" y1="47.920" x2="59.200" y2="44.920" class="dl" marker-end="url(#ar)"/>
+<text x="58.500" y="38.220" class="ts" text-anchor="end">0,8</text>
+<line x1="75.392" y1="41.720" x2="83.792" y2="41.720" class="dl"/>
+<line x1="75.392" y1="43.320" x2="83.792" y2="43.320" class="dl"/>
+<line x1="82.792" y1="38.720" x2="82.792" y2="41.720" class="dl" marker-end="url(#ar)"/><line x1="82.792" y1="46.320" x2="82.792" y2="43.320" class="dl" marker-end="url(#ar)"/>
+<text x="82.092" y="38.220" class="ts" text-anchor="end">0,4</text>
+<line x1="64.000" y1="29.400" x2="64.000" y2="26.600" class="dl"/>
+<line x1="67.520" y1="29.400" x2="67.520" y2="26.600" class="dl"/>
+<line x1="61.000" y1="27.600" x2="64.000" y2="27.600" class="dl" marker-end="url(#ar)"/><line x1="70.520" y1="27.600" x2="67.520" y2="27.600" class="dl" marker-end="url(#ar)"/>
+<text x="71.020" y="28.300" class="ts">0,88</text>
+<text x="69.120" y="65.200" class="ts" text-anchor="start">plis R 0,6 (spec ≥ 0,45)</text>
+<text x="75.992" y="36.400" class="ts" text-anchor="start">FPC sur le dos du PCB → J2</text>
+<text x="118" y="21" class="tv">Coupe B-B (x = 46, axe nappe), 2,5 : 1</text>
+<clipPath id="cb"><rect x="111.50" y="30.00" width="27.50" height="88.00"/></clipPath><g clip-path="url(#cb)">
+<rect x="111.750" y="93.750" width="5.750" height="22.000" class="case" />
+<rect x="111.750" y="116.250" width="28.750" height="4.500" class="case" />
+<rect x="118.000" y="25.000" width="6.750" height="90.750" class="ghost" />
+<rect x="124.750" y="25.000" width="4.000" height="85.000" class="ghost" />
+<rect x="118.000" y="25.000" width="4.100" height="81.075" class="glass" />
+<rect x="122.100" y="25.000" width="0.145" height="81.075" class="tape" />
+<rect x="122.245" y="25.000" width="2.500" height="90.500" class="pcb" />
+<rect x="124.745" y="36.000" width="4.750" height="16.500" class="cmp" />
+<path d="M125.995,39.750 L125.995,95.000 A2.500,2.500 0 0 0 128.495,97.500 L148.495,97.500" class="napl"/>
+</g>
+<text x="130.245" y="44.250" class="t" text-anchor="start">J1</text>
+<text x="131.495" y="96.250" class="ts" text-anchor="start">→ carte mère</text>
+<line x1="130.095" y1="52.500" x2="144.245" y2="52.500" class="dl"/>
+<line x1="126.595" y1="97.500" x2="144.245" y2="97.500" class="dl"/>
+<line x1="143.245" y1="52.500" x2="143.245" y2="97.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="142.545" y="75.000" class="ts" text-anchor="middle" transform="rotate(-90 142.545 75.000)">18</text>
+<line x1="124.745" y1="35.400" x2="124.745" y2="33.000" class="dl"/>
+<line x1="129.495" y1="35.400" x2="129.495" y2="33.000" class="dl"/>
+<line x1="124.745" y1="34.000" x2="129.495" y2="34.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="127.120" y="33.300" class="ts" text-anchor="middle">1,9</text>
+<line x1="124.745" y1="29.400" x2="124.745" y2="27.500" class="dl"/>
+<line x1="128.750" y1="29.400" x2="128.750" y2="27.500" class="dl"/>
+<line x1="124.745" y1="28.500" x2="128.750" y2="28.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="126.748" y="27.800" class="ts" text-anchor="middle">1,6</text>
+<text x="186" y="26" class="tv">Empilage (z en mm)</text>
+<text x="186" y="31" class="ts">verre Sharp</text><text x="222" y="31" class="ts">0</text><text x="234" y="31" class="ts">1,64</text>
+<text x="186" y="34" class="ts">adhésif transfert</text><text x="222" y="34" class="ts">1,64</text><text x="234" y="34" class="ts">1,7</text>
+<text x="186" y="37" class="ts">PCB adaptateur</text><text x="222" y="37" class="ts">1,7</text><text x="234" y="37" class="ts">2,7</text>
+<text x="186" y="40" class="ts">connecteurs, pompe</text><text x="222" y="40" class="ts">2,7</text><text x="234" y="40" class="ts">≤ 4,3</text>
+<text x="186" y="43" class="ts">— origine : verre</text><text x="222" y="43" class="ts">0</text><text x="234" y="43" class="ts">2,7</text>
+<text x="186" y="46" class="ts">— origine : PCB</text><text x="222" y="46" class="ts">2,7</text><text x="234" y="46" class="ts">4,3</text>
+<text x="186" y="52.00" class="ts">Le verre est exactement à la place</text>
+<text x="186" y="54.60" class="ts">de la face avant d'origine ; le dos</text>
+<text x="186" y="57.20" class="ts">du PCB (2,7) tombe sur la face</text>
+<text x="186" y="59.80" class="ts">avant du PCB d'origine (2,7).</text>
+<text x="186" y="62.40" class="ts"></text>
+<text x="186" y="65.00" class="ts">FPC : sort à 0,88 sous la face avant</text>
+<text x="186" y="67.60" class="ts">(sur le verre arrière), plié vers</text>
+<text x="186" y="70.20" class="ts">l'arrière à 0,8 du verre, traverse</text>
+<text x="186" y="72.80" class="ts">l'encoche du PCB et remonte sur</text>
+<text x="186" y="75.40" class="ts">son dos. Il dépasse le dos du PCB</text>
+<text x="186" y="78.00" class="ts">de 0,1 seulement sous y = 45.</text>
+<rect x="186" y="94.0" width="4" height="2.4" class="glass"/><text x="191.5" y="96.0" class="ts">verre</text>
+<rect x="186" y="97.4" width="4" height="2.4" class="tape"/><text x="191.5" y="99.4" class="ts">adhésif</text>
+<rect x="186" y="100.8" width="4" height="2.4" class="pcb"/><text x="191.5" y="102.8" class="ts">PCB adaptateur</text>
+<rect x="186" y="104.2" width="4" height="2.4" class="ghost"/><text x="191.5" y="106.2" class="ts">volume d'origine</text>
+<rect x="186" y="107.6" width="4" height="2.4" class="case"/><text x="191.5" y="109.6" class="ts">coque</text>
+<rect x="186" y="111.0" width="4" height="2.4" class="aa"/><text x="191.5" y="113.0" class="ts">zone active</text></svg></figure><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 158" width="1000" height="632"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.glass{fill:#dbeaf6;stroke:#2b6a99;stroke-width:.25}
+.aa{fill:#c7e6c9;stroke:#2d7a3a;stroke-width:.2}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.pcbx{fill:none;stroke:#2e5e2b;stroke-width:.25;stroke-dasharray:1.5 .8}
+.fpc{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.fpcl{fill:none;stroke:#c27c00;stroke-width:.35}
+.nap{fill:#f08a4b;stroke:#8a3b0a;stroke-width:.2}
+.napl{fill:none;stroke:#d4581b;stroke-width:.4}
+.ring{fill:#c9b98f;stroke:#5b4a1d;stroke-width:.25}
+.mask{fill:#2c2c2c;fill-opacity:.88;stroke:#000;stroke-width:.25}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.zone{fill:#fff3c4;fill-opacity:.6;stroke:#a08400;stroke-width:.15;stroke-dasharray:1 .5}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.win{fill:none;stroke:#7b1fa2;stroke-width:.45;stroke-dasharray:2 .8}
+.silk{fill:none;stroke:#fff;stroke-width:.35}
+.fpcx{fill:#f1b94a;fill-opacity:.55;stroke:#9a6200;stroke-width:.2;stroke-dasharray:1 .5}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.glass2{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.15}
+.bare{fill:#fff;stroke:none}
+.glassl{stroke:#2b6a99;stroke-width:.15;fill:none}
+.tape{fill:#7d55c7;stroke:none}
+.case{fill:#cfd8dc;stroke:#607d8b;stroke-width:.2}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+.ct{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.ctf{fill:none;stroke:#1565c0;stroke-width:.32}
+.blk{fill:#3d4247;stroke:#111;stroke-width:.2}
+.mcu{fill:#555b61;stroke:#111;stroke-width:.2}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333" transform="scale(1)"/></marker><pattern id="hat" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#8a3b0a" stroke-width=".25"/></pattern></defs><rect x="1" y="1" width="248" height="156" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 6 — Nappe 7 contacts : carte mère → J1 (radio vue de dos, capot arrière retiré)</text>
+<text x="8.00" y="14.00" class="tv" text-anchor="start">A. Radio vue de dos, capot retiré (schéma de principe, sans échelle)</text>
+<rect x="8" y="22" width="98" height="96" rx="9" class="case"/>
+<text x="57.00" y="20.60" class="ts" text-anchor="middle">HAUT de la radio</text>
+<text x="10.50" y="70.00" class="ts" text-anchor="start" transform="rotate(-90 10.50 70.00)">gauche</text>
+<text x="104.50" y="70.00" class="ts" text-anchor="end" transform="rotate(90 104.50 70.00)">droite</text>
+<rect x="24.056" y="27.256" width="41.168" height="30.814" class="ghost" />
+<rect x="24.862" y="28.062" width="39.556" height="29.202" class="pcb" />
+<rect x="22.00" y="76.00" width="74.00" height="36.00" class="pcb"/>
+<text x="94.50" y="110.50" class="ts" text-anchor="end">carte mère (au dos de la radio)</text>
+<rect x="60.00" y="86.00" width="14.00" height="14.00" class="mcu"/>
+<text x="67.00" y="92.40" class="ts wt" text-anchor="middle">MSP430</text>
+<text x="67.00" y="94.80" class="ts wt" text-anchor="middle">F149</text>
+<text x="67.00" y="102.60" class="ts" text-anchor="middle">br. 28–31, 43</text>
+<rect x="33.48" y="40.40" width="4.96" height="46.80" class="nap"/>
+<rect x="31.434" y="37.548" width="9.052" height="4.092" class="cmp" />
+<text x="35.960" y="40.090" class="ts" text-anchor="middle">J1</text>
+<text x="53.320" y="32.960" class="ts" text-anchor="middle">PCB adaptateur, vu de dos</text>
+<text x="53.320" y="35.440" class="ts" text-anchor="middle">(écran en façade)</text>
+<line x1="31.48" y1="52.80" x2="40.44" y2="52.80" class="ctr"/>
+<text x="41.44" y="52.40" class="ts" text-anchor="start">coude : la nappe part</text>
+<text x="41.44" y="54.70" class="ts" text-anchor="start">vers l'arrière</text>
+<rect x="29.46" y="86.00" width="13.00" height="4.20" class="blk"/>
+<rect x="30.86" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="32.41" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="33.96" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="35.51" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="37.06" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="38.61" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="40.16" y="86.30" width="0.90" height="1.20" class="ct"/>
+<text x="28.36" y="89.00" class="t" text-anchor="end">1</text>
+<text x="43.56" y="89.00" class="t" text-anchor="start">7</text>
+<line x1="57.96" y1="81.00" x2="40.16" y2="86.60" class="dl" marker-end="url(#ar)"/>
+<text x="58.56" y="79.40" class="ts" text-anchor="start">connecteur LCD, partie gauche de la carte :</text>
+<text x="58.56" y="81.70" class="ts" text-anchor="start">vertical, nappe insérée en force,</text>
+<text x="58.56" y="84.00" class="ts" text-anchor="start">contacts sur la paroi côté HAUT</text>
+<text x="41.44" y="68.00" class="ts" text-anchor="start">nappe 7 c., pas 1</text>
+<text x="41.44" y="70.40" class="ts" text-anchor="start">origine 180 mm, neuve 203 mm</text>
+<text x="8" y="124.00" class="ts">Contact 1 = contact de gauche du connecteur de la carte mère, radio vue de dos.</text>
+<text x="8" y="126.50" class="ts">Le conducteur 1 arrive à gauche sur J1 vu de dos (à droite vu de face) : pastille n de J1 = contact n.</text>
+<text x="8" y="129.00" class="ts hyp">Emplacement de l'écran et trajet de la nappe indicatifs : seuls comptent le côté des contacts</text>
+<text x="8" y="131.50" class="ts hyp">à chaque bout et le type de nappe (A : contacts du même côté).</text>
+<text x="114.00" y="14.00" class="tv" text-anchor="start">B. Connecteur de la carte mère, vu de dos</text>
+<rect x="124.00" y="27.00" width="50.00" height="11.00" class="blk"/>
+<rect x="126.50" y="30.20" width="45.00" height="5.00" class="hole"/>
+<rect x="127.00" y="32.20" width="44.00" height="1.10" class="nap"/>
+<text x="175.50" y="33.50" class="ts" text-anchor="start">nappe en coupe</text>
+<text x="149.00" y="22.40" class="ts" text-anchor="middle">HAUT de la radio</text>
+<line x1="161.00" y1="23.40" x2="161.00" y2="20.40" class="dl" marker-end="url(#ar)"/>
+<rect x="129.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="131.00" y="25.80" class="t" text-anchor="middle">1</text>
+<text x="131.00" y="41.60" class="ts" text-anchor="middle">GND</text>
+<text x="131.00" y="44.40" class="ts" text-anchor="middle">—</text>
+<text x="131.00" y="47.20" class="ts" text-anchor="middle">—</text>
+<rect x="135.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="137.00" y="25.80" class="t" text-anchor="middle">2</text>
+<text x="137.00" y="41.60" class="ts" text-anchor="middle">A0</text>
+<text x="137.00" y="44.40" class="ts" text-anchor="middle">br. 28</text>
+<text x="137.00" y="47.20" class="ts" text-anchor="middle">P3.0</text>
+<rect x="141.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="143.00" y="25.80" class="t" text-anchor="middle">3</text>
+<text x="143.00" y="41.60" class="ts" text-anchor="middle">SI</text>
+<text x="143.00" y="44.40" class="ts" text-anchor="middle">br. 29</text>
+<text x="143.00" y="47.20" class="ts" text-anchor="middle">P3.1</text>
+<rect x="147.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="149.00" y="25.80" class="t" text-anchor="middle">4</text>
+<text x="149.00" y="41.60" class="ts" text-anchor="middle">CS</text>
+<text x="149.00" y="44.40" class="ts" text-anchor="middle">br. 30</text>
+<text x="149.00" y="47.20" class="ts" text-anchor="middle">P3.2</text>
+<rect x="153.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="155.00" y="25.80" class="t" text-anchor="middle">5</text>
+<text x="155.00" y="41.60" class="ts" text-anchor="middle">SCL</text>
+<text x="155.00" y="44.40" class="ts" text-anchor="middle">br. 31</text>
+<text x="155.00" y="47.20" class="ts" text-anchor="middle">P3.3</text>
+<rect x="159.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="161.00" y="25.80" class="t" text-anchor="middle">6</text>
+<text x="161.00" y="41.60" class="ts" text-anchor="middle">RES</text>
+<text x="161.00" y="44.40" class="ts" text-anchor="middle">br. 43</text>
+<text x="161.00" y="47.20" class="ts" text-anchor="middle">P4.7</text>
+<rect x="165.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="167.00" y="25.80" class="t" text-anchor="middle">7</text>
+<text x="167.00" y="41.60" class="ts" text-anchor="middle">3,3 V</text>
+<text x="167.00" y="44.40" class="ts" text-anchor="middle">—</text>
+<text x="167.00" y="47.20" class="ts" text-anchor="middle">—</text>
+<text x="122.50" y="25.80" class="ts" text-anchor="end">contact</text>
+<text x="122.50" y="41.60" class="ts" text-anchor="end">signal</text>
+<text x="122.50" y="44.40" class="ts" text-anchor="end">MSP430</text>
+<text x="122.50" y="47.20" class="ts" text-anchor="end">port</text>
+<text x="175.50" y="30.20" class="ts" text-anchor="start">contacts sur la paroi haute</text>
+<text x="114.00" y="53.00" class="ts" text-anchor="start">Face contacts de la nappe tournée vers le haut de la radio.</text>
+<text x="114.00" y="60.00" class="ts" text-anchor="start">contact</text>
+<text x="125.00" y="60.00" class="ts" text-anchor="start">signal</text>
+<text x="138.00" y="60.00" class="ts" text-anchor="start">origine (ST7565)</text>
+<text x="184.00" y="60.00" class="ts" text-anchor="start">sur l'adaptateur (LS027B7DH01)</text>
+<line x1="114.00" y1="60.90" x2="244.00" y2="60.90" class="dl"/>
+<text x="117.00" y="63.60" class="ts" text-anchor="middle">1</text>
+<text x="125.00" y="63.60" class="ts" text-anchor="start">GND</text>
+<text x="138.00" y="63.60" class="ts" text-anchor="start">masse</text>
+<text x="184.00" y="63.60" class="ts" text-anchor="start">9 VSS, 10 VSSA</text>
+<text x="117.00" y="66.35" class="ts" text-anchor="middle">2</text>
+<text x="125.00" y="66.35" class="ts" text-anchor="start">A0</text>
+<text x="138.00" y="66.35" class="ts" text-anchor="start">A0 : 0 = commande, 1 = donnée</text>
+<text x="184.00" y="66.35" class="ts" text-anchor="start">5 DISP</text>
+<text x="117.00" y="69.10" class="ts" text-anchor="middle">3</text>
+<text x="125.00" y="69.10" class="ts" text-anchor="start">SI</text>
+<text x="138.00" y="69.10" class="ts" text-anchor="start">données SPI</text>
+<text x="184.00" y="69.10" class="ts" text-anchor="start">2 SI</text>
+<text x="117.00" y="71.85" class="ts" text-anchor="middle">4</text>
+<text x="125.00" y="71.85" class="ts" text-anchor="start">CS</text>
+<text x="138.00" y="71.85" class="ts" text-anchor="start">sélection, haute pendant chaque envoi</text>
+<text x="184.00" y="71.85" class="ts" text-anchor="start">3 SCS</text>
+<text x="117.00" y="74.60" class="ts" text-anchor="middle">5</text>
+<text x="125.00" y="74.60" class="ts" text-anchor="start">SCL</text>
+<text x="138.00" y="74.60" class="ts" text-anchor="start">horloge SPI, 500 kHz</text>
+<text x="184.00" y="74.60" class="ts" text-anchor="start">1 SCLK</text>
+<text x="117.00" y="77.35" class="ts" text-anchor="middle">6</text>
+<text x="125.00" y="77.35" class="ts" text-anchor="start">RES</text>
+<text x="138.00" y="77.35" class="ts" text-anchor="start">RES : haut avant l'init, bas à l'arrêt</text>
+<text x="184.00" y="77.35" class="ts" text-anchor="start">validation de la pompe de charge 5 V (U1)</text>
+<text x="117.00" y="80.10" class="ts" text-anchor="middle">7</text>
+<text x="125.00" y="80.10" class="ts" text-anchor="start">3,3 V</text>
+<text x="138.00" y="80.10" class="ts" text-anchor="start">alimentation 3,3 V</text>
+<text x="184.00" y="80.10" class="ts" text-anchor="start">entrée de la pompe de charge → 6 VDDA, 7 VDD (5 V)</text>
+<text x="114.00" y="84.00" class="tv" text-anchor="start">C. Coupe de principe (vue de côté) : face contacts</text>
+<text x="117.00" y="89.00" class="ts" text-anchor="start">AVANT (utilisateur)</text>
+<text x="183.00" y="89.00" class="ts" text-anchor="end">ARRIÈRE (capot)</text>
+<line x1="180.00" y1="100.00" x2="180.00" y2="94.00" class="dl" marker-end="url(#ar)"/>
+<text x="181.00" y="96.00" class="ts" text-anchor="start">haut</text>
+<rect x="122.00" y="93.00" width="2.00" height="28.00" class="glass"/>
+<rect x="124.20" y="93.00" width="1.40" height="28.00" class="pcb"/>
+<rect x="125.60" y="101.00" width="2.40" height="6.00" class="cmp"/>
+<text x="128.80" y="104.60" class="ts" text-anchor="start">J1, contacts dessous</text>
+<text x="121.00" y="92.00" class="ts" text-anchor="start">verre + PCB adaptateur</text>
+<rect x="152.00" y="124.00" width="1.60" height="22.00" class="pcb"/>
+<text x="151.00" y="144.00" class="ts" text-anchor="end">carte mère</text>
+<rect x="153.60" y="130.00" width="5.40" height="6.00" class="blk"/>
+<text x="160.00" y="140.00" class="ts" text-anchor="start">connecteur vertical</text>
+<path d="M155.000,133.000 L166.000,133.000 A2.000,2.000 0 0 0 168.000,131.000 L168.000,120.000 A2.000,2.000 0 0 0 166.000,118.000 L128.500,118.000 A2.000,2.000 0 0 1 126.500,116.000 L126.500,104.000" class="napl"/>
+<path d="M155.000,132.400 L166.000,132.400 A1.400,1.400 0 0 0 167.400,131.000 L167.400,120.000 A1.400,1.400 0 0 0 166.000,118.600 L128.500,118.600 A2.600,2.600 0 0 1 125.900,116.000 L125.900,104.000" class="ctf"/>
+<text x="170.00" y="133.50" class="ts" text-anchor="start">contacts vers</text>
+<text x="170.00" y="135.80" class="ts" text-anchor="start">le haut</text>
+<text x="129.90" y="114.80" class="ts" text-anchor="start">contacts vers le PCB</text>
+<text x="140.00" y="121.20" class="ts" text-anchor="middle">nappe (trajet indicatif)</text>
+<rect x="117" y="142.0" width="4" height="2.4" class="nap"/><text x="122.5" y="144.0" class="ts">nappe</text>
+<line x1="117" y1="146.6" x2="121" y2="146.6" class="ctf"/><text x="122.5" y="147.4" class="ts">face contacts</text>
+<text x="190.00" y="84.00" class="tv" text-anchor="start">D. Nappe neuve à plat : type A</text>
+<rect x="194.00" y="93.00" width="46.00" height="13.09" class="nap"/>
+<line x1="200.00" y1="94.45" x2="234.00" y2="94.45" class="napl"/>
+<rect x="194.30" y="94.00" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="94.00" width="5.70" height="0.90" class="ct"/>
+<text x="193.00" y="95.00" class="ts" text-anchor="end">1</text>
+<text x="241.00" y="95.00" class="ts" text-anchor="start">1</text>
+<line x1="200.00" y1="96.15" x2="234.00" y2="96.15" class="napl"/>
+<rect x="194.30" y="95.70" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="95.70" width="5.70" height="0.90" class="ct"/>
+<line x1="200.00" y1="97.84" x2="234.00" y2="97.84" class="napl"/>
+<rect x="194.30" y="97.39" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="97.39" width="5.70" height="0.90" class="ct"/>
+<line x1="200.00" y1="99.55" x2="234.00" y2="99.55" class="napl"/>
+<rect x="194.30" y="99.09" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="99.09" width="5.70" height="0.90" class="ct"/>
+<line x1="200.00" y1="101.25" x2="234.00" y2="101.25" class="napl"/>
+<rect x="194.30" y="100.80" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="100.80" width="5.70" height="0.90" class="ct"/>
+<line x1="200.00" y1="102.95" x2="234.00" y2="102.95" class="napl"/>
+<rect x="194.30" y="102.50" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="102.50" width="5.70" height="0.90" class="ct"/>
+<line x1="200.00" y1="104.65" x2="234.00" y2="104.65" class="napl"/>
+<rect x="194.30" y="104.20" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="104.20" width="5.70" height="0.90" class="ct"/>
+<text x="193.00" y="105.20" class="ts" text-anchor="end">7</text>
+<text x="241.00" y="105.20" class="ts" text-anchor="start">7</text>
+<rect x="215.80" y="92.40" width="2.40" height="14.50" class="hole"/>
+<text x="194.00" y="109.00" class="ts" text-anchor="start">côté carte mère</text>
+<text x="240.00" y="109.00" class="ts" text-anchor="end">côté J1</text>
+<text x="190" y="112.20" class="ts">7 conducteurs, pas 1, 203 mm,</text>
+<text x="190" y="114.60" class="ts">contacts du même côté aux deux bouts</text>
+<text x="190" y="117.00" class="ts">(4 mm dénudés), raidisseurs au dos.</text>
+<text x="190" y="119.40" class="ts">GCT 10-07-A-0203-C-4-08-4-T.</text>
+<text x="190.00" y="127.00" class="tv" text-anchor="start">E. J1 vu de dos</text>
+<rect x="200.100" y="138.440" width="19.200" height="14.640" class="nap" />
+<rect x="192.180" y="131.000" width="35.040" height="15.840" class="cmp" />
+<rect x="202.020" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="202.500" y="131.120" class="ts" text-anchor="middle">1</text>
+<text x="201.950" y="135.680" class="ts" text-anchor="start" transform="rotate(90 201.950 135.680)">GND</text>
+<rect x="204.420" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="204.900" y="131.120" class="ts" text-anchor="middle">2</text>
+<text x="204.350" y="135.680" class="ts" text-anchor="start" transform="rotate(90 204.350 135.680)">A0</text>
+<rect x="206.820" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="207.300" y="131.120" class="ts" text-anchor="middle">3</text>
+<text x="206.750" y="135.680" class="ts" text-anchor="start" transform="rotate(90 206.750 135.680)">SI</text>
+<rect x="209.220" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="209.700" y="131.120" class="ts" text-anchor="middle">4</text>
+<text x="209.150" y="135.680" class="ts" text-anchor="start" transform="rotate(90 209.150 135.680)">CS</text>
+<rect x="211.620" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="212.100" y="131.120" class="ts" text-anchor="middle">5</text>
+<text x="211.550" y="135.680" class="ts" text-anchor="start" transform="rotate(90 211.550 135.680)">SCL</text>
+<rect x="214.020" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="214.500" y="131.120" class="ts" text-anchor="middle">6</text>
+<text x="213.950" y="135.680" class="ts" text-anchor="start" transform="rotate(90 213.950 135.680)">RES</text>
+<rect x="216.420" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="216.900" y="131.120" class="ts" text-anchor="middle">7</text>
+<text x="216.350" y="135.680" class="ts" text-anchor="start" transform="rotate(90 216.350 135.680)">3,3 V</text>
+<text x="228.660" y="146.120" class="ts" text-anchor="start">bouche (verrou)</text>
+<text x="228.660" y="149.960" class="ts" text-anchor="start">nappe, contacts</text>
+<text x="228.660" y="152.360" class="ts" text-anchor="start">vers le PCB</text></svg></figure>
+<h2>Raccordement : brochage de la nappe 7 contacts (relevé du 01/12/2026)</h2>
+<p>Contact 1 = contact de gauche du connecteur de la carte mère, radio vue de dos, capot arrière retiré. Ce connecteur est vertical,
+la nappe s'y insère en force et ses contacts sont sur la paroi côté haut de la radio. Sur J1, la pastille n porte le contact n.</p>
+<div class="tw"><table><tr><th>contact</th><th>signal</th><th>MSP430F149</th><th>rôle d'origine (ST7565)</th><th>sur l'adaptateur (LS027B7DH01)</th><th>remarque</th></tr>
+<tr><td>1</td><td>GND (<code>GND</code>)</td><td>—</td><td>masse</td><td>9 VSS, 10 VSSA</td><td></td></tr><tr><td>2</td><td>A0 (<code>LCD_A0</code>)</td><td>broche 28, P3.0</td><td>A0 : 0 = commande, 1 = donnée</td><td>5 DISP</td><td>libre sur le Sharp ; DISP sert à respecter la séquence de mise sous tension (§ 6-2) ; C4 0,1 µF</td></tr><tr><td>3</td><td>SI (<code>LCD_SI</code>)</td><td>broche 29, P3.1/SIMO0</td><td>données SPI</td><td>2 SI</td><td>adresses et données envoyées bit de poids faible en premier : inversion des octets dans le firmware</td></tr><tr><td>4</td><td>CS (<code>LCD_CS</code>)</td><td>broche 30, P3.2</td><td>sélection, haute pendant chaque envoi</td><td>3 SCS</td><td>active à l'état haut, comme à l'origine</td></tr><tr><td>5</td><td>SCL (<code>LCD_SCL</code>)</td><td>broche 31, P3.3/UCLK0</td><td>horloge SPI, 500 kHz</td><td>1 SCLK</td><td>la spec donne 1 MHz typ., 2 MHz maxi : à essayer</td></tr><tr><td>6</td><td>RES (<code>LCD_RES_PWR</code>)</td><td>broche 43, P4.7</td><td>RES : haut avant l'init, bas à l'arrêt</td><td>validation de la pompe de charge 5 V (U1)</td><td>coupe le 5 V à l'arrêt ; R1 la tient à 0 au repos</td></tr><tr><td>7</td><td>3,3 V (<code>+3V3</code>)</td><td>—</td><td>alimentation 3,3 V</td><td>entrée de la pompe de charge → 6 VDDA, 7 VDD (5 V)</td><td>TPS60150 ; C5 0,1 µF, C6 1 µF</td></tr>
+<tr><td>—</td><td>—</td><td>—</td><td>—</td><td>8 EXTMODE → VSS ; 4 EXTCOMIN → VSS</td><td>inversion COM par le bit M1 envoyé par le firmware ; ponts pour passer en inversion matérielle</td></tr></table></div>
+<p>Nappe neuve : FFC 7 conducteurs au pas de 1,0, type A (contacts du même côté aux deux bouts), 203 mm, par exemple GCT 10-07-A-0203-C-4-08-4-T.
+J1 : Molex 200528-0070, contacts dessous, bouche vers le bas. Avec une nappe de type D (contacts opposés), il faudrait un connecteur à contacts dessus et l'ordre des pastilles s'inverserait.</p>
+<p>FPC de l'écran sur J2 : la pastille n porte la borne n du FPC Sharp. Écran vu de face, FPC en bas, la borne 1 (SCLK) est à droite
+(figure 8-1 de la spec) ; le FPC replié derrière le PCB garde cet ordre. Vu de dos, la borne 1 est donc à gauche de J2.</p>
+<h2>Montage de l'écran : contrôle du FPC et de J2</h2><ul><li><b>Pliage.</b> Deux plis de 90° vers l'arrière, rayon 0,6 sur la fibre neutre (intérieur 0,55 ; spec ≥ 0,45). Pli 1 à 0,8 du verre, pli 2 terminé à 3,35 : tout est dans la zone autorisée 0,8–6,0. Traversée de l'encoche à 0,95 sous son fond, 0,5 de jeu par côté, pli au plus bas à y = 44,88 (logement : 47,3). Pas de pli vers le polariseur (remarque 8-1).</li><li><b>Position de J2.</b> Queue de 13,6 depuis le verre, 3,35 pris par les plis : le bout arrive à y = 33,98, la bouche de J2 est à y = 36,98 pour 3 engagés. <span class='hypt'>La longueur du FPC n'est pas cotée par Sharp : 13,6 relevé à l'échelle sur la figure 8-1 (13,65 au second relevé). À mesurer sur l'écran avec la planche 1:1 ; si le FPC est plus court, J2 doit remonter d'autant.</span> Aucun composant sous la partie large du FPC replié.</li><li><b>Brochage.</b> Tableau 4-1 de la spec Sharp, vérifié pastille par pastille sur le PCB : borne n du FPC sur la pastille n de J2 ; vu de face, la borne 1 (SCLK) est à droite (figure 8-1), le pli autour d'un axe horizontal garde les x, donc vue de dos elle est à gauche de J2.</li><li><b>Connecteur.</b> Hirose FH34SRJ-10S-0.5SH(50) (LCSC C324723), double contact, 1,0 de haut : FPC 0,3 ± 0,03 et 5,5 ± 0,05 (Sharp : 0,3 ± 0,03 et 5,5 ± 0,05), contact 1 à 0,5 du bord (Sharp 0,5 ± 0,1), raidisseur ≥ 2,5 (Sharp 4). Une fois replié, les contacts du FPC regardent le PCB : ce sont les contacts du dessous de J2 qui travaillent ; Sharp recommande des connecteurs contacts dessous (FPC déplié) ou dessus (CFP-4510, FPC replié) : le double contact couvre les deux cas. Les encoches R0,6 du FPC Sharp ne servent pas sur le FH34.</li></ul>
+<h2>Schéma (projet KiCad <code>kicad/adaptateur_ls027</code>)</h2><p>Exporté par <code>gen_kicad.py</code>. J1 : nappe 7 c. de la radio ; U1 : pompe de charge 5 V ; R2 à R5 en série sur les signaux ; J2 : FPC Sharp, borne n sur la pastille n (tableau 4-1 de la spec : 1 SCLK, 2 SI, 3 SCS, 4 EXTCOMIN, 5 DISP, 6 VDDA, 7 VDD, 8 EXTMODE, 9 VSS, 10 VSSA). Composants barrés : option d'inversion COM matérielle, non posée. <a href='8_schema.svg'>Ouvrir le schéma seul</a>.</p><figure><img src='8_schema.svg' alt='Schéma de l’adaptateur'><figcaption>Schéma de l'adaptateur v0.3</figcaption></figure>
+<h2>PCB routé (projet KiCad <code>kicad/adaptateur_ls027</code>)</h2><p>Deux couches, FR4 1,0 mm. Tous les composants, toutes les pistes et un plan de masse sont au dos ; la face avant, contre le verre, est un plan de masse plein. Chaque pastille de masse a son via vers ce plan. Images produites par <code>gen_kicad.py</code> ; relancer ensuite <code>gen_plans.py</code> pour les reprendre ici.</p><figure><img src='7_pcb_route.svg' alt='PCB routé vu de dos : pistes, vias, repères et signaux'><figcaption>PCB routé vu de dos : pistes, vias, repères et signaux</figcaption></figure><figure><img src='pcb_3d_dos.png' alt='Vue 3D KiCad, dos (côté composants) : FPC replié dans J2, nappe dans J1'><figcaption>Vue 3D KiCad, dos (côté composants) : FPC replié dans J2, nappe dans J1</figcaption></figure><figure><img src='pcb_3d_perspective.png' alt='Vue 3D KiCad, dos en perspective'><figcaption>Vue 3D KiCad, dos en perspective</figcaption></figure><figure><img src='pcb_3d_fpc.png' alt='Vue 3D KiCad : FPC Sharp plié dans l'encoche, monté dans la fente de J2'><figcaption>Vue 3D KiCad : FPC Sharp plié dans l'encoche, monté dans la fente de J2</figcaption></figure><figure><img src='pcb_3d_face.png' alt='Vue 3D KiCad, face avant : écran LS027B7DH01 collé sur le PCB'><figcaption>Vue 3D KiCad, face avant : écran LS027B7DH01 collé sur le PCB</figcaption></figure>
+<h2>Contrôle à l'échelle 1</h2><p><a href='controle_1-1.pdf'>controle_1-1.pdf</a> (A4, produit par <code>gen_kicad.py</code>) : à imprimer à 100 %, sans ajustement à la page, puis vérifier les règles de 100 et 50 mm. Vue de face : l'écran posé face visible sur le contour du verre, FPC déplié, avec les plis, la bouche de J2 et le bout du FPC reportés ; le gabarit posé sur son contour. Vue de dos : le PCB nu sur son contour, le FPC replié jusqu'à J2 et la nappe jusqu'à J1.</p><figure><img src='controle_1-1.svg' alt='Planche de contrôle 1:1'><figcaption>Planche de contrôle (aperçu, pas à l'échelle à l'écran)</figcaption></figure>
+<h2>Marquage</h2><p>Adaptateur, au dos : logo Electro Créa (bobine et « ELECTRO CREA », 27,3 × 6 mm, entre deux rangées de vias de couture), « LS027 adapter v0.3 » et la date <b>2026-12-07</b>. Gabarit de collage, bande haute : logo et « LS027 bonding jig - 2026-12-07 » (sérigraphie en anglais uniquement). La date est <code>MARK_DATE</code> dans <code>gen_plans.py</code> ; le logo vient de <code>tools/logo_electrocrea.py</code> (bibliothèque <code>hardware/lib/logo_electrocrea</code>, empreintes de 4, 6 et 10 mm).</p><p>Aucun emplacement <code>JLCJLCJLCJLC</code> : à la commande JLCPCB, laisser « Mark on PCB » sur « Remove Mark » (anciennement « Remove Order Number »), sinon le numéro de commande est imprimé à un endroit choisi par le fabricant.</p>
+<h2>Modèle 3D (projet FreeCAD <code>freecad/ls027_ensemble.FCStd</code>)</h2><p>Généré par <code>gen_freecad.py</code> à partir de la géométrie de ce script et du PCB exporté par KiCad. Repère : X = x des plans, Y = 47,3 − y, Z = −z (face avant du verre à Z = 0). La feuille <code>Parametres</code> reprend tous les paramètres ci-dessous. Coque modélisée en hypothèse : aucun modèle de la radio n'est publié.</p><p>Empilement du verre, de l'avant vers l'arrière : polariseur 0,23 ; verre CF 0,7 (retraits 0,3 en haut, 0,45 sur les côtés, 2,0 en bas) ; verre TFT 0,6 ; film arrière 0,11. Le FPC est collé sur la face avant du verre TFT, d'où sa sortie à 0,88. Le modèle de Greg Davill (CERN-OHL-P-2.0, <code>freecad/ref</code>) sert de contrôle : écarts de 0,05 au plus.</p><p>Contrôles : aucune interférence ; seuls les contacts de J1 et J2 sont en appui sur la nappe et le FPC, qui montent de la face du PCB jusqu'à la fente des connecteurs. PCB KiCad recalé à 0,01 près. <span class='hypt'>À voir : J1 descend à z = 4,64, 0,34 derrière le dos du PCB d'origine (4,30).</span> L'écran, le FPC plié et la nappe sont aussi exportés pour la vue 3D de KiCad (empreinte LCD1).</p><figure><img src='../freecad/vue_face.png' alt='FreeCAD, vue de face : fenêtre de la coque (hypothèse) et zone active'><figcaption>FreeCAD, vue de face : fenêtre de la coque (hypothèse) et zone active</figcaption></figure><figure><img src='../freecad/vue_dos.png' alt='FreeCAD, vue de dos : PCB, FPC plié, nappe'><figcaption>FreeCAD, vue de dos : PCB, FPC plié, nappe</figcaption></figure><figure><img src='../freecad/vue_perspective_dos.png' alt='FreeCAD, dos en perspective'><figcaption>FreeCAD, dos en perspective</figcaption></figure><figure><img src='../freecad/coupes_3d.svg' alt='Coupes du modèle 3D (empilement verre, adhésif, PCB, connecteurs)'><figcaption>Coupes du modèle 3D (empilement verre, adhésif, PCB, connecteurs)</figcaption></figure>
+<h2>Éclairage (évaluation)</h2><ul><li><b>Rétroéclairage : non.</b> Écran réflectif, transmission 0,25 % : il faudrait environ 12 000 cd/m² derrière pour 30 cd/m² devant, et le PCB est collé au dos du verre.</li><li><b>Éclairage frontal : possible</b> avec la version Azumo 11103 (film guide de lumière de 0,05 collé en usine, une LED, 10 mA typ.). Contraste allumé 10 à 14. Épaisseur 2,08 au lieu de 1,64 (+0,44) : PCB de 0,6 pour garder le dos à 2,70, sinon le dos recule. Longueur 64,4 au lieu de 62,8 : 0,4 de trop pour le logement de 64, à reprendre d'un côté. LED alimentée depuis le +5 V (environ 200 Ω), commutée en PWM par un MOSFET N. <span class='hypt'>Plan Azumo préliminaire : obtenir le CAD avant de commander.</span></li><li><b>Guide de lumière artisanal : déconseillé</b> (+0,5 à 1 mm, contraste ramené vers 3, points chauds).</li></ul>
+<p>RAM du MSP430F149 : 2 Ko, une image 400 × 240 occupe 12 000 octets. Le rendu se fait donc ligne par ligne (50 octets), comme le rendu page par page actuel.</p>
+<h2>Contrôles géométriques</h2><ul><li class='ok'><b>OK</b> verre + adhésif + PCB = 2.70 mm pour 2.70 à l'origine</li><li class='ok'><b>OK</b> zone active entière en hauteur dans la fenêtre : 0.61 en haut, 0.61 en bas (centrage parfait pour GY = 0.61)</li><li class='ok'><b>OK</b> en largeur, la fenêtre (56.0) masque -1.40 / -1.40 mm de zone active : 380 × 240 pixels visibles</li><li class='ok'><b>OK</b> pli FPC dans le logement : y maxi 44.88</li><li class='ok'><b>OK</b> pli FPC dans la zone autorisée 0,8–6,0 mm</li><li class='ok'><b>OK</b> rayon intérieur du pli 0.55 ≥ 0,45 mm</li><li class='ok'><b>OK</b> traversée du PCB entre les deux plis : 0.67 mm</li><li class='ok'><b>OK</b> FPC dans l'encoche : 0.95 sous son fond, 0.50 de jeu par côté</li><li class='ok'><b>OK</b> verre porté par le PCB jusqu'à son bord bas (fond de l'encoche 0.4 plus bas)</li><li class='ok'><b>OK</b> J2 dans la zone composants (y 33.2 → 37.0)</li><li class='ok'><b>OK</b> J1 dans la zone composants (y 15.4 → 22.0)</li><li class='ok'><b>OK</b> J1 et J2 séparés de 2.7 mm</li><li class='warn'><b>À VOIR</b> connecteurs ≤ 1.6 mm : J1 1.90, J2 1.00 — dépasse le volume du PCB d'origine : place derrière à confirmer</li><li class='ok'><b>OK</b> nappe neuve 203 mm pour 185.1 nécessaires (origine 180 + 3.5 engagés dans J1 + 1.6 de recul du dos du PCB) : 17.9 de mou à loger</li></ul>
+<h2>Paramètres</h2><div class="tw"><table><tr><th>clé</th><th>valeur</th><th>source</th><th>désignation</th></tr><tr class='mes'><td><code>W0</code></td><td>64</td><td>relevé</td><td>logement de l'écran d'origine : largeur</td></tr><tr class='mes'><td><code>H0</code></td><td>47,3</td><td>relevé</td><td>logement de l'écran d'origine : hauteur</td></tr><tr class='mes'><td><code>E0</code></td><td>2,7</td><td>relevé</td><td>épaisseur écran d'origine (verre seul)</td></tr><tr class='mes'><td><code>PCB0_Y</code></td><td>10</td><td>relevé</td><td>PCB d'origine : décalage depuis le haut</td></tr><tr class='mes'><td><code>PCB0_H</code></td><td>35</td><td>relevé</td><td>PCB d'origine : hauteur (largeur 64)</td></tr><tr class='mes'><td><code>PCB0_T</code></td><td>1,6</td><td>relevé</td><td>PCB d'origine : épaisseur</td></tr><tr class='mes'><td><code>WIN_W</code></td><td>56</td><td>relevé</td><td>fenêtre de la coque : largeur</td></tr><tr class='mes'><td><code>WIN_H</code></td><td>36,5</td><td>relevé</td><td>fenêtre de la coque : hauteur</td></tr><tr class='mes'><td><code>WIN_T</code></td><td>2</td><td>relevé</td><td>fenêtre : marge entre le haut de l'écran d'origine et le haut de la fenêtre</td></tr><tr class='hyp'><td><code>WIN_XC</code></td><td>32</td><td>hypothèse / choix</td><td>fenêtre : axe vertical (supposée centrée en largeur)</td></tr><tr class='mes'><td><code>NAP_XR</code></td><td>46</td><td>relevé</td><td>nappe 7 c. : axe depuis le bord DROIT vu de derrière</td></tr><tr class='mes'><td><code>NAP_Y</code></td><td>40</td><td>relevé</td><td>nappe 7 c. : coude (sortie) depuis le haut</td></tr><tr class='mes'><td><code>NAP_W</code></td><td>8</td><td>relevé</td><td>nappe 7 c. : largeur</td></tr><tr class='mes'><td><code>NAP_N</code></td><td>7</td><td>relevé</td><td>nappe : nombre de contacts</td></tr><tr class='mes'><td><code>NAP_P</code></td><td>1</td><td>relevé</td><td>nappe : pas</td></tr><tr class='hyp'><td><code>NAP_SOLD</code></td><td>3</td><td>hypothèse / choix</td><td>nappe d'origine : longueur de la zone soudée</td></tr><tr class='mes'><td><code>NAP_FREE</code></td><td>18</td><td>relevé</td><td>nappe : longueur à plat entre la connexion (soudure d'origine, bouche de J1) et le coude</td></tr><tr class='mes'><td><code>NAP_L0</code></td><td>180</td><td>relevé</td><td>nappe d'origine : longueur</td></tr><tr class='doc'><td><code>NAP_L</code></td><td>203</td><td>spec Sharp</td><td>nappe neuve : longueur (FFC type A, GCT 10-07-A-0203-C-4-08-4-T)</td></tr><tr class='doc'><td><code>GW</code></td><td>62,8</td><td>spec Sharp</td><td>verre Sharp : largeur (± 0,2)</td></tr><tr class='doc'><td><code>GH</code></td><td>42,82</td><td>spec Sharp</td><td>verre Sharp : hauteur (± 0,2)</td></tr><tr class='doc'><td><code>GT</code></td><td>1,64</td><td>spec Sharp</td><td>verre Sharp : épaisseur 0,23 + 0,7 + 0,6 + 0,11 (polariseur, verre CF, verre TFT, film)</td></tr><tr class='doc'><td><code>AAW</code></td><td>58,8</td><td>spec Sharp</td><td>zone active : largeur (400 × 0,147)</td></tr><tr class='doc'><td><code>AAH</code></td><td>35,28</td><td>spec Sharp</td><td>zone active : hauteur (240 × 0,147)</td></tr><tr class='doc'><td><code>AA_L</code></td><td>2</td><td>spec Sharp</td><td>zone active : marge gauche dans le verre (± 0,15)</td></tr><tr class='doc'><td><code>AA_T</code></td><td>2</td><td>spec Sharp</td><td>zone active : marge haute dans le verre (± 0,15)</td></tr><tr class='doc'><td><code>FPC_XC</code></td><td>31,4</td><td>spec Sharp</td><td>FPC : axe depuis le bord gauche du verre (± 0,15, = centre actif)</td></tr><tr class='doc'><td><code>FPC_W</code></td><td>9,47</td><td>spec Sharp</td><td>FPC : largeur dans la zone de pliage (36,135 − 26,665)</td></tr><tr class='doc'><td><code>FPC_BA</code></td><td>6,06</td><td>spec Sharp</td><td>FPC : longueur de la zone de pliage depuis le verre</td></tr><tr class='doc'><td><code>FPC_TW</code></td><td>5,5</td><td>spec Sharp</td><td>FPC : largeur de la queue (± 0,05)</td></tr><tr class='doc'><td><code>FPC_STIF</code></td><td>4</td><td>spec Sharp</td><td>FPC : raidisseur PI en bout de queue</td></tr><tr class='doc'><td><code>FPC_TT</code></td><td>0,3</td><td>spec Sharp</td><td>FPC : épaisseur de la queue raidie (± 0,03)</td></tr><tr class='fig'><td><code>FPC_L</code></td><td>13,6</td><td>figure 8-1 (à l’échelle)</td><td>FPC : longueur depuis le bord du verre (lue à l'échelle)</td></tr><tr class='fig'><td><code>LEDGE</code></td><td>2</td><td>figure 8-1 (à l’échelle)</td><td>verre Sharp : bas du verre TFT non couvert par le verre CF, où le FPC est collé (STEP gregdavill, freecad/ref)</td></tr><tr class='fig'><td><code>CF_IT</code></td><td>0,3</td><td>figure 8-1 (à l’échelle)</td><td>verre Sharp : retrait du verre CF en haut (STEP gregdavill)</td></tr><tr class='fig'><td><code>CF_IS</code></td><td>0,45</td><td>figure 8-1 (à l’échelle)</td><td>verre Sharp : retrait du verre CF sur chaque côté (STEP gregdavill)</td></tr><tr class='doc'><td><code>FPC_Z</code></td><td>0,88</td><td>spec Sharp</td><td>FPC : sortie sous la face avant (polariseur 0,23 + verre CF 0,7 - ½ FPC : collé sur la face avant du verre TFT)</td></tr><tr class='hyp'><td><code>FPC_T</code></td><td>0,1</td><td>hypothèse / choix</td><td>FPC : épaisseur dans la zone de pliage</td></tr><tr class='doc'><td><code>FPC_BEND_MIN</code></td><td>0,8</td><td>spec Sharp</td><td>pliage FPC : début de zone depuis le bord du verre</td></tr><tr class='doc'><td><code>FPC_BEND_MAX</code></td><td>6</td><td>spec Sharp</td><td>pliage FPC : fin de zone</td></tr><tr class='doc'><td><code>FPC_RMIN</code></td><td>0,45</td><td>spec Sharp</td><td>rayon intérieur mini du pli</td></tr><tr class='hyp'><td><code>J2_INS</code></td><td>3</td><td>hypothèse / choix</td><td>J2 : longueur de queue engagée dans le connecteur</td></tr><tr class='doc'><td><code>J2_W</code></td><td>8</td><td>spec Sharp</td><td>J2 Hirose FH34SRJ-10S-0.5SH(50) (double contact, FPC 0,3) : largeur (boîtier 7,0 + courtyard)</td></tr><tr class='doc'><td><code>J2_D</code></td><td>3,8</td><td>spec Sharp</td><td>J2 : profondeur, actionneur compris</td></tr><tr class='doc'><td><code>J2_H</code></td><td>1</td><td>spec Sharp</td><td>J2 : hauteur</td></tr><tr class='doc'><td><code>J1_W</code></td><td>14,6</td><td>spec Sharp</td><td>J1 Molex 200528-0070 (7 c. 1,0, BackFlip, contacts dessous) : largeur (courtyard KiCad)</td></tr><tr class='doc'><td><code>J1_D</code></td><td>6,6</td><td>spec Sharp</td><td>J1 : profondeur (courtyard KiCad)</td></tr><tr class='doc'><td><code>J1_H</code></td><td>1,9</td><td>spec Sharp</td><td>J1 : hauteur (Molex) — 0,3 de plus que le volume de l'ancien PCB</td></tr><tr class='hyp'><td><code>GY</code></td><td>0,61</td><td>hypothèse / choix</td><td>verre Sharp : haut du verre sous le haut du logement, zone active centrée sur la fenêtre (2 + 36,5/2 − 2 − 35,28/2)</td></tr><tr class='hyp'><td><code>PCB_T</code></td><td>1</td><td>hypothèse / choix</td><td>PCB adaptateur : épaisseur FR4</td></tr><tr class='hyp'><td><code>PCB_CLR</code></td><td>0,1</td><td>hypothèse / choix</td><td>PCB adaptateur : jeu dans le logement, par côté</td></tr><tr class='hyp'><td><code>PCB_R</code></td><td>0,5</td><td>hypothèse / choix</td><td>PCB adaptateur : rayon des angles (angles du logement)</td></tr><tr class='hyp'><td><code>ADH_T</code></td><td>0,058</td><td>hypothèse / choix</td><td>adhésif transfert verre / PCB (type 3M 467MP)</td></tr><tr class='hyp'><td><code>SLOT_M</code></td><td>0,5</td><td>hypothèse / choix</td><td>encoche FPC : jeu par côté</td></tr><tr class='hyp'><td><code>SLOT_GAP</code></td><td>0,4</td><td>hypothèse / choix</td><td>encoche FPC : fond 0,4 sous le bas du verre, ouverte jusqu'au bord bas du PCB</td></tr><tr class='hyp'><td><code>NOTCH_R</code></td><td>0,5</td><td>hypothèse / choix</td><td>encoche FPC : rayon des angles du fond (fraise Ø 1)</td></tr><tr class='hyp'><td><code>JIG_T</code></td><td>1,6</td><td>hypothèse / choix</td><td>gabarit de collage : épaisseur FR4</td></tr><tr class='hyp'><td><code>JIG_CLR</code></td><td>0,1</td><td>hypothèse / choix</td><td>gabarit : jeu autour du verre, par côté</td></tr><tr class='hyp'><td><code>JIG_EXT</code></td><td>5</td><td>hypothèse / choix</td><td>gabarit : dépasse le PCB de 5 en haut (barre solide au-dessus du verre)</td></tr><tr class='hyp'><td><code>FPC_BEND</code></td><td>0,8</td><td>hypothèse / choix</td><td>pli n°1 à 0,8 mm du verre</td></tr><tr class='hyp'><td><code>FPC_R</code></td><td>0,6</td><td>hypothèse / choix</td><td>rayon du pli (fibre neutre)</td></tr><tr class='hyp'><td><code>J1_RB</code></td><td>1</td><td>hypothèse / choix</td><td>nappe 7 c. : rayon du coude</td></tr><tr class='hyp'><td><code>J1_INS</code></td><td>3,5</td><td>hypothèse / choix</td><td>J1 : longueur de nappe engagée dans le connecteur</td></tr><tr class='doc'><td><code>J1_PAD</code></td><td>5,65</td><td>spec Sharp</td><td>J1 : axe des pastilles de signal depuis le bord bouche de l'enveloppe (empreinte KiCad Molex 200528)</td></tr></table></div>
+</main></body></html>

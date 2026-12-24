@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 118" width="1000" height="472"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.sock{fill:#4a4f55;stroke:#111;stroke-width:.2}
+.hdr{fill:#3d4247;stroke:#111;stroke-width:.2}
+.pin{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.mod{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.25}
+.modx{fill:#b9d4ea;fill-opacity:.35;stroke:#2b6a99;stroke-width:.25;stroke-dasharray:1.5 .8}
+.ufl{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.coax{fill:none;stroke:#c27c00;stroke-width:.9;stroke-linecap:round}
+.tie{fill:none;stroke:#7d55c7;stroke-width:.45}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.bare{fill:#fff;stroke:none}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+.pwr{fill:#f7d4b8;stroke:#8a3b0a;stroke-width:.2}
+.ena{fill:#fff0b0;stroke:#8a7000;stroke-width:.2}
+.ser{fill:#cfe0f7;stroke:#1565c0;stroke-width:.2}
+.jmp{fill:#fff;stroke:#6b5200;stroke-width:.25}
+.jpad{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.jopen{fill:#fff;stroke:#6b5200;stroke-width:.2}
+.dot{fill:#111;stroke:none}
+.wsig{fill:none;stroke:#1565c0;stroke-width:.4}
+.wpwr{fill:none;stroke:#c0262d;stroke-width:.55}
+.wgnd{fill:none;stroke:#1b6e2a;stroke-width:.55}
+.nsig{fill:#1565c0}.npwr{fill:#c0262d}.ngnd{fill:#1b6e2a}
+.bx{fill:#fff;stroke:#333;stroke-width:.22}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.tx{font-size:1.2px}
+.cut{fill:none;stroke:#000;stroke-width:.2}
+.modp{fill:none;stroke:#2b6a99;stroke-width:.2;stroke-dasharray:1.5 .8}
+.b{font-weight:bold}.mut{fill:#5b6670}.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333"/></marker><marker id="arS" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#1565c0"/></marker><marker id="arP" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#c0262d"/></marker><marker id="arG" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#1b6e2a"/></marker></defs><rect x="1" y="1" width="248" height="116" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 3 — Hauteurs : ce qui dépasse sous la carte et au-dessus</text>
+<text x="18.00" y="26.00" class="tv">Vue depuis le bord bas (dessus de la carte en haut)</text>
+<line x1="12.000" y1="57.000" x2="153.000" y2="57.000" class="ctr" />
+<text x="66.500" y="59.600" class="ts" text-anchor="middle">plan d'appui des supports, 8,5 sous la carte</text>
+<rect x="63.010" y="40.000" width="5.980" height="2.700" class="cmp" />
+<rect x="63.450" y="40.000" width="5.100" height="1.800" class="cmp" />
+<rect x="67.450" y="40.000" width="5.100" height="1.800" class="cmp" />
+<rect x="84.450" y="40.000" width="3.100" height="2.700" class="cmp" />
+<rect x="89.050" y="40.000" width="3.100" height="2.700" class="cmp" />
+<rect x="137.630" y="40.000" width="3.100" height="2.700" class="cmp" />
+<rect x="133.930" y="40.000" width="2.100" height="1.800" class="cmp" />
+<rect x="42.910" y="40.000" width="8.580" height="2.500" class="cmp" />
+<rect x="91.450" y="40.000" width="5.900" height="1.800" class="cmp" />
+<rect x="31.850" y="40.000" width="8.300" height="2.200" class="cmp" />
+<rect x="73.810" y="40.000" width="8.380" height="6.000" class="cmp" />
+<rect x="32.650" y="40.000" width="5.100" height="1.100" class="cmp" />
+<rect x="94.030" y="40.000" width="5.100" height="1.100" class="cmp" />
+<rect x="31.800" y="40.000" width="5.100" height="1.100" class="cmp" />
+<rect x="58.550" y="40.000" width="2.100" height="1.100" class="cmp" />
+<rect x="49.850" y="40.000" width="5.100" height="1.100" class="cmp" />
+<rect x="84.250" y="40.000" width="5.100" height="1.100" class="cmp" />
+<rect x="62.310" y="40.000" width="7.380" height="2.000" class="cmp" />
+<rect x="24.460" y="40.000" width="5.080" height="17.000" class="sock" />
+<rect x="26.360" y="34.000" width="1.280" height="2.800" class="pin" />
+<rect x="140.460" y="40.000" width="5.080" height="17.000" class="sock" />
+<rect x="142.360" y="34.000" width="1.280" height="2.800" class="pin" />
+<rect x="110.820" y="40.000" width="20.320" height="5.080" class="hdr" />
+<rect x="127.960" y="34.000" width="1.280" height="2.800" class="pin" />
+<rect x="127.960" y="47.080" width="1.280" height="4.000" class="pin" />
+<rect x="122.880" y="34.000" width="1.280" height="2.800" class="pin" />
+<rect x="122.880" y="47.080" width="1.280" height="4.000" class="pin" />
+<rect x="117.800" y="34.000" width="1.280" height="2.800" class="pin" />
+<rect x="117.800" y="47.080" width="1.280" height="4.000" class="pin" />
+<rect x="112.720" y="34.000" width="1.280" height="2.800" class="pin" />
+<rect x="112.720" y="47.080" width="1.280" height="4.000" class="pin" />
+<rect x="109.980" y="45.080" width="22.000" height="2.000" class="mod" />
+<rect x="110.380" y="47.080" width="5.200" height="5.000" class="ufl" />
+<rect x="18.000" y="36.800" width="129.000" height="3.200" class="pcb" />
+<rect x="71.900" y="36.800" width="6.400" height="3.200" class="bare" />
+<line x1="71.900" y1="36.800" x2="71.900" y2="40.000" class="th" />
+<line x1="78.300" y1="36.800" x2="78.300" y2="40.000" class="th" />
+<rect x="86.700" y="36.800" width="6.400" height="3.200" class="bare" />
+<line x1="86.700" y1="36.800" x2="86.700" y2="40.000" class="th" />
+<line x1="93.100" y1="36.800" x2="93.100" y2="40.000" class="th" />
+<text x="27.000" y="59.600" class="ts b" text-anchor="middle">J1</text>
+<text x="143.000" y="59.600" class="ts b" text-anchor="middle">J2</text>
+<text x="78.000" y="48.200" class="ts b" text-anchor="middle">L1 : 3</text>
+<text x="46.000" y="45.200" class="ts" text-anchor="middle">autres CMS : 1,5 au plus</text>
+<text x="82.500" y="35.600" class="ts" text-anchor="middle">trous du collier</text>
+<text x="54.000" y="35.600" class="ts" text-anchor="middle">dessus nu, carte de 1,6</text>
+<text x="102.780" y="43.400" class="ts" text-anchor="end">barrette 2,54</text>
+<text x="102.780" y="47.280" class="ts" text-anchor="end">module</text>
+<text x="112.980" y="54.280" class="ts" text-anchor="middle">UFL</text>
+<line x1="23.860" y1="40.000" x2="10.000" y2="40.000" class="dl"/>
+<line x1="23.860" y1="57.000" x2="10.000" y2="57.000" class="dl"/>
+<line x1="11.000" y1="40.000" x2="11.000" y2="57.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="10.300" y="48.500" class="t" text-anchor="middle" transform="rotate(-90 10.300 48.500)">8,5</text>
+<line x1="109.380" y1="40.000" x2="105.780" y2="40.000" class="dl"/>
+<line x1="109.380" y1="52.080" x2="105.780" y2="52.080" class="dl"/>
+<line x1="106.780" y1="40.000" x2="106.780" y2="52.080" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="106.080" y="46.040" class="t hyp" text-anchor="middle" transform="rotate(-90 106.080 46.040)">≈ 6</text>
+<line x1="144.240" y1="34.000" x2="157.000" y2="34.000" class="dl"/>
+<line x1="144.240" y1="36.800" x2="157.000" y2="36.800" class="dl"/>
+<line x1="156.000" y1="31.000" x2="156.000" y2="34.000" class="dl" marker-end="url(#ar)"/><line x1="156.000" y1="39.800" x2="156.000" y2="36.800" class="dl" marker-end="url(#ar)"/>
+<text x="155.300" y="30.500" class="t" text-anchor="end">1,4</text>
+<text x="18.00" y="79.00" class="tv">Vue de côté, J1 et J2 retirés : module, collier et sortie du câble</text>
+<rect x="23.460" y="91.000" width="5.080" height="5.080" class="hdr" />
+<rect x="25.360" y="85.000" width="1.280" height="2.800" class="pin" />
+<rect x="25.360" y="98.080" width="1.280" height="4.000" class="pin" />
+<rect x="30.600" y="94.080" width="24.600" height="2.000" class="ghost" />
+<rect x="30.600" y="98.080" width="19.000" height="2.400" class="ghost" />
+<rect x="24.200" y="96.080" width="34.000" height="2.000" class="mod" />
+<rect x="51.400" y="98.080" width="5.200" height="5.000" class="ufl" />
+<line x1="52.800" y1="92.330" x2="73.000" y2="92.330" class="coax" style="stroke-width:2.26"/>
+<rect x="18.000" y="87.800" width="47.000" height="3.200" class="pcb" />
+<line x1="54.000" y1="87.800" x2="54.000" y2="91.000" class="hid" />
+<line x1="60.400" y1="87.800" x2="60.400" y2="91.000" class="hid" />
+<rect x="54.700" y="86.800" width="5.000" height="7.460" class="tie" rx="1"/>
+<text x="26.000" y="84.000" class="ts" text-anchor="middle">barrette J3</text>
+<text x="38.000" y="93.100" class="ts" text-anchor="middle">ESP8285, contre la carte</text>
+<text x="39.700" y="102.880" class="ts" text-anchor="middle">SX1281, ampli</text>
+<text x="54.000" y="105.280" class="ts" text-anchor="middle">UFL</text>
+<text x="57.200" y="85.800" class="ts" text-anchor="middle">collier</text>
+<text x="74.200" y="92.930" class="ts" text-anchor="start">antenne</text>
+<text x="18.000" y="86.600" class="ts mut" text-anchor="start">bord haut</text>
+<text x="66.600" y="86.600" class="ts mut" text-anchor="start">bord bas</text>
+<line x1="17.400" y1="91.000" x2="10.000" y2="91.000" class="dl"/>
+<line x1="23.600" y1="103.080" x2="10.000" y2="103.080" class="dl"/>
+<line x1="11.000" y1="91.000" x2="11.000" y2="103.080" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="10.300" y="97.040" class="t hyp" text-anchor="middle" transform="rotate(-90 10.300 97.040)">≈ 6</text>
+<line x1="18.000" y1="91.600" x2="18.000" y2="110.400" class="dl"/>
+<line x1="24.200" y1="98.680" x2="24.200" y2="110.400" class="dl"/>
+<line x1="18.000" y1="109.400" x2="24.200" y2="109.400" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="21.100" y="108.700" class="t" text-anchor="middle">3,1</text>
+<line x1="24.200" y1="98.680" x2="24.200" y2="110.400" class="dl"/>
+<line x1="58.200" y1="98.680" x2="58.200" y2="110.400" class="dl"/>
+<line x1="24.200" y1="109.400" x2="58.200" y2="109.400" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="41.200" y="108.700" class="t" text-anchor="middle">17</text>
+<line x1="58.200" y1="98.680" x2="58.200" y2="110.400" class="dl"/>
+<line x1="65.000" y1="91.600" x2="65.000" y2="110.400" class="dl"/>
+<line x1="58.200" y1="109.400" x2="65.000" y2="109.400" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="61.600" y="108.700" class="t" text-anchor="middle">3,4</text>
+<line x1="57.200" y1="94.860" x2="57.200" y2="106.000" class="dl"/>
+<line x1="65.000" y1="91.600" x2="65.000" y2="106.000" class="dl"/>
+<line x1="57.200" y1="105.000" x2="65.000" y2="105.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="61.100" y="104.300" class="t" text-anchor="middle">3,9</text>
+<text x="164.00" y="28.00" class="ts">Sous la carte, du plus haut au plus bas :</text>
+<text x="165.00" y="30.55" class="ts">supports J1 et J2 (2,54 standard) : 8,5</text>
+<text x="165.00" y="33.10" class="ts hyp">module sur sa barrette : ≈ 6</text>
+<text x="166.00" y="35.65" class="ts hyp">barrette 2,54 + carte du module ≈ 1</text>
+<text x="166.00" y="38.20" class="ts hyp">+ prise UFL et fiche du cordon ≈ 2,5</text>
+<text x="165.00" y="40.75" class="ts">inductance L1 : 3</text>
+<text x="165.00" y="43.30" class="ts">autres composants CMS : 1,5 au plus</text>
+<text x="164.00" y="45.85" class="ts"></text>
+<text x="164.00" y="48.40" class="ts">Rien ne descend plus bas que les supports :</text>
+<text x="164.00" y="50.95" class="ts hyp">le module s'arrête ≈ 2,5 avant leur plan d'appui.</text>
+<text x="164.00" y="53.50" class="ts"></text>
+<text x="164.00" y="56.05" class="ts">Au-dessus : queues de soudure de J1, J2 et J3,</text>
+<text x="164.00" y="58.60" class="ts">1,4 si on ne les recoupe pas.</text>
+<text x="164.00" y="61.15" class="ts"></text>
+<text x="164.00" y="63.70" class="ts">Barrette du module (queues 3 et 6,1) :</text>
+<text x="164.00" y="66.25" class="ts">queue courte dans le module, queue longue à</text>
+<text x="164.00" y="68.80" class="ts">travers la carte, recoupée au-dessus. Montée</text>
+<text x="164.00" y="71.35" class="ts">dans l'autre sens, 5,1 de broche dépasse sous le</text>
+<text x="164.00" y="73.90" class="ts">module, plus bas que les supports.</text>
+<text x="164.00" y="81.00" class="ts hyp">Place libre dans la baie non relevée : la</text>
+<text x="164.00" y="83.55" class="ts hyp">comparer à ces hauteurs, ou à celles du</text>
+<text x="164.00" y="86.10" class="ts hyp">module d'origine avec ses connecteurs.</text>
+<text x="164.00" y="88.65" class="ts"></text>
+<text x="164.00" y="91.20" class="ts">Le câble part de la prise UFL vers la gauche,</text>
+<text x="164.00" y="93.75" class="ts">remonte contre la carte, passe sous le collier</text>
+<text x="164.00" y="96.30" class="ts">et sort par le bord bas (planche 2). La tête</text>
+<text x="164.00" y="98.85" class="ts">du collier se place dessus ou dessous.</text>
+<rect x="118" y="84.0" width="4" height="2.4" class="sock"/><text x="123.5" y="86.0" class="ts">supports J1, J2</text>
+<rect x="118" y="87.4" width="4" height="2.4" class="hdr"/><text x="123.5" y="89.4" class="ts">barrette du module</text>
+<rect x="118" y="90.8" width="4" height="2.4" class="mod"/><text x="123.5" y="92.8" class="ts">carte du module</text>
+<rect x="118" y="94.2" width="4" height="2.4" class="ufl"/><text x="123.5" y="96.2" class="ts">prise UFL, câble</text>
+<rect x="118" y="97.6" width="4" height="2.4" class="cmp"/><text x="123.5" y="99.6" class="ts">composants CMS</text>
+<rect x="118" y="101.0" width="4" height="2.4" class="pin"/><text x="123.5" y="103.0" class="ts">queues de soudure</text></svg>

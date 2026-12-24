@@ -1,0 +1,393 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Brochage MSP430 Royal evo 7</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Mise en page : le boîtier LQFP-64 au centre, vu de dessus comme sur la carte ; familles en pastilles
+   cliquables au-dessus ; le détail d'une broche s'affiche sur le boîtier lui-même. */
+:root {
+	--bg: #f1f4f0; --fg: #17201b; --muted: #5d6a62; --line: #c3ccc5; --chip-bg: #e4e9e3;
+	--body: #2a2d30; --body-edge: #121416; --bevel: #3e4347; --mark: #a3aab0;
+	--on-body: #eef1f3; --on-body-muted: #a8b0b6; --on-body-warn: #ffb4ab;
+	--lead-a: #dfe3e6; --lead-b: #a3abb2; --lead-edge: #6a727a; --silver: #c8cdd1;
+	--g-pwr: #cc3838; --g-gnd: #4b5259; --g-ana: #218a55; --g-mux: #0c8794; --g-lcd: #2a64d4;
+	--g-hf: #cf6a0b; --g-din: #8046cc; --g-enc: #ba3a86; --g-jtag: #957000; --g-clk: #55678a; --g-sys: #875433;
+	--on-pill: #ffffff; --warn: #b3261e; --pcb: #15191d; --w-gnd: #7d8790;
+	--font-display: 'Space Grotesk', system-ui, sans-serif;
+	--font-body: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--font-mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) {
+		--bg: #0e1411; --fg: #e6ece7; --muted: #94a199; --line: #2b3731; --chip-bg: #18211c;
+		--body: #24272a; --body-edge: #5a6167; --bevel: #383d41; --mark: #9aa1a7;
+		--lead-edge: #474e54; --silver: #b4babf;
+		--g-gnd: #6f7882; --g-jtag: #a88108; --warn: #ff8a80;
+		color-scheme: dark;
+	}
+}
+:root[data-theme="dark"] {
+	--bg: #0e1411; --fg: #e6ece7; --muted: #94a199; --line: #2b3731; --chip-bg: #18211c;
+	--body: #24272a; --body-edge: #5a6167; --bevel: #383d41; --mark: #9aa1a7;
+	--lead-edge: #474e54; --silver: #b4babf;
+	--g-gnd: #6f7882; --g-jtag: #a88108; --warn: #ff8a80;
+	color-scheme: dark;
+}
+
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); }
+.page {
+	max-width: 1080px; margin: 0 auto; padding-block: 20px 28px;
+	padding-left: max(16px, env(safe-area-inset-left, 0px));
+	padding-right: max(16px, env(safe-area-inset-right, 0px));
+	display: flex; flex-direction: column; gap: 14px;
+}
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+h1 { margin: 0; font: 600 26px/1.1 var(--font-display); letter-spacing: -0.01em; }
+.sub { font: 400 13px var(--font-mono); color: var(--muted); }
+.view { margin: 0; font-size: 13px; color: var(--muted); }
+.view code { font: 500 12.5px var(--font-mono); color: var(--fg); }
+
+.legend { display: flex; flex-wrap: wrap; gap: 6px; }
+.legend button {
+	display: inline-flex; align-items: center; gap: 7px; padding: 5px 10px 5px 7px;
+	font: 500 12.5px var(--font-body); color: var(--fg); background: var(--chip-bg);
+	border: 1px solid var(--line); border-radius: 999px; cursor: pointer;
+}
+.legend button:hover { border-color: var(--muted); }
+.legend button:focus-visible, .pin:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.legend button[aria-pressed="true"] { border-color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg); }
+.legend i { width: 12px; height: 12px; border-radius: 3px; background: var(--c); flex: none; }
+.legend i.free { background: none; border: 1.5px solid var(--muted); }
+.legend .note { display: inline-flex; align-items: center; gap: 6px; padding: 5px 4px; font-size: 12.5px; color: var(--muted); }
+.legend .note b { color: var(--warn); font: 600 13px var(--font-mono); }
+
+.scroll { overflow-x: auto; }
+svg { display: block; width: 100%; min-width: 760px; height: auto; }
+
+.pin { cursor: pointer; outline-offset: 3px; }
+.lead { fill: var(--lead-b); stroke: var(--lead-edge); stroke-width: 0.8; }
+.foot { fill: var(--lead-a); }
+.pill { fill: var(--c); stroke: transparent; stroke-width: 2; }
+.pill.free { fill: none; stroke: var(--line); stroke-width: 1.4; }
+.num { font: 600 9.5px var(--font-mono); fill: var(--on-pill); text-anchor: middle; dominant-baseline: central; }
+.num.free { fill: var(--muted); }
+.fn { font: 600 13px var(--font-body); fill: var(--fg); }
+.port { font: 400 10.5px var(--font-mono); fill: var(--muted); }
+.hyp { font: 600 12px var(--font-mono); fill: var(--warn); }
+.pin.sel .pill { stroke: var(--fg); }
+.pin.sel .fn, .pin.sel .port { fill: var(--fg); font-weight: 600; }
+svg.filtered .pin { opacity: 0.16; }
+svg.filtered .pin.on { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) { .pin, #marking { transition: opacity 0.15s; } }
+
+.body { fill: var(--body); stroke: var(--body-edge); stroke-width: 1.5; }
+.bevel { fill: none; stroke: var(--bevel); stroke-width: 1.5; }
+.dimple { fill: var(--body-edge); opacity: 0.55; }
+.dimple-rim { fill: none; stroke: var(--bevel); stroke-width: 1.5; }
+.pin1 { fill: var(--mark); opacity: 0.7; }
+.silver { fill: var(--silver); stroke: var(--lead-edge); stroke-width: 1; }
+#marking { font: 600 38px var(--font-mono); letter-spacing: 3px; fill: var(--mark); text-anchor: middle; opacity: 0.7; }
+#marking.dim { opacity: 0.1; }
+.detail { height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 8px; color: var(--on-body); font-family: var(--font-body); }
+.detail .n { font: 600 54px/1 var(--font-display); }
+.detail .p { font: 400 15px var(--font-mono); color: var(--on-body-muted); }
+.detail .t { font: 500 17px/1.35 var(--font-body); text-wrap: balance; }
+.detail .g { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: var(--on-body-muted); }
+.detail .g i { width: 11px; height: 11px; border-radius: 3px; background: var(--c); }
+.detail .w { font-size: 13px; color: var(--on-body-warn); }
+
+h2 { margin: 10px 0 0; font: 600 19px/1.2 var(--font-display); }
+.wire { fill: none; stroke: var(--c); stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round; }
+.pcb { fill: var(--pcb); stroke: var(--body-edge); stroke-width: 1.5; }
+.shroud { fill: var(--body); stroke: var(--bevel); stroke-width: 1.5; }
+.usb { fill: var(--silver); stroke: var(--lead-edge); stroke-width: 1; }
+.hpin { fill: var(--c); stroke: transparent; }
+.hpin.off { fill: none; stroke: var(--on-body-muted); stroke-width: 1.3; stroke-dasharray: 3 3; }
+.hnum { font: 600 12px var(--font-mono); fill: var(--on-pill); text-anchor: middle; dominant-baseline: central; }
+.hnum.off { fill: var(--on-body-muted); }
+.hname { font: 600 12.5px var(--font-body); fill: var(--on-body); text-anchor: middle; }
+.hname.off { font-weight: 400; fill: var(--on-body-muted); }
+.silk { font: 500 13px var(--font-mono); fill: var(--on-body-muted); letter-spacing: 0.04em; }
+.mark1 { fill: var(--on-body); }
+.notch { fill: var(--pcb); stroke: var(--bevel); stroke-width: 1.5; }
+</style>
+
+<div class="page">
+	<header>
+		<h1>MSP430F149</h1>
+		<span class="sub">Royal evo 7 · carte 4040370 · LQFP-64, pas 0,5 mm · relevés du 21/11/2026</span>
+	</header>
+	<p class="view">Vue de dessus, orientée comme la carte : broche 1 au coin du point argenté, quartz du côté des broches 52 et 53.</p>
+	<div class="legend" id="legend"></div>
+	<div class="scroll">
+		<svg id="chip" viewBox="0 0 1010 910" role="group" aria-label="Brochage du MSP430F149"></svg>
+	</div>
+	<h2>Branchement de la Black Magic Probe V2.1</h2>
+	<p class="view">Embase mâle de la sonde vue de face (côté où entre la nappe), détrompeur en bas : la broche 1 est en bas à gauche. Elle reste libre : lancer l'outil avec <code>--tpwr</code>. Sur la radio, les signaux se prennent sur les pastilles de test au-dessus du microcontrôleur.</p>
+	<div class="scroll">
+		<svg id="wiring" viewBox="0 0 1010 440" role="img" aria-label="TMS broche 56 vers broche 2 de la sonde, TCK 57 vers 4, TDO 54 vers 6, TDI 55 vers 8, masse 63 vers 3"></svg>
+	</div>
+</div>
+
+<script>
+const GROUPS = {
+	pwr: 'Alimentation 3,3 V', gnd: 'Masse', ana: 'Manches, curseurs', mux: 'Interrupteurs, clavier',
+	lcd: 'Écran', hf: 'Module HF', din: 'Prise multifonction', enc: 'Digi-adjusteurs',
+	jtag: 'JTAG', clk: 'Quartz 8 MHz', sys: 'Énergie, buzzer, LED', free: 'Libre'
+};
+/* [broche, nom constructeur, étiquette, famille, détail, rôle supposé] */
+const PINS = [
+	[1, 'DVCC', '+3,3 V', 'pwr', 'Alimentation numérique, présente en permanence'],
+	[2, 'P6.3/A3', 'Manche V2', 'ana', 'Manche, axe vertical n° 2'],
+	[3, 'P6.4/A4', 'Curseur 2', 'ana', 'Curseur n° 2'],
+	[4, 'P6.5/A5', 'Curseur 1', 'ana', 'Curseur n° 1'],
+	[5, 'P6.6/A6', 'Sortie mux', 'mux', 'Sortie du multiplexeur 8 voies : interrupteurs, touches, clavier, tension batterie'],
+	[6, 'P6.7/A7', 'I batterie', 'sys', 'Courant de la batterie : pont entre le rail 3,2 V et le moins batterie, 0,247 V au repos. Shunt à confirmer', 1],
+	[7, 'VREF+', 'Réf. 1,5 V', 'ana', 'Référence interne du convertisseur'],
+	[8, 'XIN', '', 'free', 'Non utilisée'],
+	[9, 'XOUT', '', 'free', 'Non utilisée'],
+	[10, 'VeREF+', '', 'free', 'Non utilisée'],
+	[11, 'VeREF−', '', 'free', 'Référence basse du convertisseur ; aucune piste visible sur la carte'],
+	[12, 'P1.0', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[13, 'P1.1', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[14, 'P1.2', 'Touches manche', 'mux', 'Bornier vert « Kn-Tasten » : touches de manche en option, libre sur cette radio'],
+	[15, 'P1.3/TA2', 'PPM écolage', 'din', 'Entrée de la prise, à travers un transistor PNP (BC807) : PPM de l\'émetteur élève'],
+	[16, 'P1.4', 'Inter M/A', 'sys', 'Interrupteur marche/arrêt : haut = marche, réveille le processeur'],
+	[17, 'P1.5', 'Veille', 'sys', 'Bas en marche, haut en veille : coupe sans doute une alimentation', 1],
+	[18, 'P1.6/TA1', 'PPM sortie', 'din', 'Sortie PPM vers la prise : élève, simulateur'],
+	[19, 'P1.7', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[20, 'P2.0', 'HF marche', 'hf', 'Active le module HF ; relue pour détecter sa présence'],
+	[21, 'P2.1', 'Rail périph.', 'sys', 'Bas en marche : commande probable du rail 3,2 V de l\'écran et du clavier', 1],
+	[22, 'P2.2', 'LED', 'sys', 'LED d\'état'],
+	[23, 'P2.3/TA1', 'PPM → HF', 'hf', 'PPM vers le module HF'],
+	[24, 'P2.4', 'Digi 2 · B', 'enc', 'Digi-adjusteur n° 2, voie B'],
+	[25, 'P2.5', 'Digi 2 · A', 'enc', 'Digi-adjusteur n° 2, voie A'],
+	[26, 'P2.6', 'Digi 1 · B', 'enc', 'Digi-adjusteur n° 1, voie B'],
+	[27, 'P2.7', 'Digi 1 · A', 'enc', 'Digi-adjusteur n° 1, voie A'],
+	[28, 'P3.0', 'LCD A0', 'lcd', 'Écran : 0 = commande, 1 = donnée'],
+	[29, 'P3.1/SIMO0', 'LCD données', 'lcd', 'Écran : données SPI'],
+	[30, 'P3.2', 'LCD sélection', 'lcd', 'Écran : haut pendant chaque envoi'],
+	[31, 'P3.3/UCLK0', 'LCD horloge', 'lcd', 'Écran : horloge SPI, 500 kHz'],
+	[32, 'P3.4/UTXD0', 'Série sortie', 'din', 'Sortie vers la prise, à travers deux transistors : trame série des voies, 38 400 bauds'],
+	[33, 'P3.5/URXD0', 'Détection PC', 'din', 'Lue au réveil : haut = PC branché'],
+	[34, 'P3.6/UTXD1', 'HF émission', 'hf', 'Série vers le module HF : trames CRSF'],
+	[35, 'P3.7/URXD1', 'HF réception', 'hf', 'Série depuis le module HF : télémétrie'],
+	[36, 'P4.0', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[37, 'P4.1', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[38, 'P4.2/TB2', 'Buzzer', 'sys', 'Signal carré du buzzer'],
+	[39, 'P4.3', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[40, 'P4.4', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[41, 'P4.5', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[42, 'P4.6', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[43, 'P4.7', 'LCD reset', 'lcd', 'Haut avant l\'initialisation de l\'écran : reset ou alimentation', 1],
+	[44, 'P5.0', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[45, 'P5.1', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[46, 'P5.2', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[47, 'P5.3', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[48, 'P5.4', '', 'free', 'Sortie à 0, jamais utilisée'],
+	[49, 'P5.5', 'Mux A', 'mux', 'Adresse du multiplexeur, bit 0'],
+	[50, 'P5.6', 'Mux B', 'mux', 'Adresse du multiplexeur, bit 1'],
+	[51, 'P5.7', 'Mux C', 'mux', 'Adresse du multiplexeur, bit 2'],
+	[52, 'XT2OUT', 'Quartz', 'clk', 'Quartz 8 MHz'],
+	[53, 'XT2IN', 'Quartz', 'clk', 'Quartz 8 MHz'],
+	[54, 'TDO/TDI', 'TDO', 'jtag', 'JTAG : données vers la sonde. Broche 6 de la sonde'],
+	[55, 'TDI/TCLK', 'TDI', 'jtag', 'JTAG : données depuis la sonde, horloge de programmation. Broche 8 de la sonde'],
+	[56, 'TMS', 'TMS', 'jtag', 'JTAG : sélection de mode. Broche 2 de la sonde'],
+	[57, 'TCK', 'TCK', 'jtag', 'JTAG : horloge. Broche 4 de la sonde'],
+	[58, 'RST/NMI', 'RST', 'jtag', 'Reset. Non relié à la sonde'],
+	[59, 'P6.0/A0', 'Manche H2', 'ana', 'Manche, axe horizontal n° 2'],
+	[60, 'P6.1/A1', 'Manche V1', 'ana', 'Manche, axe vertical n° 1'],
+	[61, 'P6.2/A2', 'Manche H1', 'ana', 'Manche, axe horizontal n° 1'],
+	[62, 'AVSS', 'Masse', 'gnd', 'Masse analogique'],
+	[63, 'DVSS', 'Masse', 'gnd', 'Masse numérique. Broche 3 de la sonde'],
+	[64, 'AVCC', '+3,3 V', 'pwr', 'Alimentation analogique']
+];
+
+/* Géométrie réelle : corps 10 × 10 mm, 16 broches par côté au pas de 0,5 mm, pattes de 1 mm ; 46 unités par mm */
+const CX = 505, CY = 455, HALF = 230, LEAD = 46, PITCH = 23, LEAD_W = 10;
+const PILL = 28, PILL_H = 17, GAP = 4;
+const NS = 'http://www.w3.org/2000/svg';
+const svg = document.getElementById('chip');
+
+function el(name, attrs, parent, text) {
+	const node = document.createElementNS(NS, name);
+	for (const key in attrs) node.setAttribute(key, attrs[key]);
+	if (text !== undefined) node.textContent = text;
+	(parent || svg).appendChild(node);
+	return node;
+}
+
+/* Corps du boîtier */
+el('rect', { class: 'body', x: CX - HALF, y: CY - HALF, width: 2 * HALF, height: 2 * HALF, rx: 9 });
+el('rect', { class: 'bevel', x: CX - HALF + 13, y: CY - HALF + 13, width: 2 * HALF - 26, height: 2 * HALF - 26, rx: 5 });
+for (const [dx, dy] of [[1, -1], [-1, 1]]) {
+	el('circle', { class: 'dimple', cx: CX + dx * 172, cy: CY + dy * 172, r: 24 });
+	el('circle', { class: 'dimple-rim', cx: CX + dx * 172, cy: CY + dy * 172, r: 24 });
+}
+el('circle', { class: 'pin1', cx: CX - 190, cy: CY - 190, r: 8 });
+el('circle', { class: 'silver', cx: CX - HALF - 34, cy: CY - HALF - 34, r: 11 });
+const marking = el('text', { id: 'marking', transform: `translate(${CX + 150},${CY + 10}) rotate(90)` }, svg, 'M430F149');
+const foreign = el('foreignObject', { x: CX - 180, y: CY - 150, width: 295, height: 300 });
+const detail = document.createElement('div');
+detail.className = 'detail';
+detail.setAttribute('aria-live', 'polite');
+foreign.appendChild(detail);
+
+/* Broches : 1–16 à gauche de haut en bas, 17–32 en bas, 33–48 à droite de bas en haut, 49–64 en haut de droite à gauche */
+const pinNodes = [];
+for (const [number, port, label, group, text, guessed] of PINS) {
+	const side = Math.floor((number - 1) / 16);
+	const offset = (((number - 1) % 16) - 7.5) * PITCH;
+	const free = group === 'free';
+	const pin = el('g', { class: 'pin', tabindex: 0, role: 'button', 'data-group': group,
+		'aria-label': `Broche ${number}, ${port}${label ? ', ' + label : ''}`, style: `--c: var(--g-${group})` });
+	const vertical = side === 1 || side === 3;
+	const sign = side === 0 || side === 3 ? -1 : 1; /* vers l'extérieur : gauche et haut négatifs */
+	const along = side === 0 ? CY + offset : side === 1 ? CX + offset : side === 2 ? CY - offset : CX - offset;
+	const edge = (vertical ? CY : CX) + sign * HALF;
+	const leadStart = Math.min(edge, edge + sign * LEAD);
+	const footStart = Math.min(edge + sign * 22, edge + sign * LEAD);
+	const pillNear = edge + sign * (LEAD + GAP);
+	const pillLength = vertical ? 24 : PILL;
+	const pillStart = Math.min(pillNear, pillNear + sign * pillLength);
+	const rect = (cls, start, length, width) => el('rect', vertical
+		? { class: cls, x: along - width / 2, y: start, width: width, height: length, rx: 2 }
+		: { class: cls, x: start, y: along - width / 2, width: length, height: width, rx: 2 }, pin);
+	rect('lead', leadStart, LEAD, LEAD_W);
+	rect('foot', footStart + 1, LEAD - 22 - 2, LEAD_W - 2);
+	rect('pill' + (free ? ' free' : ''), pillStart, pillLength, PILL_H).setAttribute('rx', 4);
+	const numberCenter = pillStart + pillLength / 2;
+	el('text', vertical ? { class: 'num' + (free ? ' free' : ''), x: along, y: numberCenter }
+		: { class: 'num' + (free ? ' free' : ''), x: numberCenter, y: along }, pin, number);
+
+	const labelAt = pillNear + sign * (pillLength + 8);
+	const anchor = (side === 2 || side === 3) ? 'start' : 'end';
+	const textNode = el('text', vertical
+		? { transform: `translate(${along + (side === 3 ? 5 : 3)},${labelAt + (side === 1 ? 6 : 0)}) rotate(-45)`, 'text-anchor': anchor }
+		: { x: labelAt, y: along, 'text-anchor': anchor, 'dominant-baseline': 'central' }, pin);
+	const parts = [];
+	if (label) parts.push(['fn', label]);
+	if (guessed) parts.push(['hyp', ' ?']);
+	parts.push(['port', (label ? '  ' : '') + port]);
+	if (anchor === 'end') {
+		/* le nom du constructeur d'abord, la fonction au plus près de la broche */
+		parts.reverse();
+		if (guessed) { const mark = parts.splice(parts.findIndex(p => p[0] === 'hyp'), 1)[0]; parts.push(mark); }
+		parts[0][1] = port + (label ? '  ' : '');
+	}
+	for (const [cls, content] of parts) {
+		const span = el('tspan', { class: cls }, textNode, content);
+		span.setAttribute('xml:space', 'preserve');
+	}
+
+	const show = () => select(pin, number, port, group, text, guessed);
+	pin.addEventListener('pointerenter', show);
+	pin.addEventListener('focus', show);
+	pin.addEventListener('click', show);
+	pinNodes.push(pin);
+}
+
+function select(pin, number, port, group, text, guessed) {
+	for (const node of pinNodes) node.classList.toggle('sel', node === pin);
+	marking.classList.add('dim');
+	detail.replaceChildren();
+	const add = (cls, content) => { const d = document.createElement('div'); d.className = cls; d.textContent = content; detail.appendChild(d); return d; };
+	add('n', number);
+	add('p', port);
+	add('t', text);
+	const family = add('g', GROUPS[group]);
+	if (group !== 'free') {
+		const swatch = document.createElement('i');
+		swatch.style.setProperty('--c', `var(--g-${group})`);
+		family.prepend(swatch);
+	}
+	if (guessed) add('w', 'Rôle déduit du firmware, à vérifier sur la carte');
+}
+
+/* Câblage de la sonde : bord supérieur du boîtier en bas (mêmes positions que ci-dessus), connecteur de la sonde en haut */
+(function drawWiring() {
+	const w = document.getElementById('wiring');
+	const add = (name, attrs, text) => el(name, attrs, w, text);
+	const pinX = number => CX - ((number - 49) - 7.5) * PITCH;
+	const BODY_TOP = 360, PILL_TOP = 286;
+	const COLS = [345, 415, 485, 555, 625], ROW_EVEN = 78, ROW_ODD = 148, PAD = 30;
+	/* [broche MSP430, broche de la sonde, couleur, niveau du trajet horizontal] */
+	const LINKS = [[56, 2, 'din', 240], [57, 4, 'lcd', 258], [54, 6, 'ana', 258], [55, 8, 'hf', 240], [63, 3, 'gnd', 222]];
+	const NAMES = { 1: 'VTref', 2: 'TMS', 3: 'GND', 4: 'TCK', 5: 'GND', 6: 'TDO', 7: '–', 8: 'TDI', 9: 'GND', 10: 'RST' };
+	const wired = {};
+	for (const [chipPin, probePin, color] of LINKS) wired[probePin] = color;
+
+	/* Sonde */
+	add('rect', { class: 'pcb', x: 285, y: 22, width: 520, height: 196, rx: 10 });
+	add('rect', { class: 'usb', x: 805, y: 78, width: 34, height: 58, rx: 4 });
+	add('rect', { class: 'shroud', x: 312, y: 46, width: 346, height: 134, rx: 6 });
+	add('text', { class: 'silk', x: 672, y: 84 }, 'BLACK MAGIC');
+	add('text', { class: 'silk', x: 672, y: 104 }, 'PROBE V2.1');
+	add('text', { class: 'silk', x: 672, y: 140 }, 'JTAG vu de face');
+	add('text', { class: 'silk', x: 672, y: 160 }, 'détrompeur');
+	add('text', { class: 'silk', x: 672, y: 180 }, 'en bas');
+	add('rect', { class: 'notch', x: 458, y: 172, width: 54, height: 12 });
+	add('path', { class: 'mark1', d: `M ${COLS[0] - 27} ${ROW_ODD - 7} l 9 7 l -9 7 z` });
+
+	/* Fils, tracés avant les broches */
+	for (const [chipPin, probePin, color, level] of LINKS) {
+		const from = pinX(chipPin), column = COLS[Math.floor((probePin - 1) / 2)];
+		/* rangée paire (du fond) : le fil passe entre deux broches de la rangée impaire */
+		const points = probePin % 2 === 0
+			? [[from, PILL_TOP], [from, level], [column + 35, level], [column + 35, ROW_EVEN], [column + PAD / 2, ROW_EVEN]]
+			: [[from, PILL_TOP], [from, level], [column, level], [column, ROW_ODD + PAD / 2]];
+		add('polyline', { class: 'wire', points: points.map(p => p.join(',')).join(' '), style: `--c: var(${color === 'gnd' ? '--w-gnd' : '--g-' + color})` });
+	}
+
+	/* Embase mâle vue de face, détrompeur en bas : rangée impaire en bas (1 à gauche), rangée paire en haut */
+	for (let number = 1; number <= 10; ++number) {
+		const x = COLS[Math.floor((number - 1) / 2)], y = number % 2 ? ROW_ODD : ROW_EVEN;
+		const color = wired[number], off = color ? '' : ' off';
+		add('rect', { class: 'hpin' + off, x: x - PAD / 2, y: y - PAD / 2, width: PAD, height: PAD, rx: 5,
+			style: color ? `--c: var(--g-${color})` : '' });
+		add('text', { class: 'hnum' + off, x: x, y: y }, number);
+		add('text', { class: 'hname' + off, x: x, y: y - 21 }, NAMES[number]);
+	}
+
+	/* Bord supérieur du microcontrôleur : broches 64 (à gauche) à 49 */
+	add('rect', { class: 'body', x: CX - HALF, y: BODY_TOP, width: 2 * HALF, height: 140, rx: 9 });
+	add('rect', { class: 'bevel', x: CX - HALF + 13, y: BODY_TOP + 13, width: 2 * HALF - 26, height: 140, rx: 5 });
+	add('circle', { class: 'pin1', cx: CX - 190, cy: BODY_TOP + 40, r: 8 });
+	add('text', { class: 'silk', x: CX, y: BODY_TOP + 52, 'text-anchor': 'middle' }, 'M430F149');
+	const chipColor = {};
+	for (const [chipPin, probePin, color] of LINKS) chipColor[chipPin] = color;
+	for (let number = 64; number >= 49; --number) {
+		const x = pinX(number), color = chipColor[number];
+		add('rect', { class: 'lead', x: x - LEAD_W / 2, y: BODY_TOP - LEAD, width: LEAD_W, height: LEAD, rx: 2 });
+		add('rect', { class: 'foot', x: x - LEAD_W / 2 + 1, y: BODY_TOP - LEAD + 1, width: LEAD_W - 2, height: LEAD - 24, rx: 2 });
+		add('rect', { class: 'pill' + (color ? '' : ' free'), x: x - PILL_H / 2, y: PILL_TOP, width: PILL_H, height: 24, rx: 4,
+			style: color ? `--c: var(--g-${color})` : '' });
+		add('text', { class: 'num' + (color ? '' : ' free'), x: x, y: PILL_TOP + 12 }, number);
+	}
+})();
+
+/* Légende : un clic isole une famille */
+const legend = document.getElementById('legend');
+let active = null;
+for (const group in GROUPS) {
+	const button = document.createElement('button');
+	button.type = 'button';
+	button.id = 'legend-' + group;
+	button.setAttribute('aria-pressed', 'false');
+	const swatch = document.createElement('i');
+	if (group === 'free') swatch.className = 'free';
+	else swatch.style.setProperty('--c', `var(--g-${group})`);
+	button.append(swatch, GROUPS[group]);
+	button.addEventListener('click', () => {
+		active = active === group ? null : group;
+		for (const other of legend.querySelectorAll('button'))
+			other.setAttribute('aria-pressed', String(other === button && active !== null));
+		svg.classList.toggle('filtered', active !== null);
+		for (const node of pinNodes) node.classList.toggle('on', node.dataset.group === active);
+	});
+	legend.appendChild(button);
+}
+const note = document.createElement('span');
+note.className = 'note';
+note.innerHTML = '<b>?</b> rôle à vérifier sur la carte';
+legend.appendChild(note);
+</script>

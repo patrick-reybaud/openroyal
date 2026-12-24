@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 124" width="1000" height="496"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.glass{fill:#dbeaf6;stroke:#2b6a99;stroke-width:.25}
+.aa{fill:#c7e6c9;stroke:#2d7a3a;stroke-width:.2}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.pcbx{fill:none;stroke:#2e5e2b;stroke-width:.25;stroke-dasharray:1.5 .8}
+.fpc{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.fpcl{fill:none;stroke:#c27c00;stroke-width:.35}
+.nap{fill:#f08a4b;stroke:#8a3b0a;stroke-width:.2}
+.napl{fill:none;stroke:#d4581b;stroke-width:.4}
+.ring{fill:#c9b98f;stroke:#5b4a1d;stroke-width:.25}
+.mask{fill:#2c2c2c;fill-opacity:.88;stroke:#000;stroke-width:.25}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.zone{fill:#fff3c4;fill-opacity:.6;stroke:#a08400;stroke-width:.15;stroke-dasharray:1 .5}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.win{fill:none;stroke:#7b1fa2;stroke-width:.45;stroke-dasharray:2 .8}
+.silk{fill:none;stroke:#fff;stroke-width:.35}
+.fpcx{fill:#f1b94a;fill-opacity:.55;stroke:#9a6200;stroke-width:.2;stroke-dasharray:1 .5}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.glass2{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.15}
+.bare{fill:#fff;stroke:none}
+.glassl{stroke:#2b6a99;stroke-width:.15;fill:none}
+.tape{fill:#7d55c7;stroke:none}
+.case{fill:#cfd8dc;stroke:#607d8b;stroke-width:.2}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+.ct{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.ctf{fill:none;stroke:#1565c0;stroke-width:.32}
+.blk{fill:#3d4247;stroke:#111;stroke-width:.2}
+.mcu{fill:#555b61;stroke:#111;stroke-width:.2}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333" transform="scale(1)"/></marker><pattern id="hat" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#8a3b0a" stroke-width=".25"/></pattern></defs><rect x="1" y="1" width="248" height="122" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 4 — Gabarit de collage FR4 1,6 (outillage, retiré après collage) et montage</text>
+<text x="16.00" y="37.00" class="tv">Gabarit posé sur la face avant du PCB</text>
+<path d="M53.235,93.200 L53.235,89.530 L78.500,89.530 L78.500,89.630 A0.500,0.500 0 0 0 79.500,89.630 L79.500,46.410 A0.500,0.500 0 0 0 78.500,46.410 L78.500,46.510 L17.500,46.510 L17.500,46.410 A0.500,0.500 0 0 0 16.500,46.410 L16.500,89.630 A0.500,0.500 0 0 0 17.500,89.630 L17.500,89.530 L42.765,89.530 L42.765,93.200 L16.600,93.200 A0.500,0.500 0 0 1 16.100,92.700 L16.100,41.600 A0.500,0.500 0 0 1 16.600,41.100 L79.400,41.100 A0.500,0.500 0 0 1 79.900,41.600 L79.900,92.700 A0.500,0.500 0 0 1 79.400,93.200 L53.235,93.200 Z" class="ring"/>
+<rect x="16.100" y="46.100" width="63.800" height="47.100" class="hid" />
+<rect x="16.600" y="46.610" width="62.800" height="42.820" class="hid" />
+<line x1="16.100" y1="40.500" x2="16.100" y2="37.600" class="dl"/>
+<line x1="16.500" y1="45.910" x2="16.500" y2="37.600" class="dl"/>
+<line x1="13.100" y1="38.600" x2="16.100" y2="38.600" class="dl" marker-end="url(#ar)"/><line x1="19.500" y1="38.600" x2="16.500" y2="38.600" class="dl" marker-end="url(#ar)"/>
+<text x="20.000" y="39.300" class="t">0,4</text>
+<line x1="16.500" y1="45.910" x2="16.500" y2="37.600" class="dl"/>
+<line x1="79.500" y1="45.910" x2="79.500" y2="37.600" class="dl"/>
+<line x1="16.500" y1="38.600" x2="79.500" y2="38.600" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="48.000" y="37.900" class="t" text-anchor="middle">63</text>
+<line x1="15.500" y1="41.100" x2="12.000" y2="41.100" class="dl"/>
+<line x1="15.500" y1="46.100" x2="12.000" y2="46.100" class="dl"/>
+<line x1="13.000" y1="41.100" x2="13.000" y2="46.100" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="12.300" y="43.600" class="t" text-anchor="middle" transform="rotate(-90 12.300 43.600)">5</text>
+<line x1="15.500" y1="46.100" x2="8.500" y2="46.100" class="dl"/>
+<line x1="15.900" y1="46.510" x2="8.500" y2="46.510" class="dl"/>
+<line x1="9.500" y1="43.100" x2="9.500" y2="46.100" class="dl" marker-end="url(#ar)"/><line x1="9.500" y1="49.510" x2="9.500" y2="46.510" class="dl" marker-end="url(#ar)"/>
+<text x="8.800" y="42.600" class="t" text-anchor="end">0,41</text>
+<line x1="15.900" y1="46.510" x2="12.000" y2="46.510" class="dl"/>
+<line x1="15.900" y1="89.530" x2="12.000" y2="89.530" class="dl"/>
+<line x1="13.000" y1="46.510" x2="13.000" y2="89.530" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="12.300" y="68.020" class="t" text-anchor="middle" transform="rotate(-90 12.300 68.020)">43,02</text>
+<line x1="42.765" y1="93.800" x2="42.765" y2="98.300" class="dl"/>
+<line x1="53.235" y1="93.800" x2="53.235" y2="98.300" class="dl"/>
+<line x1="42.765" y1="97.300" x2="53.235" y2="97.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="48.000" y="96.600" class="t" text-anchor="middle">10,47</text>
+<text x="48.000" y="67.650" class="ts" text-anchor="middle">ouverture = verre + 0,1 par côté</text>
+<text x="48.000" y="70.150" class="ts" text-anchor="middle">côtés et bas = ceux du PCB, 5 de plus en haut :</text>
+<text x="48.000" y="72.650" class="ts" text-anchor="middle">on aligne les bords gauche et bas contre une équerre</text>
+<text x="48.000" y="76.150" class="ts" text-anchor="middle">dégagements d'angle R 0,5 : les angles vifs</text>
+<text x="48.000" y="78.650" class="ts" text-anchor="middle">du verre ne portent pas</text>
+<text x="100" y="26.00" class="ts">Montage :</text>
+<text x="100" y="28.65" class="ts">1. PCB adaptateur câblé (J1, J2, pompe de charge). Nettoyer la face avant à l'IPA.</text>
+<text x="100" y="31.30" class="ts">2. Poser le gabarit sur la face avant du PCB, bords gauche et bas alignés contre une équerre.</text>
+<text x="100" y="33.95" class="ts">3. Poser l'adhésif transfert (0,058, type 3M 467MP) sur le PCB dans l'ouverture,</text>
+<text x="100" y="36.60" class="ts">   en laissant libre l'encoche du FPC.</text>
+<text x="100" y="39.25" class="ts">4. Glisser la queue du FPC dans l'encoche par le bas, vers l'arrière, sans le plier</text>
+<text x="100" y="41.90" class="ts">   à moins de 0,8 mm du verre ni vers le polariseur (spec Sharp 8-2).</text>
+<text x="100" y="44.55" class="ts">5. Descendre le verre dans l'ouverture, face d'affichage vers l'avant, puis presser</text>
+<text x="100" y="47.20" class="ts">   uniformément (pas en un point : la spec limite la contrainte sur le verre).</text>
+<text x="100" y="49.85" class="ts">6. Retirer le gabarit. Rabattre le FPC sur le dos du PCB et l'insérer dans J2 :</text>
+<text x="100" y="52.50" class="ts">   c'est l'unique pliage (Sharp : 3 au plus).</text>
+<text x="100" y="55.15" class="ts">7. Brancher la nappe 7 c. dans J1 et mettre l'ensemble dans le logement de la coque,</text>
+<text x="100" y="57.80" class="ts">   verre contre la fenêtre. Les bords du logement tiennent le PCB, qui tient le verre.</text>
+<text x="100" y="60.45" class="ts"></text>
+<text x="100" y="63.10" class="ts">Pourquoi un gabarit et pas une entretoise :</text>
+<text x="100" y="65.75" class="ts">le contour du PCB est celui du logement, c'est lui qui positionne l'ensemble dans</text>
+<text x="100" y="68.40" class="ts">la coque. Le gabarit ne sert qu'à poser le verre au bon endroit sur le PCB, puis il</text>
+<text x="100" y="71.05" class="ts">est réutilisable pour l'exemplaire suivant. La précision vient des contours fraisés</text>
+<text x="100" y="73.70" class="ts">(± 0,1 à ± 0,2 selon le fabricant), comme pour la sérigraphie de repérage.</text>
+<text x="100" y="76.35" class="ts"></text>
+<text x="100" y="79.00" class="ts hyp">À vérifier : ce qui maintient l'écran d'origine par l'arrière. Le dos du nouveau PCB</text>
+<text x="100" y="81.65" class="ts hyp">est à z = 2,7, contre 4,3 pour le PCB d'origine : si un appui arrière existait sur le</text>
+<text x="100" y="84.30" class="ts hyp">PCB d'origine, prévoir une cale (mousse 1,5 ou entretoises sur la zone composants).</text>
+<text x="100" y="86.95" class="ts hyp">Si la fenêtre laisse voir des bords du verre : film noir adhésif 0,05 (Sharp : pilotes</text>
+<text x="100" y="89.60" class="ts hyp">à protéger de la lumière). Zone active centrée : 0,61 de bordure inactive visible en haut</text>
+<text x="100" y="92.25" class="ts hyp">et 0,61 en bas.</text></svg>

@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 132" width="1000" height="528"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.glass{fill:#dbeaf6;stroke:#2b6a99;stroke-width:.25}
+.aa{fill:#c7e6c9;stroke:#2d7a3a;stroke-width:.2}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.pcbx{fill:none;stroke:#2e5e2b;stroke-width:.25;stroke-dasharray:1.5 .8}
+.fpc{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.fpcl{fill:none;stroke:#c27c00;stroke-width:.35}
+.nap{fill:#f08a4b;stroke:#8a3b0a;stroke-width:.2}
+.napl{fill:none;stroke:#d4581b;stroke-width:.4}
+.ring{fill:#c9b98f;stroke:#5b4a1d;stroke-width:.25}
+.mask{fill:#2c2c2c;fill-opacity:.88;stroke:#000;stroke-width:.25}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.zone{fill:#fff3c4;fill-opacity:.6;stroke:#a08400;stroke-width:.15;stroke-dasharray:1 .5}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.win{fill:none;stroke:#7b1fa2;stroke-width:.45;stroke-dasharray:2 .8}
+.silk{fill:none;stroke:#fff;stroke-width:.35}
+.fpcx{fill:#f1b94a;fill-opacity:.55;stroke:#9a6200;stroke-width:.2;stroke-dasharray:1 .5}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.glass2{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.15}
+.bare{fill:#fff;stroke:none}
+.glassl{stroke:#2b6a99;stroke-width:.15;fill:none}
+.tape{fill:#7d55c7;stroke:none}
+.case{fill:#cfd8dc;stroke:#607d8b;stroke-width:.2}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+.ct{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.ctf{fill:none;stroke:#1565c0;stroke-width:.32}
+.blk{fill:#3d4247;stroke:#111;stroke-width:.2}
+.mcu{fill:#555b61;stroke:#111;stroke-width:.2}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333" transform="scale(1)"/></marker><pattern id="hat" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#8a3b0a" stroke-width=".25"/></pattern></defs><rect x="1" y="1" width="248" height="130" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 2 — LS027B7DH01 calé sur la fenêtre (vue de face, cotes Sharp figure 8-1)</text>
+<text x="24" y="19" class="tv">Vue de face, 1,45 : 1</text>
+<rect x="24.000" y="34.000" width="92.800" height="68.585" class="hid" />
+<rect x="24.870" y="34.885" width="91.060" height="62.089" class="glass" />
+<rect x="27.770" y="37.785" width="85.260" height="51.156" class="aa" />
+<rect x="63.534" y="96.974" width="13.731" height="8.787" class="fpcx" />
+<rect x="29.800" y="36.900" width="81.200" height="52.925" class="win" />
+<line x1="70.400" y1="29.650" x2="70.400" y2="112.735" class="ctr"/>
+<line x1="19.650" y1="63.362" x2="121.150" y2="63.362" class="ctr"/>
+<text x="70.400" y="54.662" class="t" text-anchor="middle">zone active 400 × 240 pts, 58,8 × 35,28</text>
+<text x="70.400" y="59.013" class="t" text-anchor="middle">visibles dans la fenêtre : 380 × 240 pts</text>
+<text x="78.716" y="99.873" class="ts" text-anchor="start">FPC, zone de pliage (la queue est repliée derrière)</text>
+<line x1="29.800" y1="36.300" x2="29.800" y2="28.650" class="dl"/>
+<line x1="27.770" y1="37.184" x2="27.770" y2="28.650" class="dl"/>
+<line x1="24.770" y1="29.650" x2="27.770" y2="29.650" class="dl" marker-end="url(#ar)"/><line x1="32.800" y1="29.650" x2="29.800" y2="29.650" class="dl" marker-end="url(#ar)"/>
+<text x="33.300" y="30.350" class="t">1,4</text>
+<line x1="113.030" y1="37.184" x2="113.030" y2="28.650" class="dl"/>
+<line x1="111.000" y1="36.300" x2="111.000" y2="28.650" class="dl"/>
+<line x1="108.000" y1="29.650" x2="111.000" y2="29.650" class="dl" marker-end="url(#ar)"/><line x1="116.030" y1="29.650" x2="113.030" y2="29.650" class="dl" marker-end="url(#ar)"/>
+<text x="116.530" y="30.350" class="t">1,4</text>
+<line x1="29.800" y1="36.300" x2="29.800" y2="22.850" class="dl"/>
+<line x1="111.000" y1="36.300" x2="111.000" y2="22.850" class="dl"/>
+<line x1="29.800" y1="23.850" x2="111.000" y2="23.850" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="70.400" y="23.150" class="t" text-anchor="middle">56 fenêtre</text>
+<line x1="24.000" y1="103.185" x2="24.000" y2="112.285" class="dl"/>
+<line x1="24.870" y1="97.573" x2="24.870" y2="112.285" class="dl"/>
+<line x1="21.000" y1="111.285" x2="24.000" y2="111.285" class="dl" marker-end="url(#ar)"/><line x1="27.870" y1="111.285" x2="24.870" y2="111.285" class="dl" marker-end="url(#ar)"/>
+<text x="28.370" y="111.985" class="t">0,6</text>
+<line x1="24.870" y1="97.573" x2="24.870" y2="118.085" class="dl"/>
+<line x1="115.930" y1="97.573" x2="115.930" y2="118.085" class="dl"/>
+<line x1="24.870" y1="117.085" x2="115.930" y2="117.085" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="70.400" y="116.385" class="t" text-anchor="middle">62,8 verre</text>
+<line x1="24.000" y1="103.185" x2="24.000" y2="123.885" class="dl"/>
+<line x1="116.800" y1="103.185" x2="116.800" y2="123.885" class="dl"/>
+<line x1="24.000" y1="122.885" x2="116.800" y2="122.885" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="70.400" y="122.185" class="t" text-anchor="middle">64 logement</text>
+<line x1="24.870" y1="97.573" x2="24.870" y2="112.285" class="dl"/>
+<line x1="70.400" y1="97.573" x2="70.400" y2="112.285" class="dl"/>
+<line x1="24.870" y1="111.285" x2="70.400" y2="111.285" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="47.635" y="110.585" class="t" text-anchor="middle">31,4 axe FPC et zone active</text>
+<line x1="63.534" y1="106.361" x2="63.534" y2="108.501" class="dl"/>
+<line x1="77.266" y1="106.361" x2="77.266" y2="108.501" class="dl"/>
+<line x1="63.534" y1="107.501" x2="77.266" y2="107.501" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="70.400" y="106.800" class="t" text-anchor="middle">9,47</text>
+<line x1="24.270" y1="34.000" x2="17.200" y2="34.000" class="dl"/>
+<line x1="24.270" y1="34.885" x2="17.200" y2="34.885" class="dl"/>
+<line x1="18.200" y1="31.000" x2="18.200" y2="34.000" class="dl" marker-end="url(#ar)"/><line x1="18.200" y1="37.885" x2="18.200" y2="34.885" class="dl" marker-end="url(#ar)"/>
+<text x="17.500" y="30.500" class="t" text-anchor="end">0,61</text>
+<line x1="24.270" y1="34.885" x2="9.950" y2="34.885" class="dl"/>
+<line x1="27.170" y1="37.785" x2="9.950" y2="37.785" class="dl"/>
+<line x1="10.950" y1="31.885" x2="10.950" y2="34.885" class="dl" marker-end="url(#ar)"/><line x1="10.950" y1="40.785" x2="10.950" y2="37.785" class="dl" marker-end="url(#ar)"/>
+<text x="10.250" y="31.385" class="t" text-anchor="end">2</text>
+<line x1="29.200" y1="36.900" x2="17.200" y2="36.900" class="dl"/>
+<line x1="27.170" y1="37.785" x2="17.200" y2="37.785" class="dl"/>
+<line x1="18.200" y1="33.900" x2="18.200" y2="36.900" class="dl" marker-end="url(#ar)"/><line x1="18.200" y1="40.785" x2="18.200" y2="37.785" class="dl" marker-end="url(#ar)"/>
+<text x="17.500" y="33.400" class="t" text-anchor="end">0,61</text>
+<line x1="27.170" y1="37.785" x2="17.200" y2="37.785" class="dl"/>
+<line x1="27.170" y1="88.941" x2="17.200" y2="88.941" class="dl"/>
+<line x1="18.200" y1="37.785" x2="18.200" y2="88.941" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="17.500" y="63.362" class="t" text-anchor="middle" transform="rotate(-90 17.500 63.362)">35,28</text>
+<line x1="27.170" y1="88.941" x2="17.200" y2="88.941" class="dl"/>
+<line x1="29.200" y1="89.825" x2="17.200" y2="89.825" class="dl"/>
+<line x1="18.200" y1="85.941" x2="18.200" y2="88.941" class="dl" marker-end="url(#ar)"/><line x1="18.200" y1="92.825" x2="18.200" y2="89.825" class="dl" marker-end="url(#ar)"/>
+<text x="17.500" y="85.441" class="t" text-anchor="end">0,61</text>
+<line x1="116.530" y1="34.885" x2="123.600" y2="34.885" class="dl"/>
+<line x1="116.530" y1="96.974" x2="123.600" y2="96.974" class="dl"/>
+<line x1="122.600" y1="34.885" x2="122.600" y2="96.974" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="121.900" y="65.929" class="t" text-anchor="middle" transform="rotate(-90 121.900 65.929)">42,82 verre</text>
+<line x1="117.400" y1="34.000" x2="130.850" y2="34.000" class="dl"/>
+<line x1="111.600" y1="36.900" x2="130.850" y2="36.900" class="dl"/>
+<line x1="129.850" y1="31.000" x2="129.850" y2="34.000" class="dl" marker-end="url(#ar)"/><line x1="129.850" y1="39.900" x2="129.850" y2="36.900" class="dl" marker-end="url(#ar)"/>
+<text x="129.150" y="30.500" class="t" text-anchor="end">2</text>
+<line x1="116.530" y1="96.974" x2="130.850" y2="96.974" class="dl"/>
+<line x1="71.000" y1="105.761" x2="130.850" y2="105.761" class="dl"/>
+<line x1="129.850" y1="96.974" x2="129.850" y2="105.761" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="129.150" y="101.367" class="t" text-anchor="middle" transform="rotate(-90 129.150 101.367)">6,06 zone de pliage</text>
+<rect x="140" y="26.0" width="4" height="2.4" class="hid"/><text x="145.5" y="28.0" class="ts">logement de l'écran d'origine 64 × 47,3</text>
+<rect x="140" y="29.4" width="4" height="2.4" class="win"/><text x="145.5" y="31.4" class="ts">fenêtre de la coque 56 × 36,5</text>
+<rect x="140" y="32.8" width="4" height="2.4" class="glass"/><text x="145.5" y="34.8" class="ts">verre Sharp 62,8 × 42,82 × 1,64</text>
+<rect x="140" y="36.2" width="4" height="2.4" class="aa"/><text x="145.5" y="38.2" class="ts">zone active 58,8 × 35,28</text>
+<rect x="140" y="39.6" width="4" height="2.4" class="fpcx"/><text x="145.5" y="41.6" class="ts">FPC 10 c. pas 0,5</text>
+<text x="140" y="49.00" class="ts">Calage retenu :</text>
+<text x="140" y="51.55" class="ts">• verre centré en largeur (0,6 de jeu de chaque côté), son haut</text>
+<text x="140" y="54.10" class="ts">  à 0,61 sous le haut du logement ;</text>
+<text x="140" y="56.65" class="ts">• zone active dans la fenêtre : 0,61 en haut, 0,61 en bas.</text>
+<text x="140" y="59.20" class="ts">  Centrage exact pour un décalage de 0,61 (0,61 de chaque côté).</text>
+<text x="140" y="61.75" class="ts">• en largeur la zone active déborde la fenêtre de 1,4 de chaque côté :</text>
+<text x="140" y="64.30" class="ts">  9,5 colonnes cachées à gauche et à droite.</text>
+<text x="140" y="66.85" class="ts"></text>
+<text x="140" y="69.40" class="ts">Cotes Sharp (fig. 8-1) : zone active à 2,0 ± 0,15 du bord gauche</text>
+<text x="140" y="71.95" class="ts">et du haut du verre ; FPC centré sur 31,4 ± 0,15, 9,47 de large</text>
+<text x="140" y="74.50" class="ts">sur 6,06 (zone de pliage), puis queue de 5,5 à raidisseur PI.</text>
+<text x="140" y="77.05" class="ts">Tolérances verre ± 0,2 : la position vient du gabarit de collage.</text>
+<text x="140" y="79.60" class="ts"></text>
+<text x="140" y="82.15" class="ts hyp">Fenêtre supposée centrée en largeur : à confirmer.</text>
+<text x="140" y="84.70" class="ts hyp">Longueur du FPC 13,6 lue à l'échelle (non cotée) : à mesurer.</text>
+<text x="140" y="87.25" class="ts"></text>
+<text x="140" y="89.80" class="ts">Firmware : 380 colonnes utiles. 132 × 64 d'origine × 2 = 264 × 128 ;</text>
+<text x="140" y="92.35" class="ts">× 3 (396) ne tient plus en largeur.</text></svg>

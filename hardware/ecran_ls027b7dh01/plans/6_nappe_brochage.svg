@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 158" width="1000" height="632"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.glass{fill:#dbeaf6;stroke:#2b6a99;stroke-width:.25}
+.aa{fill:#c7e6c9;stroke:#2d7a3a;stroke-width:.2}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.pcbx{fill:none;stroke:#2e5e2b;stroke-width:.25;stroke-dasharray:1.5 .8}
+.fpc{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.fpcl{fill:none;stroke:#c27c00;stroke-width:.35}
+.nap{fill:#f08a4b;stroke:#8a3b0a;stroke-width:.2}
+.napl{fill:none;stroke:#d4581b;stroke-width:.4}
+.ring{fill:#c9b98f;stroke:#5b4a1d;stroke-width:.25}
+.mask{fill:#2c2c2c;fill-opacity:.88;stroke:#000;stroke-width:.25}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.zone{fill:#fff3c4;fill-opacity:.6;stroke:#a08400;stroke-width:.15;stroke-dasharray:1 .5}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.win{fill:none;stroke:#7b1fa2;stroke-width:.45;stroke-dasharray:2 .8}
+.silk{fill:none;stroke:#fff;stroke-width:.35}
+.fpcx{fill:#f1b94a;fill-opacity:.55;stroke:#9a6200;stroke-width:.2;stroke-dasharray:1 .5}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.glass2{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.15}
+.bare{fill:#fff;stroke:none}
+.glassl{stroke:#2b6a99;stroke-width:.15;fill:none}
+.tape{fill:#7d55c7;stroke:none}
+.case{fill:#cfd8dc;stroke:#607d8b;stroke-width:.2}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+.ct{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.ctf{fill:none;stroke:#1565c0;stroke-width:.32}
+.blk{fill:#3d4247;stroke:#111;stroke-width:.2}
+.mcu{fill:#555b61;stroke:#111;stroke-width:.2}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333" transform="scale(1)"/></marker><pattern id="hat" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#8a3b0a" stroke-width=".25"/></pattern></defs><rect x="1" y="1" width="248" height="156" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 6 — Nappe 7 contacts : carte mère → J1 (radio vue de dos, capot arrière retiré)</text>
+<text x="8.00" y="14.00" class="tv" text-anchor="start">A. Radio vue de dos, capot retiré (schéma de principe, sans échelle)</text>
+<rect x="8" y="22" width="98" height="96" rx="9" class="case"/>
+<text x="57.00" y="20.60" class="ts" text-anchor="middle">HAUT de la radio</text>
+<text x="10.50" y="70.00" class="ts" text-anchor="start" transform="rotate(-90 10.50 70.00)">gauche</text>
+<text x="104.50" y="70.00" class="ts" text-anchor="end" transform="rotate(90 104.50 70.00)">droite</text>
+<rect x="24.056" y="27.256" width="41.168" height="30.814" class="ghost" />
+<rect x="24.862" y="28.062" width="39.556" height="29.202" class="pcb" />
+<rect x="22.00" y="76.00" width="74.00" height="36.00" class="pcb"/>
+<text x="94.50" y="110.50" class="ts" text-anchor="end">carte mère (au dos de la radio)</text>
+<rect x="60.00" y="86.00" width="14.00" height="14.00" class="mcu"/>
+<text x="67.00" y="92.40" class="ts wt" text-anchor="middle">MSP430</text>
+<text x="67.00" y="94.80" class="ts wt" text-anchor="middle">F149</text>
+<text x="67.00" y="102.60" class="ts" text-anchor="middle">br. 28–31, 43</text>
+<rect x="33.48" y="40.40" width="4.96" height="46.80" class="nap"/>
+<rect x="31.434" y="37.548" width="9.052" height="4.092" class="cmp" />
+<text x="35.960" y="40.090" class="ts" text-anchor="middle">J1</text>
+<text x="53.320" y="32.960" class="ts" text-anchor="middle">PCB adaptateur, vu de dos</text>
+<text x="53.320" y="35.440" class="ts" text-anchor="middle">(écran en façade)</text>
+<line x1="31.48" y1="52.80" x2="40.44" y2="52.80" class="ctr"/>
+<text x="41.44" y="52.40" class="ts" text-anchor="start">coude : la nappe part</text>
+<text x="41.44" y="54.70" class="ts" text-anchor="start">vers l'arrière</text>
+<rect x="29.46" y="86.00" width="13.00" height="4.20" class="blk"/>
+<rect x="30.86" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="32.41" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="33.96" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="35.51" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="37.06" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="38.61" y="86.30" width="0.90" height="1.20" class="ct"/>
+<rect x="40.16" y="86.30" width="0.90" height="1.20" class="ct"/>
+<text x="28.36" y="89.00" class="t" text-anchor="end">1</text>
+<text x="43.56" y="89.00" class="t" text-anchor="start">7</text>
+<line x1="57.96" y1="81.00" x2="40.16" y2="86.60" class="dl" marker-end="url(#ar)"/>
+<text x="58.56" y="79.40" class="ts" text-anchor="start">connecteur LCD, partie gauche de la carte :</text>
+<text x="58.56" y="81.70" class="ts" text-anchor="start">vertical, nappe insérée en force,</text>
+<text x="58.56" y="84.00" class="ts" text-anchor="start">contacts sur la paroi côté HAUT</text>
+<text x="41.44" y="68.00" class="ts" text-anchor="start">nappe 7 c., pas 1</text>
+<text x="41.44" y="70.40" class="ts" text-anchor="start">origine 180 mm, neuve 203 mm</text>
+<text x="8" y="124.00" class="ts">Contact 1 = contact de gauche du connecteur de la carte mère, radio vue de dos.</text>
+<text x="8" y="126.50" class="ts">Le conducteur 1 arrive à gauche sur J1 vu de dos (à droite vu de face) : pastille n de J1 = contact n.</text>
+<text x="8" y="129.00" class="ts hyp">Emplacement de l'écran et trajet de la nappe indicatifs : seuls comptent le côté des contacts</text>
+<text x="8" y="131.50" class="ts hyp">à chaque bout et le type de nappe (A : contacts du même côté).</text>
+<text x="114.00" y="14.00" class="tv" text-anchor="start">B. Connecteur de la carte mère, vu de dos</text>
+<rect x="124.00" y="27.00" width="50.00" height="11.00" class="blk"/>
+<rect x="126.50" y="30.20" width="45.00" height="5.00" class="hole"/>
+<rect x="127.00" y="32.20" width="44.00" height="1.10" class="nap"/>
+<text x="175.50" y="33.50" class="ts" text-anchor="start">nappe en coupe</text>
+<text x="149.00" y="22.40" class="ts" text-anchor="middle">HAUT de la radio</text>
+<line x1="161.00" y1="23.40" x2="161.00" y2="20.40" class="dl" marker-end="url(#ar)"/>
+<rect x="129.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="131.00" y="25.80" class="t" text-anchor="middle">1</text>
+<text x="131.00" y="41.60" class="ts" text-anchor="middle">GND</text>
+<text x="131.00" y="44.40" class="ts" text-anchor="middle">—</text>
+<text x="131.00" y="47.20" class="ts" text-anchor="middle">—</text>
+<rect x="135.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="137.00" y="25.80" class="t" text-anchor="middle">2</text>
+<text x="137.00" y="41.60" class="ts" text-anchor="middle">A0</text>
+<text x="137.00" y="44.40" class="ts" text-anchor="middle">br. 28</text>
+<text x="137.00" y="47.20" class="ts" text-anchor="middle">P3.0</text>
+<rect x="141.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="143.00" y="25.80" class="t" text-anchor="middle">3</text>
+<text x="143.00" y="41.60" class="ts" text-anchor="middle">SI</text>
+<text x="143.00" y="44.40" class="ts" text-anchor="middle">br. 29</text>
+<text x="143.00" y="47.20" class="ts" text-anchor="middle">P3.1</text>
+<rect x="147.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="149.00" y="25.80" class="t" text-anchor="middle">4</text>
+<text x="149.00" y="41.60" class="ts" text-anchor="middle">CS</text>
+<text x="149.00" y="44.40" class="ts" text-anchor="middle">br. 30</text>
+<text x="149.00" y="47.20" class="ts" text-anchor="middle">P3.2</text>
+<rect x="153.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="155.00" y="25.80" class="t" text-anchor="middle">5</text>
+<text x="155.00" y="41.60" class="ts" text-anchor="middle">SCL</text>
+<text x="155.00" y="44.40" class="ts" text-anchor="middle">br. 31</text>
+<text x="155.00" y="47.20" class="ts" text-anchor="middle">P3.3</text>
+<rect x="159.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="161.00" y="25.80" class="t" text-anchor="middle">6</text>
+<text x="161.00" y="41.60" class="ts" text-anchor="middle">RES</text>
+<text x="161.00" y="44.40" class="ts" text-anchor="middle">br. 43</text>
+<text x="161.00" y="47.20" class="ts" text-anchor="middle">P4.7</text>
+<rect x="165.50" y="29.20" width="3.00" height="3.00" class="ct"/>
+<text x="167.00" y="25.80" class="t" text-anchor="middle">7</text>
+<text x="167.00" y="41.60" class="ts" text-anchor="middle">3,3 V</text>
+<text x="167.00" y="44.40" class="ts" text-anchor="middle">—</text>
+<text x="167.00" y="47.20" class="ts" text-anchor="middle">—</text>
+<text x="122.50" y="25.80" class="ts" text-anchor="end">contact</text>
+<text x="122.50" y="41.60" class="ts" text-anchor="end">signal</text>
+<text x="122.50" y="44.40" class="ts" text-anchor="end">MSP430</text>
+<text x="122.50" y="47.20" class="ts" text-anchor="end">port</text>
+<text x="175.50" y="30.20" class="ts" text-anchor="start">contacts sur la paroi haute</text>
+<text x="114.00" y="53.00" class="ts" text-anchor="start">Face contacts de la nappe tournée vers le haut de la radio.</text>
+<text x="114.00" y="60.00" class="ts" text-anchor="start">contact</text>
+<text x="125.00" y="60.00" class="ts" text-anchor="start">signal</text>
+<text x="138.00" y="60.00" class="ts" text-anchor="start">origine (ST7565)</text>
+<text x="184.00" y="60.00" class="ts" text-anchor="start">sur l'adaptateur (LS027B7DH01)</text>
+<line x1="114.00" y1="60.90" x2="244.00" y2="60.90" class="dl"/>
+<text x="117.00" y="63.60" class="ts" text-anchor="middle">1</text>
+<text x="125.00" y="63.60" class="ts" text-anchor="start">GND</text>
+<text x="138.00" y="63.60" class="ts" text-anchor="start">masse</text>
+<text x="184.00" y="63.60" class="ts" text-anchor="start">9 VSS, 10 VSSA</text>
+<text x="117.00" y="66.35" class="ts" text-anchor="middle">2</text>
+<text x="125.00" y="66.35" class="ts" text-anchor="start">A0</text>
+<text x="138.00" y="66.35" class="ts" text-anchor="start">A0 : 0 = commande, 1 = donnée</text>
+<text x="184.00" y="66.35" class="ts" text-anchor="start">5 DISP</text>
+<text x="117.00" y="69.10" class="ts" text-anchor="middle">3</text>
+<text x="125.00" y="69.10" class="ts" text-anchor="start">SI</text>
+<text x="138.00" y="69.10" class="ts" text-anchor="start">données SPI</text>
+<text x="184.00" y="69.10" class="ts" text-anchor="start">2 SI</text>
+<text x="117.00" y="71.85" class="ts" text-anchor="middle">4</text>
+<text x="125.00" y="71.85" class="ts" text-anchor="start">CS</text>
+<text x="138.00" y="71.85" class="ts" text-anchor="start">sélection, haute pendant chaque envoi</text>
+<text x="184.00" y="71.85" class="ts" text-anchor="start">3 SCS</text>
+<text x="117.00" y="74.60" class="ts" text-anchor="middle">5</text>
+<text x="125.00" y="74.60" class="ts" text-anchor="start">SCL</text>
+<text x="138.00" y="74.60" class="ts" text-anchor="start">horloge SPI, 500 kHz</text>
+<text x="184.00" y="74.60" class="ts" text-anchor="start">1 SCLK</text>
+<text x="117.00" y="77.35" class="ts" text-anchor="middle">6</text>
+<text x="125.00" y="77.35" class="ts" text-anchor="start">RES</text>
+<text x="138.00" y="77.35" class="ts" text-anchor="start">RES : haut avant l'init, bas à l'arrêt</text>
+<text x="184.00" y="77.35" class="ts" text-anchor="start">validation de la pompe de charge 5 V (U1)</text>
+<text x="117.00" y="80.10" class="ts" text-anchor="middle">7</text>
+<text x="125.00" y="80.10" class="ts" text-anchor="start">3,3 V</text>
+<text x="138.00" y="80.10" class="ts" text-anchor="start">alimentation 3,3 V</text>
+<text x="184.00" y="80.10" class="ts" text-anchor="start">entrée de la pompe de charge → 6 VDDA, 7 VDD (5 V)</text>
+<text x="114.00" y="84.00" class="tv" text-anchor="start">C. Coupe de principe (vue de côté) : face contacts</text>
+<text x="117.00" y="89.00" class="ts" text-anchor="start">AVANT (utilisateur)</text>
+<text x="183.00" y="89.00" class="ts" text-anchor="end">ARRIÈRE (capot)</text>
+<line x1="180.00" y1="100.00" x2="180.00" y2="94.00" class="dl" marker-end="url(#ar)"/>
+<text x="181.00" y="96.00" class="ts" text-anchor="start">haut</text>
+<rect x="122.00" y="93.00" width="2.00" height="28.00" class="glass"/>
+<rect x="124.20" y="93.00" width="1.40" height="28.00" class="pcb"/>
+<rect x="125.60" y="101.00" width="2.40" height="6.00" class="cmp"/>
+<text x="128.80" y="104.60" class="ts" text-anchor="start">J1, contacts dessous</text>
+<text x="121.00" y="92.00" class="ts" text-anchor="start">verre + PCB adaptateur</text>
+<rect x="152.00" y="124.00" width="1.60" height="22.00" class="pcb"/>
+<text x="151.00" y="144.00" class="ts" text-anchor="end">carte mère</text>
+<rect x="153.60" y="130.00" width="5.40" height="6.00" class="blk"/>
+<text x="160.00" y="140.00" class="ts" text-anchor="start">connecteur vertical</text>
+<path d="M155.000,133.000 L166.000,133.000 A2.000,2.000 0 0 0 168.000,131.000 L168.000,120.000 A2.000,2.000 0 0 0 166.000,118.000 L128.500,118.000 A2.000,2.000 0 0 1 126.500,116.000 L126.500,104.000" class="napl"/>
+<path d="M155.000,132.400 L166.000,132.400 A1.400,1.400 0 0 0 167.400,131.000 L167.400,120.000 A1.400,1.400 0 0 0 166.000,118.600 L128.500,118.600 A2.600,2.600 0 0 1 125.900,116.000 L125.900,104.000" class="ctf"/>
+<text x="170.00" y="133.50" class="ts" text-anchor="start">contacts vers</text>
+<text x="170.00" y="135.80" class="ts" text-anchor="start">le haut</text>
+<text x="129.90" y="114.80" class="ts" text-anchor="start">contacts vers le PCB</text>
+<text x="140.00" y="121.20" class="ts" text-anchor="middle">nappe (trajet indicatif)</text>
+<rect x="117" y="142.0" width="4" height="2.4" class="nap"/><text x="122.5" y="144.0" class="ts">nappe</text>
+<line x1="117" y1="146.6" x2="121" y2="146.6" class="ctf"/><text x="122.5" y="147.4" class="ts">face contacts</text>
+<text x="190.00" y="84.00" class="tv" text-anchor="start">D. Nappe neuve à plat : type A</text>
+<rect x="194.00" y="93.00" width="46.00" height="13.09" class="nap"/>
+<line x1="200.00" y1="94.45" x2="234.00" y2="94.45" class="napl"/>
+<rect x="194.30" y="94.00" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="94.00" width="5.70" height="0.90" class="ct"/>
+<text x="193.00" y="95.00" class="ts" text-anchor="end">1</text>
+<text x="241.00" y="95.00" class="ts" text-anchor="start">1</text>
+<line x1="200.00" y1="96.15" x2="234.00" y2="96.15" class="napl"/>
+<rect x="194.30" y="95.70" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="95.70" width="5.70" height="0.90" class="ct"/>
+<line x1="200.00" y1="97.84" x2="234.00" y2="97.84" class="napl"/>
+<rect x="194.30" y="97.39" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="97.39" width="5.70" height="0.90" class="ct"/>
+<line x1="200.00" y1="99.55" x2="234.00" y2="99.55" class="napl"/>
+<rect x="194.30" y="99.09" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="99.09" width="5.70" height="0.90" class="ct"/>
+<line x1="200.00" y1="101.25" x2="234.00" y2="101.25" class="napl"/>
+<rect x="194.30" y="100.80" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="100.80" width="5.70" height="0.90" class="ct"/>
+<line x1="200.00" y1="102.95" x2="234.00" y2="102.95" class="napl"/>
+<rect x="194.30" y="102.50" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="102.50" width="5.70" height="0.90" class="ct"/>
+<line x1="200.00" y1="104.65" x2="234.00" y2="104.65" class="napl"/>
+<rect x="194.30" y="104.20" width="5.70" height="0.90" class="ct"/>
+<rect x="234.00" y="104.20" width="5.70" height="0.90" class="ct"/>
+<text x="193.00" y="105.20" class="ts" text-anchor="end">7</text>
+<text x="241.00" y="105.20" class="ts" text-anchor="start">7</text>
+<rect x="215.80" y="92.40" width="2.40" height="14.50" class="hole"/>
+<text x="194.00" y="109.00" class="ts" text-anchor="start">côté carte mère</text>
+<text x="240.00" y="109.00" class="ts" text-anchor="end">côté J1</text>
+<text x="190" y="112.20" class="ts">7 conducteurs, pas 1, 203 mm,</text>
+<text x="190" y="114.60" class="ts">contacts du même côté aux deux bouts</text>
+<text x="190" y="117.00" class="ts">(4 mm dénudés), raidisseurs au dos.</text>
+<text x="190" y="119.40" class="ts">GCT 10-07-A-0203-C-4-08-4-T.</text>
+<text x="190.00" y="127.00" class="tv" text-anchor="start">E. J1 vu de dos</text>
+<rect x="200.100" y="138.440" width="19.200" height="14.640" class="nap" />
+<rect x="192.180" y="131.000" width="35.040" height="15.840" class="cmp" />
+<rect x="202.020" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="202.500" y="131.120" class="ts" text-anchor="middle">1</text>
+<text x="201.950" y="135.680" class="ts" text-anchor="start" transform="rotate(90 201.950 135.680)">GND</text>
+<rect x="204.420" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="204.900" y="131.120" class="ts" text-anchor="middle">2</text>
+<text x="204.350" y="135.680" class="ts" text-anchor="start" transform="rotate(90 204.350 135.680)">A0</text>
+<rect x="206.820" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="207.300" y="131.120" class="ts" text-anchor="middle">3</text>
+<text x="206.750" y="135.680" class="ts" text-anchor="start" transform="rotate(90 206.750 135.680)">SI</text>
+<rect x="209.220" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="209.700" y="131.120" class="ts" text-anchor="middle">4</text>
+<text x="209.150" y="135.680" class="ts" text-anchor="start" transform="rotate(90 209.150 135.680)">CS</text>
+<rect x="211.620" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="212.100" y="131.120" class="ts" text-anchor="middle">5</text>
+<text x="211.550" y="135.680" class="ts" text-anchor="start" transform="rotate(90 211.550 135.680)">SCL</text>
+<rect x="214.020" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="214.500" y="131.120" class="ts" text-anchor="middle">6</text>
+<text x="213.950" y="135.680" class="ts" text-anchor="start" transform="rotate(90 213.950 135.680)">RES</text>
+<rect x="216.420" y="132.080" width="0.960" height="2.400" class="ct" />
+<text x="216.900" y="131.120" class="ts" text-anchor="middle">7</text>
+<text x="216.350" y="135.680" class="ts" text-anchor="start" transform="rotate(90 216.350 135.680)">3,3 V</text>
+<text x="228.660" y="146.120" class="ts" text-anchor="start">bouche (verrou)</text>
+<text x="228.660" y="149.960" class="ts" text-anchor="start">nappe, contacts</text>
+<text x="228.660" y="152.360" class="ts" text-anchor="start">vers le PCB</text></svg>

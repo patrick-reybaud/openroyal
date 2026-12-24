@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 126" width="1000" height="504"><style>
+.ol{fill:none;stroke:#111;stroke-width:.35}
+.th{fill:none;stroke:#111;stroke-width:.18}
+.hid{fill:none;stroke:#555;stroke-width:.18;stroke-dasharray:1.2 .6}
+.ctr{fill:none;stroke:#b3261e;stroke-width:.13;stroke-dasharray:3 .6 .5 .6}
+.glass{fill:#dbeaf6;stroke:#2b6a99;stroke-width:.25}
+.aa{fill:#c7e6c9;stroke:#2d7a3a;stroke-width:.2}
+.pcb{fill:#8fbf8a;fill-opacity:.55;stroke:#2e5e2b;stroke-width:.3}
+.pcbx{fill:none;stroke:#2e5e2b;stroke-width:.25;stroke-dasharray:1.5 .8}
+.fpc{fill:#f1b94a;stroke:#9a6200;stroke-width:.2}
+.fpcl{fill:none;stroke:#c27c00;stroke-width:.35}
+.nap{fill:#f08a4b;stroke:#8a3b0a;stroke-width:.2}
+.napl{fill:none;stroke:#d4581b;stroke-width:.4}
+.ring{fill:#c9b98f;stroke:#5b4a1d;stroke-width:.25}
+.mask{fill:#2c2c2c;fill-opacity:.88;stroke:#000;stroke-width:.25}
+.cmp{fill:#e8e8e8;stroke:#333;stroke-width:.2}
+.zone{fill:#fff3c4;fill-opacity:.6;stroke:#a08400;stroke-width:.15;stroke-dasharray:1 .5}
+.hole{fill:#fff;stroke:#111;stroke-width:.2}
+.win{fill:none;stroke:#7b1fa2;stroke-width:.45;stroke-dasharray:2 .8}
+.silk{fill:none;stroke:#fff;stroke-width:.35}
+.fpcx{fill:#f1b94a;fill-opacity:.55;stroke:#9a6200;stroke-width:.2;stroke-dasharray:1 .5}
+.ghost{fill:#9e9e9e;fill-opacity:.12;stroke:#757575;stroke-width:.15;stroke-dasharray:.8 .5}
+.glass2{fill:#b9d4ea;stroke:#2b6a99;stroke-width:.15}
+.bare{fill:#fff;stroke:none}
+.glassl{stroke:#2b6a99;stroke-width:.15;fill:none}
+.tape{fill:#7d55c7;stroke:none}
+.case{fill:#cfd8dc;stroke:#607d8b;stroke-width:.2}
+.dl{fill:none;stroke:#333;stroke-width:.13}
+text{font-family:Helvetica,Arial,sans-serif;fill:#222}
+.t{font-size:2.1px}.ts{font-size:1.6px}.tt{font-size:3px;font-weight:bold}.tv{font-size:2.4px;font-weight:bold}
+.hyp{fill:#c0262d}.ok{fill:#1b6e2a}.wt{fill:#fff}
+.ct{fill:#e0b000;stroke:#6b5200;stroke-width:.12}
+.ctf{fill:none;stroke:#1565c0;stroke-width:.32}
+.blk{fill:#3d4247;stroke:#111;stroke-width:.2}
+.mcu{fill:#555b61;stroke:#111;stroke-width:.2}
+</style><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1.6 L10,5 L0,8.4 z" fill="#333" transform="scale(1)"/></marker><pattern id="hat" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#8a3b0a" stroke-width=".25"/></pattern></defs><rect x="1" y="1" width="248" height="124" fill="#fff" stroke="#111" stroke-width=".3"/><text x="4" y="6" class="tt">Planche 3 — PCB adaptateur FR4 1 au contour du logement : il cale le verre et porte les connecteurs</text>
+<text x="14.00" y="21.00" class="tv">Face avant (côté verre)</text>
+<path fill-rule="evenodd" d="M40.765,77.200 L14.600,77.200 A0.500,0.500 0 0 1 14.100,76.700 L14.100,30.600 A0.500,0.500 0 0 1 14.600,30.100 L77.400,30.100 A0.500,0.500 0 0 1 77.900,30.600 L77.900,76.700 A0.500,0.500 0 0 1 77.400,77.200 L51.235,77.200 L51.235,74.330 L51.235,74.330 A0.500,0.500 0 0 0 50.735,73.830 L41.265,73.830 A0.500,0.500 0 0 0 40.765,74.330 L40.765,77.200 Z" class="pcb"/>
+<rect x="14.600" y="30.610" width="62.800" height="42.820" class="silk" />
+<rect x="16.600" y="32.610" width="58.800" height="35.280" class="hid" />
+<text x="46.000" y="38.610" class="ts" text-anchor="middle">verre collé ici (adhésif transfert 0,058)</text>
+<text x="46.000" y="41.010" class="ts" text-anchor="middle">repères de sérigraphie aux 4 coins</text>
+<text x="46.000" y="44.610" class="ts" text-anchor="middle">cuivre plein (masse), aucun composant</text>
+<line x1="14.000" y1="29.400" x2="14.000" y2="26.500" class="dl"/>
+<line x1="14.100" y1="29.500" x2="14.100" y2="26.500" class="dl"/>
+<line x1="11.000" y1="27.500" x2="14.000" y2="27.500" class="dl" marker-end="url(#ar)"/><line x1="17.100" y1="27.500" x2="14.100" y2="27.500" class="dl" marker-end="url(#ar)"/>
+<text x="17.600" y="28.200" class="t">0,1</text>
+<line x1="14.100" y1="29.500" x2="14.100" y2="26.500" class="dl"/>
+<line x1="77.900" y1="29.500" x2="77.900" y2="26.500" class="dl"/>
+<line x1="14.100" y1="27.500" x2="77.900" y2="27.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="46.000" y="26.800" class="t" text-anchor="middle">63,8</text>
+<line x1="13.500" y1="30.100" x2="10.000" y2="30.100" class="dl"/>
+<line x1="13.500" y1="77.200" x2="10.000" y2="77.200" class="dl"/>
+<line x1="11.000" y1="30.100" x2="11.000" y2="77.200" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="10.300" y="53.650" class="t" text-anchor="middle" transform="rotate(-90 10.300 53.650)">47,1</text>
+<line x1="14.100" y1="77.800" x2="14.100" y2="82.300" class="dl"/>
+<line x1="40.765" y1="77.800" x2="40.765" y2="82.300" class="dl"/>
+<line x1="14.100" y1="81.300" x2="40.765" y2="81.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="27.433" y="80.600" class="t" text-anchor="middle">26,66</text>
+<line x1="40.765" y1="77.800" x2="40.765" y2="82.300" class="dl"/>
+<line x1="51.235" y1="77.800" x2="51.235" y2="82.300" class="dl"/>
+<line x1="40.765" y1="81.300" x2="51.235" y2="81.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="46.000" y="80.600" class="t" text-anchor="middle">10,47</text>
+<text x="52.235" y="75.230" class="ts" text-anchor="start">fond à 0,4 sous le verre, ouverte vers le bas</text>
+<line x1="78.000" y1="30.100" x2="87.000" y2="30.100" class="dl"/>
+<line x1="78.000" y1="30.610" x2="87.000" y2="30.610" class="dl"/>
+<line x1="86.000" y1="27.100" x2="86.000" y2="30.100" class="dl" marker-end="url(#ar)"/><line x1="86.000" y1="33.610" x2="86.000" y2="30.610" class="dl" marker-end="url(#ar)"/>
+<text x="85.300" y="26.600" class="t" text-anchor="end">0,51</text>
+<text x="40.265" y="75.230" class="ts" text-anchor="end">encoche FPC</text>
+<text x="15.000" y="86.800" class="ts" text-anchor="start">angles R 0,5 ; jeu 0,1 par côté dans le logement 64 × 47,3</text>
+<text x="104.00" y="21.00" class="tv">Face arrière (composants)</text>
+<path fill-rule="evenodd" d="M141.235,77.200 L167.400,77.200 A0.500,0.500 0 0 0 167.900,76.700 L167.900,30.600 A0.500,0.500 0 0 0 167.400,30.100 L104.600,30.100 A0.500,0.500 0 0 0 104.100,30.600 L104.100,76.700 A0.500,0.500 0 0 0 104.600,77.200 L130.765,77.200 L130.765,74.330 L130.765,74.330 A0.500,0.500 0 0 1 131.265,73.830 L140.735,73.830 A0.500,0.500 0 0 1 141.235,74.330 L141.235,77.200 Z" class="pcb"/>
+<rect x="104.500" y="40.500" width="63.000" height="34.000" class="zone" />
+<text x="150.000" y="43.500" class="ts" text-anchor="middle">zone composants = volume du PCB d'origine</text>
+<text x="150.000" y="45.900" class="ts" text-anchor="middle">hauteur ≤ 1,6 (de z 2,7 à 4,3)</text>
+<text x="150.000" y="48.500" class="ts" text-anchor="middle">pompe de charge 5 V, C 0,1 / 0,1 / 1 µF,</text>
+<text x="150.000" y="50.900" class="ts" text-anchor="middle">ponts EXTMODE</text>
+<rect x="133.250" y="63.983" width="5.500" height="10.847" class="fpc" />
+<rect x="132.000" y="63.183" width="8.000" height="3.800" class="cmp" />
+<text x="136.000" y="65.783" class="t" text-anchor="middle">J2</text>
+<rect x="118.000" y="49.500" width="8.000" height="20.500" class="nap" />
+<rect x="114.700" y="45.400" width="14.600" height="6.600" class="cmp" />
+<text x="122.000" y="49.400" class="t" text-anchor="middle">J1</text>
+<line x1="128.000" y1="70.000" x2="116.000" y2="70.000" class="ctr"/>
+<line x1="122.000" y1="40.500" x2="122.000" y2="79.300" class="ctr"/>
+<line x1="136.000" y1="40.500" x2="136.000" y2="79.300" class="ctr"/>
+<line x1="168.000" y1="77.800" x2="168.000" y2="82.300" class="dl"/>
+<line x1="122.000" y1="77.900" x2="122.000" y2="82.300" class="dl"/>
+<line x1="122.000" y1="81.300" x2="168.000" y2="81.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="145.000" y="80.600" class="t" text-anchor="middle">46 (depuis le bord droit)</text>
+<line x1="168.000" y1="77.800" x2="168.000" y2="86.300" class="dl"/>
+<line x1="136.000" y1="77.900" x2="136.000" y2="86.300" class="dl"/>
+<line x1="136.000" y1="85.300" x2="168.000" y2="85.300" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="152.000" y="84.600" class="t" text-anchor="middle">32</text>
+<line x1="115.300" y1="30.000" x2="172.000" y2="30.000" class="dl"/>
+<line x1="115.300" y1="52.000" x2="172.000" y2="52.000" class="dl"/>
+<line x1="171.000" y1="30.000" x2="171.000" y2="52.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="170.300" y="41.000" class="t" text-anchor="middle" transform="rotate(-90 170.300 41.000)">22</text>
+<line x1="115.300" y1="52.000" x2="172.000" y2="52.000" class="dl"/>
+<line x1="115.300" y1="70.000" x2="172.000" y2="70.000" class="dl"/>
+<line x1="171.000" y1="52.000" x2="171.000" y2="70.000" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="170.300" y="61.000" class="t" text-anchor="middle" transform="rotate(-90 170.300 61.000)">18</text>
+<line x1="140.600" y1="30.000" x2="177.000" y2="30.000" class="dl"/>
+<line x1="140.600" y1="66.983" x2="177.000" y2="66.983" class="dl"/>
+<line x1="176.000" y1="30.000" x2="176.000" y2="66.983" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="175.300" y="48.491" class="t hyp" text-anchor="middle" transform="rotate(-90 175.300 48.491)">36,98</text>
+<line x1="103.400" y1="30.000" x2="100.000" y2="30.000" class="dl"/>
+<line x1="103.400" y1="40.500" x2="100.000" y2="40.500" class="dl"/>
+<line x1="101.000" y1="30.000" x2="101.000" y2="40.500" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="100.300" y="35.250" class="t" text-anchor="middle" transform="rotate(-90 100.300 35.250)">10,5</text>
+<text x="186" y="30.00" class="ts">J1 — vers la carte mère :</text>
+<text x="186" y="32.55" class="ts">Molex 200528-0070, FFC 7 c. pas 1,0,</text>
+<text x="186" y="35.10" class="ts">contacts dessous, verrou à l'avant,</text>
+<text x="186" y="37.65" class="ts">bouche vers le bas, 18 au-dessus</text>
+<text x="186" y="40.20" class="ts">du coude d'origine (y 40).</text>
+<text x="186" y="42.75" class="ts hyp">1,9 de haut : place à confirmer.</text>
+<text x="186" y="45.30" class="ts">Brochage et nappe : planche 6.</text>
+<text x="186" y="47.85" class="ts"></text>
+<text x="186" y="50.40" class="ts">J2 — FPC Sharp replié au dos à</text>
+<text x="186" y="52.95" class="ts">travers l'encoche : 10 c. pas 0,5 à</text>
+<text x="186" y="55.50" class="ts">double contact : Hirose FH34SRJ-</text>
+<text x="186" y="58.05" class="ts">10S-0.5SH(50), 1,0 de haut, FPC 0,3.</text>
+<text x="186" y="60.60" class="ts">Bouche à y = 36,98, d'après</text>
+<text x="186" y="63.15" class="ts">L = 13,6 et 3 engagés.</text>
+<text x="186" y="65.70" class="ts hyp">L lue à l'échelle : à mesurer</text>
+<text x="186" y="68.25" class="ts hyp">sur l'écran avant fabrication.</text>
+<text x="186" y="70.80" class="ts"></text>
+<text x="186" y="73.35" class="ts">Nappe neuve : FFC type A de 203</text>
+<text x="186" y="75.90" class="ts">pour 185,1 nécessaires :</text>
+<text x="186" y="78.45" class="ts">17,9 de mou à loger.</text>
+<rect x="186" y="84.0" width="4" height="2.4" class="pcb"/><text x="191.5" y="86.0" class="ts">PCB FR4 1</text>
+<rect x="186" y="87.4" width="4" height="2.4" class="silk"/><text x="191.5" y="89.4" class="ts">sérigraphie : place du verre</text>
+<rect x="186" y="90.8" width="4" height="2.4" class="fpc"/><text x="191.5" y="92.8" class="ts">FPC Sharp rabattu</text>
+<rect x="186" y="94.2" width="4" height="2.4" class="nap"/><text x="191.5" y="96.2" class="ts">nappe 7 c.</text>
+<rect x="186" y="97.6" width="4" height="2.4" class="cmp"/><text x="191.5" y="99.6" class="ts">connecteurs (type)</text></svg>
